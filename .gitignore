@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 다시 만들 수 있는 것들
+data/cache/
+models/
+outputs/
+
+# OS / 에디터
+.DS_Store
+.vscode/
+.idea/

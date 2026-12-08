@@ -1,0 +1,1033 @@
+match_id,match_date,kick_off,event_index,competition,season,team,opponent,player_id,player,keeper,period,minute,is_shootout,shootout_kick_no,score_diff,shootout_score_diff,foot,end_x,end_y,end_z,outcome,is_goal,statsbomb_xg
+3888720,1974-07-07,18:00:00.000,56,FIFA World Cup,1974,Netherlands,Germany,39721,Johan Neeskens,Sepp Maier,1,1,0,0,0,0,Right Foot,120.0,40.4,0.9,Goal,1,0.7835
+3888720,1974-07-07,18:00:00.000,917,FIFA World Cup,1974,Germany,Netherlands,38610,Paul Breitner,Jan Jongbloed,1,25,0,0,-1,0,Right Foot,120.0,36.9,0.2,Goal,1,0.7835
+3888754,1978-04-19,21:00:00.000,322,Copa del Rey,1977/1978,Barcelona,Las Palmas,397775,Carles Rexach i Cerdà,Daniel Alberto Carnevali,1,8,0,0,0,0,Right Foot,120.0,43.2,0.2,Goal,1,0.7835
+3888787,1979-09-07,19:00:00.000,2801,FIFA U20 World Cup,1979,Argentina U20,Soviet Union U20,397991,Hugo Alvez,Viktor Chanov,2,72,0,0,-1,0,Right Foot,120.0,39.9,0.3,Goal,1,0.7835
+3750245,1989-03-15,18:30:00.000,311,UEFA Europa League,1988/1989,Napoli,Juventus W,38641,Diego Armando Maradona,Stefano Tacconi,1,9,0,0,0,0,Left Foot,120.0,43.3,0.2,Goal,1,0.7835
+3887188,1989-05-03,21:30:00.000,2210,UEFA Europa League,1988/1989,Napoli,VfB Stuttgart,38641,Diego Armando Maradona,Eike Immel,2,68,0,0,-1,0,Left Foot,120.0,37.4,0.9,Goal,1,0.7835
+3749493,2003-08-16,13:00:00.000,1081,Premier League,2003/2004,Arsenal,Everton,15516,Thierry Henry,Richard Wright,1,34,0,0,0,0,Right Foot,120.0,38.1,0.2,Goal,1,0.7835
+3749296,2003-09-13,13:00:00.000,1343,Premier League,2003/2004,Arsenal,Portsmouth,15516,Thierry Henry,Shaka Hislop,1,38,0,0,-1,0,Right Foot,120.0,41.8,0.7,Goal,1,0.7835
+3749552,2003-09-21,17:05:00.000,3541,Premier League,2003/2004,Manchester United,Arsenal,19729,Ruud van Nistelrooy,Jens Lehmann,2,93,0,0,0,0,Right Foot,120.0,37.5,2.9,Post,0,0.7835
+3749528,2003-09-26,21:00:00.000,2739,Premier League,2003/2004,Arsenal,Newcastle United,15516,Thierry Henry,Shay Given,2,79,0,0,0,0,Right Foot,120.0,39.6,0.5,Goal,1,0.7835
+3749526,2003-10-26,13:00:00.000,1001,Premier League,2003/2004,Charlton Athletic,Arsenal,40375,Paolo Di Canio,Jens Lehmann,1,26,0,0,0,0,Right Foot,120.0,39.2,1.7,Goal,1,0.7835
+3749153,2004-01-10,16:00:00.000,1382,Premier League,2003/2004,Arsenal,Middlesbrough,15516,Thierry Henry,Mark Schwarzer,1,37,0,0,0,0,Right Foot,120.0,42.6,0.1,Goal,1,0.7835
+3749153,2004-01-10,16:00:00.000,3325,Premier League,2003/2004,Middlesbrough,Arsenal,40252,Massimo Maccarone,Jens Lehmann,2,85,0,0,-4,0,Right Foot,120.0,37.3,1.8,Goal,1,0.7835
+3749133,2004-01-18,13:00:00.000,1924,Premier League,2003/2004,Arsenal,Aston Villa,15516,Thierry Henry,Thomas Løvendahl Sørensen,2,52,0,0,1,0,Right Foot,120.0,43.1,1.5,Goal,1,0.7835
+3749453,2004-04-16,21:00:00.000,1292,Premier League,2003/2004,Arsenal,Leeds United,15516,Thierry Henry,Paul Robinson,1,32,0,0,2,0,Right Foot,120.0,40.9,1.7,Goal,1,0.7835
+3749068,2004-04-25,17:05:00.000,3131,Premier League,2003/2004,Tottenham Hotspur,Arsenal,11348,Robbie Keane,Jens Lehmann,2,93,0,0,-1,0,Right Foot,120.0,43.1,1.5,Goal,1,0.7835
+3749257,2004-05-15,16:00:00.000,1870,Premier League,2003/2004,Arsenal,Leicester City,15516,Thierry Henry,Ian Walker,2,46,0,0,-1,0,Right Foot,120.0,37.4,0.3,Goal,1,0.7835
+68313,2004-10-24,19:00:00.000,1352,La Liga,2004/2005,Barcelona,Osasuna,25879,Ronaldo de Assis Moreira,Ricardo Sanzol Goñi,1,43,0,0,1,0,Right Foot,120.0,36.5,0.6,Goal,1,0.7835
+2302764,2005-05-25,,2369,Champions League,2004/2005,Liverpool,AC Milan,20133,Xabier Alonso Olano,Nelson de Jesus da Silva,2,59,0,0,-1,0,Right Foot,120.0,37.4,0.0,Saved,0,0.7835
+2302764,2005-05-25,,4631,Champions League,2004/2005,AC Milan,Liverpool,34385,Claudio Santos,Jerzy Dudek,5,120,1,1,0,0,Left Foot,120.0,36.4,3.9,Off T,0,0.7835
+2302764,2005-05-25,,4633,Champions League,2004/2005,Liverpool,AC Milan,18103,Dietmar Hamann,Nelson de Jesus da Silva,5,120,1,1,0,0,Right Foot,120.0,36.6,1.7,Goal,1,0.7835
+2302764,2005-05-25,,4635,Champions League,2004/2005,AC Milan,Liverpool,19849,Andrea Pirlo,Jerzy Dudek,5,121,1,2,0,-1,Right Foot,118.7,37.7,0.5,Saved,0,0.7835
+2302764,2005-05-25,,4637,Champions League,2004/2005,Liverpool,AC Milan,34384,Djibril Cissé,Nelson de Jesus da Silva,5,122,1,2,0,1,Right Foot,120.0,42.3,0.5,Goal,1,0.7835
+2302764,2005-05-25,,4639,Champions League,2004/2005,AC Milan,Liverpool,15526,Jon Dahl Tomasson,Jerzy Dudek,5,123,1,3,0,-2,Right Foot,120.0,37.9,0.3,Goal,1,0.7835
+2302764,2005-05-25,,4641,Champions League,2004/2005,Liverpool,AC Milan,34386,John Arne Semundseth Riise,Nelson de Jesus da Silva,5,124,1,3,0,1,Left Foot,119.3,37.0,0.1,Saved,0,0.7835
+2302764,2005-05-25,,4643,Champions League,2004/2005,AC Milan,Liverpool,26712,Ricardo Izecson dos Santos Leite,Jerzy Dudek,5,125,1,4,0,-1,Right Foot,120.0,37.9,2.0,Goal,1,0.7835
+2302764,2005-05-25,,4645,Champions League,2004/2005,Liverpool,AC Milan,15280,Vladimir Smicer,Nelson de Jesus da Silva,5,125,1,4,0,0,Right Foot,120.0,42.2,0.8,Goal,1,0.7835
+68317,2005-10-01,20:00:00.000,2650,La Liga,2005/2006,Barcelona,Real Zaragoza,25879,Ronaldo de Assis Moreira,César Sánchez Domínguez,2,78,0,0,-2,0,Right Foot,120.0,36.9,0.4,Goal,1,0.7835
+69164,2005-10-26,20:30:00.000,2750,La Liga,2005/2006,Barcelona,Málaga,25879,Ronaldo de Assis Moreira,Francesc Arnau,2,80,0,0,0,0,Right Foot,120.0,36.4,2.4,Goal,1,0.7835
+68354,2005-11-27,19:00:00.000,129,La Liga,2005/2006,Barcelona,Racing Santander,25879,Ronaldo de Assis Moreira,Dudú Aouate,1,3,0,0,0,0,Right Foot,119.2,38.1,0.4,Saved,0,0.7835
+68354,2005-11-27,19:00:00.000,2332,La Liga,2005/2006,Barcelona,Racing Santander,25879,Ronaldo de Assis Moreira,Dudú Aouate,2,56,0,0,2,0,Right Foot,120.0,36.7,2.0,Goal,1,0.7835
+68354,2005-11-27,19:00:00.000,2758,La Liga,2005/2006,Racing Santander,Barcelona,26144,Francisco Javier Casquero Paredes,Víctor Valdés Arribas,2,70,0,0,-4,0,Right Foot,119.9,42.7,0.2,Goal,1,0.7835
+68322,2005-12-17,20:00:00.000,1757,La Liga,2005/2006,Barcelona,Cádiz,19298,Samuel Eto''o Fils,Armando Riveiro de Aguilar Malda,1,47,0,0,1,0,Right Foot,120.0,37.2,1.0,Goal,1,0.7835
+68342,2006-01-15,19:00:00.000,1319,La Liga,2005/2006,Barcelona,Athletic Club,25879,Ronaldo de Assis Moreira,Iñaki Lafuente Sancha,1,37,0,0,-1,0,Right Foot,120.0,42.5,0.3,Goal,1,0.7835
+68324,2006-01-22,17:00:00.000,2634,La Liga,2005/2006,Barcelona,Deportivo Alavés,25879,Ronaldo de Assis Moreira,Franco Costanzo,2,68,0,0,1,0,Right Foot,120.0,35.5,1.7,Off T,0,0.7835
+68351,2006-02-25,22:00:00.000,3103,La Liga,2005/2006,Barcelona,Real Zaragoza,25879,Ronaldo de Assis Moreira,César Sánchez Domínguez,2,79,0,0,0,0,Right Foot,120.0,43.3,0.3,Goal,1,0.7835
+68340,2006-09-17,20:00:00.000,3244,La Liga,2006/2007,Barcelona,Racing Santander,25879,Ronaldo de Assis Moreira,Felipe Melo de Carvalho,2,91,0,0,2,0,Right Foot,120.0,43.6,0.6,Goal,1,0.7835
+68329,2006-10-15,19:00:00.000,1112,La Liga,2006/2007,Barcelona,Sevilla,25879,Ronaldo de Assis Moreira,Andrés Palop Cervera,1,27,0,0,0,0,Right Foot,120.0,43.6,0.3,Goal,1,0.7835
+69174,2006-11-04,22:00:00.000,1571,La Liga,2006/2007,Barcelona,RC Deportivo La Coruña,25879,Ronaldo de Assis Moreira,Dudú Aouate,1,39,0,0,0,0,Right Foot,120.0,43.5,0.2,Goal,1,0.7835
+69174,2006-11-04,22:00:00.000,2704,La Liga,2006/2007,RC Deportivo La Coruña,Barcelona,25947,Fabián Larry Estoyanoff Poggio,Víctor Valdés Arribas,2,72,0,0,-1,0,Right Foot,119.3,43.1,0.4,Saved,0,0.7835
+69154,2007-02-11,19:00:00.000,979,La Liga,2006/2007,Racing Santander,Barcelona,6891,Ezequiel Marcelo Garay,Víctor Valdés Arribas,1,25,0,0,0,0,Right Foot,119.6,37.0,0.6,Saved,0,0.7835
+68334,2007-03-03,20:00:00.000,1198,La Liga,2006/2007,Barcelona,Sevilla,25879,Ronaldo de Assis Moreira,Andrés Palop Cervera,1,28,0,0,1,0,Right Foot,119.3,38.7,0.6,Saved,0,0.7835
+68335,2007-03-10,22:00:00.000,482,La Liga,2006/2007,Real Madrid,Barcelona,19729,Ruud van Nistelrooy,Víctor Valdés Arribas,1,12,0,0,0,0,Right Foot,120.0,42.4,0.1,Goal,1,0.7835
+69159,2007-04-15,19:00:00.000,1324,La Liga,2006/2007,Mallorca,Barcelona,25997,Jonás Manuel Gutiérrez,Víctor Valdés Arribas,1,30,0,0,0,0,Right Foot,118.8,38.1,0.3,Saved,0,0.7835
+69162,2007-05-13,19:00:00.000,199,La Liga,2006/2007,Barcelona,Real Betis,25879,Ronaldo de Assis Moreira,Pedro Gonzalez Contreras Cano,1,4,0,0,0,0,Right Foot,120.0,37.5,2.3,Goal,1,0.7835
+69169,2007-09-02,19:00:00.000,1362,La Liga,2007/2008,Barcelona,Athletic Club,25879,Ronaldo de Assis Moreira,Gorka Iraizoz Moreno,1,34,0,0,1,0,Right Foot,120.0,36.4,0.1,Goal,1,0.7835
+69148,2007-09-22,22:00:00.000,2829,La Liga,2007/2008,Barcelona,Sevilla,5503,Lionel Andrés Messi Cuccittini,Andrés Palop Cervera,2,79,0,0,1,0,Left Foot,120.0,43.3,0.2,Goal,1,0.7835
+69151,2007-09-29,22:00:00.000,2607,La Liga,2007/2008,Levante UD,Barcelona,26399,Emilio José Viqueira Moure,Víctor Valdés Arribas,2,71,0,0,-4,0,Right Foot,120.0,43.5,0.2,Goal,1,0.7835
+68364,2007-10-20,20:00:00.000,587,La Liga,2007/2008,Villarreal,Barcelona,20135,Marcos Antonio Senna da Silva,Víctor Valdés Arribas,1,12,0,0,1,0,Right Foot,120.0,41.8,1.2,Goal,1,0.7835
+68364,2007-10-20,20:00:00.000,1553,La Liga,2007/2008,Villarreal,Barcelona,20135,Marcos Antonio Senna da Silva,Víctor Valdés Arribas,1,34,0,0,1,0,Right Foot,120.0,40.2,0.2,Goal,1,0.7835
+69158,2007-10-28,19:00:00.000,2968,La Liga,2007/2008,Barcelona,Almería,5503,Lionel Andrés Messi Cuccittini,David Cobeño Iglesias,2,80,0,0,1,0,Left Foot,120.0,41.8,1.5,Goal,1,0.7835
+69184,2007-11-24,20:00:00.000,3127,La Liga,2007/2008,Barcelona,Recreativo Huelva,5503,Lionel Andrés Messi Cuccittini,Stefano Sorrentino,2,81,0,0,2,0,Left Foot,120.0,37.4,0.2,Goal,1,0.7835
+69170,2007-12-09,21:00:00.000,1742,La Liga,2007/2008,Barcelona,RC Deportivo La Coruña,25879,Ronaldo de Assis Moreira,Gustavo Adolfo Munúa Vera,1,40,0,0,-1,0,Right Foot,120.0,43.5,0.2,Goal,1,0.7835
+69182,2008-02-16,20:00:00.000,1734,La Liga,2007/2008,Real Zaragoza,Barcelona,19294,Diego Alberto Milito,Víctor Valdés Arribas,1,42,0,0,-1,0,Right Foot,120.0,39.0,3.5,Off T,0,0.7835
+69182,2008-02-16,20:00:00.000,3190,La Liga,2007/2008,Barcelona,Real Zaragoza,25879,Ronaldo de Assis Moreira,César Sánchez Domínguez,2,82,0,0,0,0,Right Foot,120.0,43.6,1.3,Goal,1,0.7835
+68360,2008-02-24,19:00:00.000,1614,La Liga,2007/2008,Levante UD,Barcelona,26181,Rahamat Riga Mustapha,Víctor Valdés Arribas,1,40,0,0,-1,0,Right Foot,120.0,36.8,0.2,Goal,1,0.7835
+68365,2008-03-01,20:00:00.000,2464,La Liga,2007/2008,Atlético Madrid,Barcelona,26199,Diego Forlán Corazo,Víctor Valdés Arribas,2,61,0,0,1,0,Right Foot,120.0,41.8,0.2,Goal,1,0.7835
+69141,2008-05-04,19:00:00.000,217,La Liga,2007/2008,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Timo Hildebrand,1,5,0,0,0,0,Left Foot,120.0,41.8,0.2,Goal,1,0.7835
+68361,2008-05-07,22:00:00.000,2828,La Liga,2007/2008,Real Madrid,Barcelona,19729,Ruud van Nistelrooy,Víctor Valdés Arribas,2,77,0,0,3,0,Right Foot,120.0,43.6,0.4,Goal,1,0.7835
+69186,2008-05-17,22:00:00.000,3331,La Liga,2007/2008,Real Murcia CF,Barcelona,26243,Iván Daniel Alonso Vallejo,José Manuel Pinto Colorado,2,80,0,0,-4,0,Left Foot,120.0,41.5,2.0,Goal,1,0.7835
+69215,2008-09-13,20:00:00.000,2799,La Liga,2008/2009,Barcelona,Racing Santander,5503,Lionel Andrés Messi Cuccittini,Antonio Rodríguez Martínez,2,70,0,0,0,0,Left Foot,120.0,37.2,0.2,Goal,1,0.7835
+69211,2008-09-27,20:00:00.000,2930,La Liga,2008/2009,Barcelona,Espanyol,5503,Lionel Andrés Messi Cuccittini,Idriss Carlos Kameni,2,98,0,0,0,0,Left Foot,120.0,42.5,0.0,Goal,1,0.7835
+69212,2008-10-04,20:00:00.000,176,La Liga,2008/2009,Barcelona,Atlético Madrid,19298,Samuel Eto''o Fils,Grégory Coupet,1,5,0,0,1,0,Right Foot,120.0,36.4,0.2,Goal,1,0.7835
+69225,2008-12-13,20:00:00.000,2754,La Liga,2008/2009,Barcelona,Real Madrid,19298,Samuel Eto''o Fils,Iker Casillas Fernández,2,69,0,0,0,0,Right Foot,119.8,43.4,0.5,Saved,0,0.7835
+69183,2009-01-17,20:00:00.000,3227,La Liga,2008/2009,Barcelona,RC Deportivo La Coruña,19298,Samuel Eto''o Fils,Juan Antonio Rodríguez Villamuela,2,86,0,0,4,0,Right Foot,120.0,36.5,1.7,Goal,1,0.7835
+69209,2009-02-01,17:00:00.000,2332,La Liga,2008/2009,Racing Santander,Barcelona,26074,Nikola Žigić,Víctor Valdés Arribas,2,55,0,0,0,0,Right Foot,120.0,36.7,0.0,Goal,1,0.7835
+69195,2009-02-14,20:00:00.000,1434,La Liga,2008/2009,Barcelona,Real Betis,19298,Samuel Eto''o Fils,Ricardo Alexandre Martins Soares Pereira,1,47,0,0,-2,0,Right Foot,119.4,37.4,0.6,Saved,0,0.7835
+69185,2009-03-01,19:00:00.000,2872,La Liga,2008/2009,Atlético Madrid,Barcelona,26199,Diego Forlán Corazo,Víctor Valdés Arribas,2,78,0,0,-1,0,Right Foot,120.0,36.7,0.9,Goal,1,0.7835
+69216,2009-03-07,20:00:00.000,1182,La Liga,2008/2009,Barcelona,Athletic Club,5503,Lionel Andrés Messi Cuccittini,Gorka Iraizoz Moreno,1,31,0,0,1,0,Left Foot,120.0,37.3,1.5,Goal,1,0.7835
+69222,2009-04-11,18:00:00.000,2859,La Liga,2008/2009,Barcelona,Recreativo Huelva,5503,Lionel Andrés Messi Cuccittini,Asier Riesgo Unamuno,2,80,0,0,2,0,Left Foot,119.4,37.9,0.2,Saved,0,0.7835
+69217,2009-05-10,19:03:00.000,3200,La Liga,2008/2009,Villarreal,Barcelona,26192,Matías Ariel Fernández Fernández,Víctor Valdés Arribas,2,77,0,0,-2,0,Right Foot,120.0,36.0,2.0,Goal,1,0.7835
+69250,2009-11-07,20:00:00.000,2928,La Liga,2009/2010,Barcelona,Mallorca,5503,Lionel Andrés Messi Cuccittini,Dudú Aouate,2,86,0,0,2,0,Left Foot,120.0,44.0,0.4,Goal,1,0.7835
+69240,2010-02-06,20:00:00.000,3622,La Liga,2009/2010,Getafe,Barcelona,26009,Roberto Soldado Rillo,Víctor Valdés Arribas,2,93,0,0,-2,0,Right Foot,120.0,38.5,0.1,Goal,1,0.7835
+69227,2010-03-21,21:00:00.000,3330,La Liga,2009/2010,Barcelona,Real Zaragoza,3672,Zlatan Ibrahimović,Roberto Jiménez Gago,2,90,0,0,1,0,Right Foot,120.0,36.8,0.3,Goal,1,0.7835
+69286,2010-08-29,19:00:00.000,1317,La Liga,2010/2011,Racing Santander,Barcelona,26490,Mohamed Gasana Tchité,Víctor Valdés Arribas,1,35,0,0,-2,0,Right Foot,119.3,37.0,1.3,Saved,0,0.7835
+69270,2010-11-07,19:00:00.000,3013,La Liga,2010/2011,Getafe,Barcelona,24507,Manuel del Moral Fernández,Víctor Valdés Arribas,2,69,0,0,-3,0,Right Foot,120.0,36.5,1.0,Goal,1,0.7835
+69307,2010-12-04,20:45:00.000,3548,La Liga,2010/2011,Barcelona,Osasuna,5503,Lionel Andrés Messi Cuccittini,Ricardo López Felipe,2,83,0,0,2,0,Left Foot,120.0,43.5,0.0,Goal,1,0.7835
+69295,2011-01-22,18:00:00.000,1498,La Liga,2010/2011,Barcelona,Racing Santander,5503,Lionel Andrés Messi Cuccittini,Antonio Rodríguez Martínez,1,32,0,0,1,0,Left Foot,120.0,43.4,0.1,Goal,1,0.7835
+69282,2011-02-20,21:00:00.000,2438,La Liga,2010/2011,Athletic Club,Barcelona,26031,Andoni Iraola Sagarna,José Manuel Pinto Colorado,2,49,0,0,-1,0,Right Foot,120.0,43.2,0.4,Goal,1,0.7835
+69305,2011-04-09,20:00:00.000,2268,La Liga,2010/2011,Barcelona,Almería,5503,Lionel Andrés Messi Cuccittini,Diego Alves Carreira,2,52,0,0,-1,0,Left Foot,120.0,42.1,0.8,Goal,1,0.7835
+69245,2011-04-16,22:00:00.000,2129,La Liga,2010/2011,Barcelona,Real Madrid,5503,Lionel Andrés Messi Cuccittini,Iker Casillas Fernández,2,52,0,0,0,0,Left Foot,120.0,41.7,1.3,Goal,1,0.7835
+69245,2011-04-16,22:00:00.000,3260,La Liga,2010/2011,Real Madrid,Barcelona,5207,Cristiano Ronaldo dos Santos Aveiro,Víctor Valdés Arribas,2,81,0,0,-1,0,Right Foot,120.0,43.2,0.9,Goal,1,0.7835
+69246,2011-04-30,18:00:00.000,3261,La Liga,2010/2011,Real Sociedad,Barcelona,6690,Xabier Prieto Argarate,José Manuel Pinto Colorado,2,81,0,0,0,0,Right Foot,120.0,39.1,1.5,Goal,1,0.7835
+69329,2011-10-22,22:00:00.000,4084,La Liga,2011/2012,Barcelona,Sevilla,5503,Lionel Andrés Messi Cuccittini,Javier Varas Herrera,2,94,0,0,0,0,Left Foot,119.4,43.3,0.9,Saved,0,0.7835
+69314,2011-10-29,20:00:00.000,540,La Liga,2011/2012,Barcelona,Mallorca,5503,Lionel Andrés Messi Cuccittini,Dudú Aouate,1,12,0,0,0,0,Left Foot,120.0,42.9,2.3,Goal,1,0.7835
+69327,2012-01-15,19:30:00.000,3883,La Liga,2011/2012,Barcelona,Real Betis,5503,Lionel Andrés Messi Cuccittini,Casto Espinosa Barriga,2,85,0,0,1,0,Left Foot,120.0,38.0,1.3,Goal,1,0.7835
+69322,2012-03-11,18:00:00.000,2483,La Liga,2011/2012,Barcelona,Racing Santander,5503,Lionel Andrés Messi Cuccittini,Mario Fernández Cuesta,2,55,0,0,1,0,Left Foot,120.0,42.5,0.2,Goal,1,0.7835
+70225,2012-03-20,21:00:00.000,2744,La Liga,2011/2012,Granada,Barcelona,26780,Guilherme Magdalena Siqueira,Víctor Valdés Arribas,2,61,0,0,-1,0,Left Foot,120.0,38.0,0.2,Goal,1,0.7835
+70225,2012-03-20,21:00:00.000,3619,La Liga,2011/2012,Granada,Barcelona,26780,Guilherme Magdalena Siqueira,Víctor Valdés Arribas,2,88,0,0,-3,0,Left Foot,120.0,43.6,0.2,Goal,1,0.7835
+69323,2012-03-31,22:00:00.000,2699,La Liga,2011/2012,Barcelona,Athletic Club,5503,Lionel Andrés Messi Cuccittini,Gorka Iraizoz Moreno,2,57,0,0,1,0,Left Foot,120.0,43.2,0.2,Goal,1,0.7835
+70219,2012-04-07,20:00:00.000,1001,La Liga,2011/2012,Real Zaragoza,Barcelona,26020,Ángel Lafita Castillo,Víctor Valdés Arribas,1,23,0,0,0,0,Right Foot,119.0,42.7,0.5,Saved,0,0.7835
+70219,2012-04-07,20:00:00.000,3056,La Liga,2011/2012,Barcelona,Real Zaragoza,5503,Lionel Andrés Messi Cuccittini,Roberto Jiménez Gago,2,85,0,0,1,0,Left Foot,120.0,38.8,1.9,Goal,1,0.7835
+70221,2012-04-14,22:00:00.000,959,La Liga,2011/2012,Levante UD,Barcelona,26226,José Javier Barkero Saludes,Víctor Valdés Arribas,1,22,0,0,0,0,Left Foot,120.0,37.6,0.2,Goal,1,0.7835
+70221,2012-04-14,22:00:00.000,2846,La Liga,2011/2012,Barcelona,Levante UD,5503,Lionel Andrés Messi Cuccittini,Gustavo Adolfo Munúa Vera,2,71,0,0,0,0,Left Foot,120.0,42.2,2.1,Goal,1,0.7835
+69340,2012-05-02,20:00:00.000,1635,La Liga,2011/2012,Barcelona,Málaga,5503,Lionel Andrés Messi Cuccittini,Idriss Carlos Kameni,1,34,0,0,0,0,Left Foot,120.0,38.7,0.2,Goal,1,0.7835
+69340,2012-05-02,20:00:00.000,2619,La Liga,2011/2012,Barcelona,Málaga,5503,Lionel Andrés Messi Cuccittini,Idriss Carlos Kameni,2,58,0,0,1,0,Left Foot,120.0,43.4,1.9,Goal,1,0.7835
+69320,2012-05-05,21:00:00.000,2766,La Liga,2011/2012,Barcelona,Espanyol,5503,Lionel Andrés Messi Cuccittini,Cristian Darío Álvarez,2,63,0,0,1,0,Left Foot,120.0,43.8,0.2,Goal,1,0.7835
+69320,2012-05-05,21:00:00.000,3233,La Liga,2011/2012,Barcelona,Espanyol,5503,Lionel Andrés Messi Cuccittini,Cristian Darío Álvarez,2,78,0,0,3,0,Left Foot,120.0,43.4,1.3,Goal,1,0.7835
+18237,2012-05-19,20:45:00.000,3711,Champions League,2011/2012,Bayern Munich,Chelsea,8218,Arjen Robben,Petr Čech,3,94,0,0,0,0,Left Foot,120.0,42.0,0.5,Saved,0,0.7835
+18237,2012-05-19,20:45:00.000,4674,Champions League,2011/2012,Bayern Munich,Chelsea,19295,Philipp Lahm,Petr Čech,5,120,1,1,0,0,Right Foot,120.0,43.4,1.7,Goal,1,0.7835
+18237,2012-05-19,20:45:00.000,4676,Champions League,2011/2012,Chelsea,Bayern Munich,3294,Juan Manuel Mata García,Manuel Neuer,5,120,1,1,0,-1,Left Foot,119.0,41.3,0.5,Saved,0,0.7835
+18237,2012-05-19,20:45:00.000,4678,Champions League,2011/2012,Bayern Munich,Chelsea,5565,Mario Gómez García,Petr Čech,5,121,1,2,0,1,Right Foot,119.0,43.2,0.2,Goal,1,0.7835
+18237,2012-05-19,20:45:00.000,4680,Champions League,2011/2012,Chelsea,Bayern Munich,3956,David Luiz Moreira Marinho,Manuel Neuer,5,122,1,2,0,-2,Right Foot,119.0,43.6,2.0,Goal,1,0.7835
+18237,2012-05-19,20:45:00.000,4682,Champions League,2011/2012,Bayern Munich,Chelsea,5570,Manuel Neuer,Petr Čech,5,123,1,3,0,1,Right Foot,119.0,36.6,0.5,Goal,1,0.7835
+18237,2012-05-19,20:45:00.000,4684,Champions League,2011/2012,Chelsea,Bayern Munich,20330,Frank Lampard,Manuel Neuer,5,123,1,3,0,-2,Right Foot,119.0,40.1,1.8,Goal,1,0.7835
+18237,2012-05-19,20:45:00.000,4686,Champions League,2011/2012,Bayern Munich,Chelsea,19289,Ivica Olić,Petr Čech,5,124,1,4,0,1,Left Foot,119.0,42.6,1.2,Saved,0,0.7835
+18237,2012-05-19,20:45:00.000,4688,Champions League,2011/2012,Chelsea,Bayern Munich,12529,Ashley Cole,Manuel Neuer,5,125,1,4,0,-1,Left Foot,120.0,43.8,1.2,Goal,1,0.7835
+18237,2012-05-19,20:45:00.000,4690,Champions League,2011/2012,Bayern Munich,Chelsea,18414,Bastian Schweinsteiger,Petr Čech,5,126,1,5,0,0,Right Foot,119.0,43.2,0.9,Saved,0,0.7835
+18237,2012-05-19,20:45:00.000,4692,Champions League,2011/2012,Chelsea,Bayern Munich,20352,Didier Yves Drogba Tébily,Manuel Neuer,5,127,1,5,0,0,Right Foot,120.0,36.8,0.2,Goal,1,0.7835
+70292,2012-09-15,20:00:00.000,2871,La Liga,2012/2013,Barcelona,Getafe,5503,Lionel Andrés Messi Cuccittini,Miguel Ángel Moyà Rumbo,2,73,0,0,1,0,Left Foot,120.0,42.4,1.3,Goal,1,0.7835
+70304,2012-10-20,20:00:00.000,1249,La Liga,2012/2013,RC Deportivo La Coruña,Barcelona,10325,Luís Miguel Afonso Fernandes,Víctor Valdés Arribas,1,25,0,0,-3,0,Right Foot,120.0,42.5,1.4,Goal,1,0.7835
+266724,2012-11-11,17:50:00.000,2603,La Liga,2012/2013,Mallorca,Barcelona,23791,Víctor Casadesús Castaño,Víctor Valdés Arribas,2,57,0,0,-2,0,Right Foot,120.0,40.2,0.5,Goal,1,0.7835
+70280,2012-11-25,21:00:00.000,4245,La Liga,2012/2013,Levante UD,Barcelona,26226,José Javier Barkero Saludes,Víctor Valdés Arribas,2,86,0,0,-4,0,Left Foot,119.0,37.7,0.5,Saved,0,0.7835
+266433,2013-01-06,19:00:00.000,1325,La Liga,2012/2013,Barcelona,Espanyol,5503,Lionel Andrés Messi Cuccittini,Francisco Casilla Cortés,1,28,0,0,3,0,Left Foot,120.0,37.5,0.2,Goal,1,0.7835
+70260,2013-01-27,19:00:00.000,933,La Liga,2012/2013,Barcelona,Osasuna,5503,Lionel Andrés Messi Cuccittini,Andrés Eduardo Fernández Moreno,1,27,0,0,0,0,Left Foot,120.0,36.6,0.5,Goal,1,0.7835
+70282,2013-02-03,19:00:00.000,1786,La Liga,2012/2013,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Vicente Guaita Panadero,1,38,0,0,-1,0,Left Foot,120.0,36.7,2.3,Goal,1,0.7835
+18240,2013-05-25,20:45:00.000,2621,Champions League,2012/2013,Borussia Dortmund,Bayern Munich,10287,İlkay Gündoğan,Manuel Neuer,2,67,0,0,-1,0,Right Foot,120.0,43.0,0.2,Goal,1,0.7835
+70277,2013-08-18,19:00:00.000,1665,La Liga,2013/2014,Barcelona,Levante UD,5503,Lionel Andrés Messi Cuccittini,Keylor Navas Gamboa,1,41,0,0,4,0,Left Foot,120.0,37.1,1.0,Goal,1,0.7835
+70302,2013-09-21,20:00:00.000,1297,La Liga,2013/2014,Rayo Vallecano,Barcelona,26848,Roberto Trashorras Gayoso,Víctor Valdés Arribas,1,35,0,0,-1,0,Right Foot,119.5,36.9,1.7,Saved,0,0.7835
+266883,2013-11-10,21:00:00.000,3751,La Liga,2013/2014,Real Betis,Barcelona,6630,Jorge Molina Vidal,Víctor Valdés Arribas,2,91,0,0,-4,0,Right Foot,120.0,36.6,1.6,Goal,1,0.7835
+266613,2014-02-01,16:00:00.000,2482,La Liga,2013/2014,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Diego Alves Carreira,2,53,0,0,-1,0,Left Foot,120.0,43.8,2.4,Goal,1,0.7835
+265857,2014-03-23,21:00:00.000,2511,La Liga,2013/2014,Real Madrid,Barcelona,5207,Cristiano Ronaldo dos Santos Aveiro,Víctor Valdés Arribas,2,54,0,0,0,0,Right Foot,120.0,36.4,0.3,Goal,1,0.7835
+265857,2014-03-23,21:00:00.000,2870,La Liga,2013/2014,Barcelona,Real Madrid,5503,Lionel Andrés Messi Cuccittini,Diego López Rodríguez,2,64,0,0,-1,0,Left Foot,120.0,43.3,1.4,Goal,1,0.7835
+265857,2014-03-23,21:00:00.000,3608,La Liga,2013/2014,Barcelona,Real Madrid,5503,Lionel Andrés Messi Cuccittini,Diego López Rodríguez,2,83,0,0,0,0,Left Foot,120.0,43.7,2.4,Goal,1,0.7835
+70306,2014-03-29,16:00:00.000,3258,La Liga,2013/2014,Barcelona,Espanyol,5503,Lionel Andrés Messi Cuccittini,Francisco Casilla Cortés,2,76,0,0,0,0,Left Foot,120.0,37.3,0.3,Goal,1,0.7835
+267368,2014-04-05,18:00:00.000,657,La Liga,2013/2014,Barcelona,Real Betis,5503,Lionel Andrés Messi Cuccittini,Antonio Adán Garrido,1,14,0,0,0,0,Left Foot,120.0,38.4,0.2,Goal,1,0.7835
+267368,2014-04-05,18:00:00.000,3581,La Liga,2013/2014,Barcelona,Real Betis,5503,Lionel Andrés Messi Cuccittini,Antonio Adán Garrido,2,85,0,0,1,0,Left Foot,119.5,42.3,0.9,Saved,0,0.7835
+18241,2014-05-24,20:45:00.000,4252,Champions League,2013/2014,Real Madrid,Atlético Madrid,5207,Cristiano Ronaldo dos Santos Aveiro,Thibaut Courtois,4,119,0,0,2,0,Right Foot,120.0,42.4,1.5,Goal,1,0.7835
+266770,2014-09-21,21:00:00.000,1545,La Liga,2014/2015,Barcelona,Levante UD,5503,Lionel Andrés Messi Cuccittini,Jesús Fernández Collado,1,41,0,0,1,0,Left Foot,120.0,35.5,1.6,Off T,0,0.7835
+267085,2014-10-25,18:00:00.000,1347,La Liga,2014/2015,Real Madrid,Barcelona,5207,Cristiano Ronaldo dos Santos Aveiro,Claudio Andrés Bravo Muñoz,1,33,0,0,-1,0,Right Foot,120.0,43.0,0.4,Goal,1,0.7835
+70303,2015-01-11,21:00:00.000,2145,La Liga,2014/2015,Atlético Madrid,Barcelona,5472,Mario Mandžukić,Claudio Andrés Bravo Muñoz,2,56,0,0,-2,0,Right Foot,120.0,39.6,2.4,Goal,1,0.7835
+266794,2015-01-24,18:00:00.000,2174,La Liga,2014/2015,Barcelona,Elche,5503,Lionel Andrés Messi Cuccittini,Przemysław Tytoń,2,54,0,0,1,0,Left Foot,120.0,37.7,0.2,Goal,1,0.7835
+266741,2015-02-15,17:00:00.000,2569,La Liga,2014/2015,Barcelona,Levante UD,5503,Lionel Andrés Messi Cuccittini,Diego Mariño Villar,2,64,0,0,3,0,Left Foot,120.0,43.3,0.0,Goal,1,0.7835
+267343,2015-02-28,16:00:00.000,1811,La Liga,2014/2015,Granada,Barcelona,25707,Francisco Manuel Rico Castro,Claudio Andrés Bravo Muñoz,2,52,0,0,-2,0,Right Foot,120.0,43.6,1.6,Goal,1,0.7835
+266916,2015-03-08,12:00:00.000,2088,La Liga,2014/2015,Barcelona,Rayo Vallecano,5503,Lionel Andrés Messi Cuccittini,Cristian Darío Álvarez,2,55,0,0,2,0,Left Foot,120.0,43.5,0.0,Goal,1,0.7835
+266916,2015-03-08,12:00:00.000,2964,La Liga,2014/2015,Rayo Vallecano,Barcelona,6879,Alberto Bueno Calvo,Claudio Andrés Bravo Muñoz,2,80,0,0,-5,0,Right Foot,120.0,39.5,2.0,Goal,1,0.7835
+266967,2015-03-14,18:00:00.000,1425,La Liga,2014/2015,Barcelona,Eibar,5503,Lionel Andrés Messi Cuccittini,Jaime Jiménez Merlo,1,30,0,0,0,0,Left Foot,120.0,42.6,1.6,Goal,1,0.7835
+266525,2015-04-18,16:00:00.000,390,La Liga,2014/2015,Valencia,Barcelona,6595,Daniel Parejo Muñoz,Claudio Andrés Bravo Muñoz,1,9,0,0,-1,0,Right Foot,119.5,37.9,0.4,Saved,0,0.7835
+265963,2015-04-28,20:00:00.000,444,La Liga,2014/2015,Barcelona,Getafe,5503,Lionel Andrés Messi Cuccittini,Vicente Guaita Panadero,1,8,0,0,0,0,Left Foot,120.0,40.4,1.9,Goal,1,0.7835
+265866,2015-05-02,16:00:00.000,3499,La Liga,2014/2015,Barcelona,Córdoba CF,4320,Neymar da Silva Santos Junior,Juan Carlos Martín Corral,2,84,0,0,6,0,Right Foot,120.0,42.5,0.0,Goal,1,0.7835
+3754237,2015-08-08,16:00:00.000,806,Premier League,2015/2016,Leicester City,Sunderland,3814,Riyad Mahrez,Costel Fane Pantilimon,1,24,0,0,2,0,Left Foot,120.0,42.8,0.0,Goal,1,0.7835
+3754078,2015-08-08,18:30:00.000,2013,Premier League,2015/2016,Swansea City,Chelsea,20521,Bafétimbi Gomis,Asmir Begović,2,54,0,0,-1,0,Right Foot,120.0,42.5,0.3,Goal,1,0.7835
+3829417,2015-08-08,21:00:00.000,1754,Ligue 1,2015/2016,Gazélec Ajaccio,Troyes,10616,Mohamed Larbi,Paul Bernardoni,1,44,0,0,0,0,Right Foot,120.0,42.7,4.2,Off T,0,0.7835
+3754270,2015-08-15,16:00:00.000,3077,Premier League,2015/2016,Stoke City,Tottenham Hotspur,3325,Marko Arnautović,Hugo Lloris,2,77,0,0,-2,0,Right Foot,120.0,37.4,0.0,Goal,1,0.7835
+3829427,2015-08-15,20:00:00.000,208,Ligue 1,2015/2016,OGC Nice,Troyes,16462,Hatem Ben Arfa,Denis Petrić,1,5,0,0,-1,0,Left Foot,120.0,36.4,0.1,Goal,1,0.7835
+3829431,2015-08-16,17:00:00.000,3418,Ligue 1,2015/2016,Lorient,Bastia,33178,Benjamin Moukandjo Bilé,Thomas Vincensini,2,90,0,0,-1,0,Right Foot,120.0,43.2,0.2,Goal,1,0.7835
+3754131,2015-08-22,16:00:00.000,1696,Premier League,2015/2016,West Ham United,AFC Bournemouth,3874,Mark Noble,Artur Boruc,2,47,0,0,-2,0,Right Foot,120.0,37.7,1.2,Goal,1,0.7835
+3754131,2015-08-22,16:00:00.000,2670,Premier League,2015/2016,AFC Bournemouth,West Ham United,3616,Callum Wilson,Darren Randolph,2,78,0,0,1,0,Right Foot,120.0,43.3,0.2,Goal,1,0.7835
+3754059,2015-08-23,14:30:00.000,597,Premier League,2015/2016,West Bromwich Albion,Chelsea,3490,James Morrison,Thibaut Courtois,1,13,0,0,0,0,Right Foot,119.6,40.1,0.4,Saved,0,0.7835
+266236,2015-08-23,18:30:00.000,1293,La Liga,2015/2016,Barcelona,Athletic Club,5503,Lionel Andrés Messi Cuccittini,Gorka Iraizoz Moreno,1,30,0,0,0,0,Left Foot,119.3,36.8,0.2,Saved,0,0.7835
+3878542,2015-08-23,20:45:00.000,1900,Serie A,2015/2016,Fiorentina,AC Milan,7139,Josip Iličić,Diego López Rodríguez,2,55,0,0,1,0,Left Foot,120.0,43.7,0.6,Goal,1,0.7835
+3878545,2015-08-23,20:45:00.000,490,Serie A,2015/2016,Sampdoria,Carpi,7000,Eder Citadin Martins,Željko Brkić,1,13,0,0,0,0,Right Foot,120.0,41.2,0.3,Goal,1,0.7835
+3878545,2015-08-23,20:45:00.000,3451,Serie A,2015/2016,Carpi,Sampdoria,387475,Andrea Lazzari,Emiliano Viviano,2,92,0,0,-3,0,Left Foot,119.1,37.9,0.5,Saved,0,0.7835
+3829443,2015-08-28,20:30:00.000,54,Ligue 1,2015/2016,Guingamp,Marseille,4799,Sloan Privat,Steve Mandanda,1,2,0,0,0,0,Left Foot,119.4,37.1,0.3,Saved,0,0.7835
+3754023,2015-08-29,16:00:00.000,2791,Premier League,2015/2016,Leicester City,AFC Bournemouth,10960,Jamie Vardy,Artur Boruc,2,85,0,0,-1,0,Right Foot,120.0,42.5,2.0,Goal,1,0.7835
+3754204,2015-08-29,16:00:00.000,426,Premier League,2015/2016,Aston Villa,Sunderland,11117,Scott Sinclair,Costel Fane Pantilimon,1,11,0,0,-1,0,Right Foot,120.0,36.8,0.2,Goal,1,0.7835
+3890278,2015-08-29,18:30:00.000,2226,1. Bundesliga,2015/2016,Bayern Munich,Bayer Leverkusen,5562,Thomas Müller,Bernd Leno,2,59,0,0,1,0,Right Foot,120.0,40.3,0.5,Goal,1,0.7835
+3890278,2015-08-29,18:30:00.000,2608,1. Bundesliga,2015/2016,Bayern Munich,Bayer Leverkusen,8218,Arjen Robben,Bernd Leno,2,70,0,0,2,0,Left Foot,120.0,36.7,0.8,Goal,1,0.7835
+3829449,2015-08-29,20:00:00.000,2467,Ligue 1,2015/2016,Rennes,Toulouse,40699,Sylvain Armand,Mauro Daniel Goicoechea Furia,2,66,0,0,0,0,Left Foot,119.0,37.9,0.2,Saved,0,0.7835
+3825574,2015-08-29,22:00:00.000,383,La Liga,2015/2016,Celta Vigo,Rayo Vallecano,6724,Manuel Agudo Durán,Juan Carlos Martín Corral,1,10,0,0,0,0,Right Foot,120.0,38.3,0.3,Goal,1,0.7835
+3825572,2015-08-29,22:30:00.000,2275,La Liga,2015/2016,Real Betis,Real Madrid,6832,Rubén Castro Martín,Keylor Navas Gamboa,2,60,0,0,-4,0,Right Foot,118.3,42.4,1.3,Saved,0,0.7835
+3829452,2015-08-30,17:00:00.000,1240,Ligue 1,2015/2016,Bordeaux,Nantes,3196,Wahbi Khazri,Rémy Riou,1,39,0,0,0,0,Right Foot,118.9,38.0,0.7,Saved,0,0.7835
+3825578,2015-08-30,18:30:00.000,1231,La Liga,2015/2016,Eibar,Athletic Club,24070,Saúl Berjón Pérez,Gorka Iraizoz Moreno,1,33,0,0,0,0,Right Foot,120.0,40.1,2.0,Goal,1,0.7835
+3878552,2015-08-30,20:45:00.000,3536,Serie A,2015/2016,Inter Milan,Carpi,3434,Stevan Jovetić,Željko Brkić,2,88,0,0,0,0,Right Foot,120.0,43.1,0.2,Goal,1,0.7835
+3878558,2015-08-30,20:45:00.000,2605,Serie A,2015/2016,Sampdoria,Napoli,7000,Eder Citadin Martins,José Manuel Reina Páez,2,56,0,0,-2,0,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+3878559,2015-08-30,20:45:00.000,339,Serie A,2015/2016,Atalanta,Frosinone,36770,Mauricio Ricardo Pinilla Ferreira,Nicola Leali,1,8,0,0,0,0,Right Foot,119.2,37.6,0.5,Saved,0,0.7835
+3825577,2015-08-30,22:30:00.000,876,La Liga,2015/2016,Granada,Getafe,27109,Youssef El-Arabi,Vicente Guaita Panadero,1,25,0,0,0,0,Right Foot,120.0,43.5,0.8,Goal,1,0.7835
+3825581,2015-09-12,16:00:00.000,628,La Liga,2015/2016,Real Madrid,Espanyol,5207,Cristiano Ronaldo dos Santos Aveiro,Pau López Sabata,1,16,0,0,1,0,Right Foot,120.0,43.3,0.3,Goal,1,0.7835
+3754003,2015-09-12,18:30:00.000,2849,Premier League,2015/2016,Manchester United,Liverpool,3606,Ander Herrera Agüera,Simon Mignolet,2,69,0,0,1,0,Right Foot,120.0,37.8,2.3,Goal,1,0.7835
+3878594,2015-09-12,20:45:00.000,3151,Serie A,2015/2016,Juventus,Chievo,5743,Paulo Bruno Exequiel Dybala,Albano Benjamín Bizzarri,2,82,0,0,-1,0,Left Foot,120.0,42.9,2.0,Goal,1,0.7835
+3878596,2015-09-13,12:30:00.000,1756,Serie A,2015/2016,Hellas Verona,Torino,20252,Luca Toni,Daniele Padelli,2,48,0,0,0,0,Right Foot,120.0,38.5,2.0,Goal,1,0.7835
+3829462,2015-09-13,14:00:00.000,450,Ligue 1,2015/2016,AS Monaco,Gazélec Ajaccio,3247,Fábio Henrique Tavares,Clément Maury,1,16,0,0,0,0,Right Foot,120.0,37.1,0.0,Goal,1,0.7835
+3878599,2015-09-13,15:00:00.000,229,Serie A,2015/2016,Sassuolo,Atalanta,6859,Nicola Sansone,Marco Sportiello,1,6,0,0,0,0,Right Foot,118.7,42.7,1.0,Saved,0,0.7835
+3878599,2015-09-13,15:00:00.000,2980,Serie A,2015/2016,Atalanta,Sassuolo,12759,Maximiliano Nicol Moralez,Andrea Consigli,2,85,0,0,0,0,Right Foot,118.7,42.4,0.5,Saved,0,0.7835
+3825585,2015-09-13,18:15:00.000,392,La Liga,2015/2016,Celta Vigo,Las Palmas,7105,Fabián Ariel Orellana Valenzuela,Raúl Lizoáin Cruz,1,12,0,0,0,0,Right Foot,120.0,43.2,0.4,Goal,1,0.7835
+3829463,2015-09-18,20:30:00.000,2586,Ligue 1,2015/2016,Rennes,Lille,4900,Paul-Georges Ntep de Madiba,Mike Maignan,2,72,0,0,-1,0,Right Foot,120.0,37.9,0.3,Saved,0,0.7835
+3754146,2015-09-19,16:00:00.000,1885,Premier League,2015/2016,Leicester City,Stoke City,3814,Riyad Mahrez,Jack Butland,2,50,0,0,-2,0,Left Foot,120.0,43.5,0.0,Goal,1,0.7835
+3829467,2015-09-19,18:00:00.000,1256,Ligue 1,2015/2016,Montpellier,Stade Malherbe Caen,2950,Jonas Martin,Rémy Vercoutre,1,31,0,0,-1,0,Right Foot,120.0,43.8,0.5,Goal,1,0.7835
+3829466,2015-09-19,20:00:00.000,2137,Ligue 1,2015/2016,Angers,Troyes,3185,Thomas Mangani,Denis Petrić,2,56,0,0,0,0,Left Foot,120.0,43.2,2.3,Goal,1,0.7835
+3825592,2015-09-19,22:00:00.000,1571,La Liga,2015/2016,Espanyol,Real Sociedad,6766,Gerard Moreno Balaguero,Oier Olazábal Paredes,1,43,0,0,-1,0,Left Foot,120.0,43.2,0.2,Goal,1,0.7835
+3878609,2015-09-20,15:00:00.000,2333,Serie A,2015/2016,Juventus,Genoa,20004,Paul Pogba,Eugenio Lamanna,2,59,0,0,1,0,Right Foot,120.0,37.7,0.1,Goal,1,0.7835
+3890301,2015-09-20,17:30:00.000,3076,1. Bundesliga,2015/2016,Borussia Dortmund,Bayer Leverkusen,3712,Pierre-Emerick Aubameyang,Bernd Leno,2,73,0,0,2,0,Right Foot,120.0,36.8,1.7,Goal,1,0.7835
+3825595,2015-09-20,18:15:00.000,1349,La Liga,2015/2016,Villarreal,Athletic Club,22819,Bruno Soriano Llido,Gorka Iraizoz Moreno,1,42,0,0,0,0,Left Foot,120.0,36.8,0.2,Goal,1,0.7835
+3829472,2015-09-20,19:00:00.000,922,Ligue 1,2015/2016,Lyon,Olympique de Marseille,3451,Alexandre Lacazette,Steve Mandanda,1,24,0,0,0,0,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+266490,2015-09-20,20:30:00.000,2569,La Liga,2015/2016,Barcelona,Levante UD,5503,Lionel Andrés Messi Cuccittini,Rubén Iván Martínez Andrade,2,60,0,0,2,0,Left Foot,120.0,41.9,2.0,Goal,1,0.7835
+266490,2015-09-20,20:30:00.000,3109,La Liga,2015/2016,Barcelona,Levante UD,5503,Lionel Andrés Messi Cuccittini,Rubén Iván Martínez Andrade,2,75,0,0,2,0,Left Foot,120.0,41.1,3.6,Off T,0,0.7835
+3829473,2015-09-22,21:00:00.000,3748,Ligue 1,2015/2016,Paris Saint-Germain,Guingamp,3672,Zlatan Ibrahimović,Jonas Lössl,2,86,0,0,3,0,Right Foot,119.5,37.6,0.2,Saved,0,0.7835
+3825601,2015-09-23,20:00:00.000,1299,La Liga,2015/2016,Rayo Vallecano,Sporting Gijón,26848,Roberto Trashorras Gayoso,Alberto García Cabrera,1,39,0,0,0,0,Right Foot,120.0,37.3,1.2,Goal,1,0.7835
+3829481,2015-09-24,18:55:00.000,3623,Ligue 1,2015/2016,AS Monaco,Montpellier,3247,Fábio Henrique Tavares,Jonathan Ligali,2,94,0,0,0,0,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+3829482,2015-09-25,20:30:00.000,690,Ligue 1,2015/2016,Stade de Reims,Lille,401453,"David N""Gog",Mike Maignan,1,19,0,0,0,0,Right Foot,119.4,37.5,0.2,Saved,0,0.7835
+267611,2015-09-26,16:00:00.000,2663,La Liga,2015/2016,Barcelona,Las Palmas,4320,Neymar da Silva Santos Junior,Javier Varas Herrera,2,66,0,0,2,0,Right Foot,120.0,40.2,3.8,Off T,0,0.7835
+3753978,2015-09-26,16:00:00.000,3031,Premier League,2015/2016,Swansea City,Southampton,3944,Gylfi Þór Sigurðsson,Maarten Stekelenburg,2,82,0,0,-3,0,Right Foot,120.0,39.5,1.4,Goal,1,0.7835
+3879547,2015-09-26,18:00:00.000,3176,Serie A,2015/2016,Carpi,AS Roma,7696,Ryder Matos Santos,Morgan De Sanctis,2,76,0,0,-4,0,Right Foot,119.3,42.2,0.3,Saved,0,0.7835
+3829491,2015-09-27,12:00:00.000,1487,Ligue 1,2015/2016,Angers,Olympique de Marseille,3185,Thomas Mangani,Steve Mandanda,1,37,0,0,0,0,Left Foot,120.0,40.1,2.2,Goal,1,0.7835
+3829491,2015-09-27,12:00:00.000,2964,Ligue 1,2015/2016,Olympique de Marseille,Angers,3457,Michy Batshuayi Tunga,Ludovic Butelle,2,78,0,0,-2,0,Right Foot,120.0,36.6,0.5,Goal,1,0.7835
+3879551,2015-09-27,13:00:00.000,2364,Serie A,2015/2016,Lazio,Hellas Verona,5510,Lucas Rodrigo Biglia,Rafael de Andrade Bittencourt Pinheiro,2,62,0,0,-1,0,Right Foot,120.0,40.7,2.0,Goal,1,0.7835
+3754266,2015-09-27,17:00:00.000,2207,Premier League,2015/2016,Crystal Palace,Watford,3277,Yohan Cabaye,Heurelho da Silva Gomes,2,70,0,0,0,0,Right Foot,120.0,38.0,1.9,Goal,1,0.7835
+3879550,2015-09-27,20:45:00.000,102,Serie A,2015/2016,Fiorentina,Inter Milan,7139,Josip Iličić,Samir Handanovič,1,3,0,0,0,0,Left Foot,120.0,43.0,2.0,Goal,1,0.7835
+3829490,2015-09-27,21:00:00.000,3273,Ligue 1,2015/2016,Saint-Étienne,OGC Nice,8469,Jean-Christophe Bahebeck,Mouez Hassen,2,82,0,0,-3,0,Right Foot,120.0,38.3,4.0,Off T,0,0.7835
+3829493,2015-10-02,20:30:00.000,1625,Ligue 1,2015/2016,Lille,Montpellier,3625,Sofiane Boufal,Laurent Pionnier,1,42,0,0,0,0,Right Foot,120.0,37.0,0.5,Goal,1,0.7835
+3829493,2015-10-02,20:30:00.000,2585,Ligue 1,2015/2016,Montpellier,Lille,6661,Ryad Boudebouz,Mike Maignan,2,71,0,0,-2,0,Left Foot,120.0,36.1,2.5,Post,0,0.7835
+3754099,2015-10-03,13:45:00.000,2843,Premier League,2015/2016,Crystal Palace,West Bromwich Albion,3277,Yohan Cabaye,Glyn Oliver Myhill,2,88,0,0,1,0,Right Foot,120.0,42.4,2.3,Goal,1,0.7835
+3754278,2015-10-03,16:00:00.000,3209,Premier League,2015/2016,AFC Bournemouth,Watford,3085,Glenn Murray,Heurelho da Silva Gomes,2,84,0,0,0,0,Right Foot,119.4,43.0,0.9,Saved,0,0.7835
+3754335,2015-10-03,16:00:00.000,1077,Premier League,2015/2016,Leicester City,Norwich City,10960,Jamie Vardy,John Ruddy,1,27,0,0,0,0,Right Foot,120.0,38.2,1.3,Goal,1,0.7835
+3825617,2015-10-03,16:00:00.000,2487,La Liga,2015/2016,Barcelona,Sevilla,4320,Neymar da Silva Santos Junior,Sergio Rico González,2,73,0,0,-2,0,Right Foot,120.0,36.9,0.2,Goal,1,0.7835
+3829495,2015-10-03,17:30:00.000,1600,Ligue 1,2015/2016,Lyon,Stade de Reims,3451,Alexandre Lacazette,Johny Placide,1,40,0,0,0,0,Right Foot,120.0,38.8,2.8,Post,0,0.7835
+3879558,2015-10-03,18:00:00.000,2783,Serie A,2015/2016,Torino,Carpi,8193,Maximiliano Gastón López,Vid Belec,2,74,0,0,-2,0,Right Foot,120.0,43.1,1.1,Goal,1,0.7835
+3829496,2015-10-03,20:00:00.000,1620,Ligue 1,2015/2016,Angers,Bastia,3078,Abdoul Razzagui Camara,Jean-Louis Leca,1,42,0,0,1,0,Left Foot,119.1,36.6,1.4,Saved,0,0.7835
+3825615,2015-10-03,20:30:00.000,1241,La Liga,2015/2016,Espanyol,Sporting Gijón,7781,Felipe Salvador Caicedo Corozo,Alberto García Cabrera,1,29,0,0,-1,0,Left Foot,119.4,42.6,0.9,Saved,0,0.7835
+3829501,2015-10-04,14:00:00.000,2574,Ligue 1,2015/2016,Rennes,AS Monaco,16503,Pedro Henrique Konzen Medina da Silva,Danijel Subašić,2,64,0,0,0,0,Right Foot,119.1,37.3,0.2,Saved,0,0.7835
+3879566,2015-10-04,15:00:00.000,2825,Serie A,2015/2016,Genoa,Udinese,7456,Diego Perotti,Orestis Karnezis,2,75,0,0,-1,0,Right Foot,120.0,42.8,0.2,Goal,1,0.7835
+3829498,2015-10-04,17:00:00.000,2738,Ligue 1,2015/2016,Lorient,Bordeaux,7615,Abdul Majeed Waris,Cédric Carrasso,2,63,0,0,0,0,Right Foot,120.0,37.9,0.3,Goal,1,0.7835
+3890330,2015-10-04,17:30:00.000,2786,1. Bundesliga,2015/2016,Bayer Leverkusen,Augsburg,7039,Hakan Çalhanoğlu,Marwin Hitz,2,70,0,0,0,0,Right Foot,120.0,40.1,4.1,Off T,0,0.7835
+3879559,2015-10-04,18:00:00.000,2122,Serie A,2015/2016,Juventus,Bologna,5743,Paulo Bruno Exequiel Dybala,Antonio Mirante,2,51,0,0,0,0,Left Foot,120.0,37.1,0.3,Goal,1,0.7835
+3825621,2015-10-04,20:30:00.000,1068,La Liga,2015/2016,Atlético Madrid,Real Madrid,5487,Antoine Griezmann,Keylor Navas Gamboa,1,21,0,0,-1,0,Left Foot,119.1,41.7,0.8,Saved,0,0.7835
+3879561,2015-10-04,20:45:00.000,195,Serie A,2015/2016,Fiorentina,Atalanta,7139,Josip Iličić,Marco Sportiello,1,5,0,0,0,0,Left Foot,120.0,36.7,0.6,Goal,1,0.7835
+3829500,2015-10-04,21:00:00.000,1670,Ligue 1,2015/2016,Paris Saint-Germain,Marseille,3672,Zlatan Ibrahimović,Steve Mandanda,1,40,0,0,-1,0,Right Foot,120.0,38.1,1.1,Goal,1,0.7835
+3829500,2015-10-04,21:00:00.000,1702,Ligue 1,2015/2016,Paris Saint-Germain,Marseille,3672,Zlatan Ibrahimović,Steve Mandanda,1,43,0,0,0,0,Right Foot,120.0,38.0,0.3,Goal,1,0.7835
+3829500,2015-10-04,21:00:00.000,2213,Ligue 1,2015/2016,Marseille,Paris Saint-Germain,23933,Abdelaziz Barrada,Kevin Trapp,2,54,0,0,-1,0,Right Foot,118.1,38.0,1.3,Saved,0,0.7835
+3754067,2015-10-17,16:00:00.000,773,Premier League,2015/2016,Crystal Palace,West Ham United,3277,Yohan Cabaye,Adrián San Miguel del Castillo,1,24,0,0,-1,0,Right Foot,120.0,36.7,2.3,Goal,1,0.7835
+3825627,2015-10-17,20:30:00.000,946,La Liga,2015/2016,Barcelona,Rayo Vallecano,4320,Neymar da Silva Santos Junior,Antonio Rodríguez Martínez,1,21,0,0,-1,0,Right Foot,120.0,37.5,0.0,Goal,1,0.7835
+3825627,2015-10-17,20:30:00.000,1327,La Liga,2015/2016,Barcelona,Rayo Vallecano,4320,Neymar da Silva Santos Junior,Antonio Rodríguez Martínez,1,31,0,0,0,0,Right Foot,120.0,42.6,0.1,Goal,1,0.7835
+3825623,2015-10-17,22:00:00.000,1276,La Liga,2015/2016,Málaga,Valencia,25859,Sérgio Paulo Barbosa Valente,Jaume Doménech Sánchez,1,38,0,0,-2,0,Left Foot,118.8,42.4,0.4,Saved,0,0.7835
+3825623,2015-10-17,22:00:00.000,3306,La Liga,2015/2016,Valencia,Málaga,6595,Daniel Parejo Muñoz,Idriss Carlos Kameni,2,87,0,0,2,0,Right Foot,120.0,39.5,1.3,Goal,1,0.7835
+3829509,2015-10-18,12:00:00.000,703,Ligue 1,2015/2016,Olympique de Marseille,Lorient,3457,Michy Batshuayi Tunga,Benjamin Lecomte,1,20,0,0,0,0,Right Foot,120.0,42.6,1.1,Goal,1,0.7835
+3879575,2015-10-18,13:00:00.000,1606,Serie A,2015/2016,Hellas Verona,Udinese,6686,Giampaolo Pazzini,Orestis Karnezis,1,40,0,0,0,0,Right Foot,120.0,37.8,2.1,Goal,1,0.7835
+3879571,2015-10-18,15:00:00.000,2245,Serie A,2015/2016,Atalanta,Carpi,8420,Luca Cigarini,Vid Belec,2,62,0,0,2,0,Right Foot,120.0,36.9,1.1,Goal,1,0.7835
+3879573,2015-10-18,15:00:00.000,243,Serie A,2015/2016,Sassuolo,Lazio,7131,Domenico Berardi,Federico Marchetti,1,6,0,0,0,0,Left Foot,120.0,43.4,2.4,Goal,1,0.7835
+3754269,2015-10-19,21:00:00.000,149,Premier League,2015/2016,Stoke City,Swansea City,4913,Bojan Krkíc Pérez,Łukasz Fabiański,1,3,0,0,0,0,Right Foot,120.0,43.3,1.6,Goal,1,0.7835
+3825633,2015-10-23,20:30:00.000,1082,La Liga,2015/2016,Rayo Vallecano,Espanyol,26848,Roberto Trashorras Gayoso,Pau López Sabata,1,35,0,0,0,0,Right Foot,120.0,36.5,0.5,Goal,1,0.7835
+3825633,2015-10-23,20:30:00.000,3131,La Liga,2015/2016,Espanyol,Rayo Vallecano,6624,Jorge Franco Alviz,Antonio Rodríguez Martínez,2,92,0,0,-3,0,Right Foot,118.7,42.7,0.3,Saved,0,0.7835
+3825634,2015-10-24,18:15:00.000,1516,La Liga,2015/2016,Real Betis,Granada,6832,Rubén Castro Martín,Andrés Eduardo Fernández Moreno,1,39,0,0,-1,0,Right Foot,120.0,37.1,0.2,Goal,1,0.7835
+3825874,2015-10-24,20:30:00.000,1665,La Liga,2015/2016,Sevilla,Getafe,5504,Éver Maximiliano David Banega,Vicente Guaita Panadero,2,49,0,0,2,0,Right Foot,120.0,38.0,0.2,Goal,1,0.7835
+3825874,2015-10-24,20:30:00.000,2014,La Liga,2015/2016,Sevilla,Getafe,6401,Kevin Gameiro,Vicente Guaita Panadero,2,59,0,0,3,0,Right Foot,120.0,37.3,0.1,Goal,1,0.7835
+3825874,2015-10-24,20:30:00.000,2807,La Liga,2015/2016,Sevilla,Getafe,8523,Yevhen Konoplyanka,Vicente Guaita Panadero,2,80,0,0,4,0,Right Foot,120.0,37.1,1.0,Goal,1,0.7835
+3754119,2015-10-25,13:00:00.000,1370,Premier League,2015/2016,Sunderland,Newcastle United,42902,Adam Johnson,Rob Elliot,1,47,0,0,0,0,Left Foot,120.0,43.2,0.2,Goal,1,0.7835
+3879580,2015-10-25,15:00:00.000,2955,Serie A,2015/2016,Juventus,Atalanta,20004,Paul Pogba,Marco Sportiello,2,78,0,0,2,0,Right Foot,119.0,37.8,0.9,Saved,0,0.7835
+3879585,2015-10-25,15:00:00.000,1274,Serie A,2015/2016,AC Milan,Sassuolo,5688,Carlos Arturo Bacca Ahumada,Gianluca Pegolo,1,30,0,0,0,0,Right Foot,120.0,37.0,1.2,Goal,1,0.7835
+3754234,2015-10-25,15:05:00.000,299,Premier League,2015/2016,Tottenham Hotspur,AFC Bournemouth,10955,Harry Kane,Artur Boruc,1,8,0,0,-1,0,Right Foot,120.0,42.5,0.2,Goal,1,0.7835
+3825638,2015-10-25,20:30:00.000,2837,La Liga,2015/2016,Valencia,Atlético Madrid,6402,Francisco Alcácer García,Jan Oblak,2,71,0,0,-2,0,Right Foot,120.0,37.2,1.0,Goal,1,0.7835
+3825641,2015-10-26,21:30:00.000,1486,La Liga,2015/2016,Athletic Club,Sporting Gijón,6394,Aritz Aduriz Zubeldia,Alberto García Cabrera,1,41,0,0,1,0,Right Foot,119.2,42.4,0.4,Saved,0,0.7835
+3754006,2015-10-31,16:00:00.000,2442,Premier League,2015/2016,West Bromwich Albion,Leicester City,40124,Rickie Lambert,Kasper Schmeichel,2,83,0,0,-2,0,Right Foot,120.0,43.5,0.4,Goal,1,0.7835
+3754167,2015-10-31,16:00:00.000,3476,Premier League,2015/2016,Manchester City,Norwich City,3087,Gnégnéri Yaya Touré,John Ruddy,2,88,0,0,0,0,Right Foot,120.0,36.9,0.4,Goal,1,0.7835
+3754167,2015-10-31,16:00:00.000,3728,Premier League,2015/2016,Manchester City,Norwich City,5596,Aleksandar Kolarov,John Ruddy,2,96,0,0,1,0,Left Foot,120.0,45.5,0.4,Off T,0,0.7835
+3825647,2015-10-31,19:15:00.000,1949,La Liga,2015/2016,Valencia,Levante UD,6402,Francisco Alcácer García,Rubén Iván Martínez Andrade,2,63,0,0,0,0,Right Foot,120.0,37.0,0.3,Goal,1,0.7835
+3900492,2015-10-31,21:00:00.000,2258,Ligue 1,2015/2016,Lorient,Guingamp,33178,Benjamin Moukandjo Bilé,Jonas Lössl,2,63,0,0,-1,0,Right Foot,120.0,43.7,2.2,Goal,1,0.7835
+3900493,2015-10-31,21:00:00.000,3235,Ligue 1,2015/2016,Lyon,Troyes,6600,Claudio Beauvue,Paul Bernardoni,2,77,0,0,0,0,Right Foot,120.0,42.6,1.1,Goal,1,0.7835
+3879602,2015-11-01,13:30:00.000,1273,Serie A,2015/2016,Fiorentina,Frosinone,7125,Khouma El Hadji Babacar,Massimo Zenildo Zappino,1,30,0,0,2,0,Right Foot,120.0,41.5,1.4,Goal,1,0.7835
+3825650,2015-11-01,23:30:00.000,2566,La Liga,2015/2016,Real Betis,Athletic Club,6832,Rubén Castro Martín,Gorka Iraizoz Moreno,2,66,0,0,-2,0,Right Foot,120.0,38.8,1.3,Goal,1,0.7835
+3900500,2015-11-06,21:30:00.000,3737,Ligue 1,2015/2016,Angers,Rennes,3185,Thomas Mangani,Benoît Guy Robert Costil,2,82,0,0,-2,0,Left Foot,118.8,37.3,0.0,Saved,0,0.7835
+3754000,2015-11-07,16:00:00.000,2451,Premier League,2015/2016,Southampton,Sunderland,3831,Dušan Tadić,Costel Fane Pantilimon,2,68,0,0,0,0,Left Foot,120.0,43.2,0.4,Goal,1,0.7835
+3754156,2015-11-07,16:00:00.000,2257,Premier League,2015/2016,Leicester City,Watford,10960,Jamie Vardy,Heurelho da Silva Gomes,2,64,0,0,1,0,Right Foot,120.0,39.6,2.1,Goal,1,0.7835
+3754156,2015-11-07,16:00:00.000,2595,Premier League,2015/2016,Watford,Leicester City,3454,Troy Deeney,Kasper Schmeichel,2,74,0,0,-2,0,Right Foot,119.9,37.8,0.2,Goal,1,0.7835
+3754297,2015-11-07,16:00:00.000,3498,Premier League,2015/2016,Manchester United,West Bromwich Albion,3294,Juan Manuel Mata García,Glyn Oliver Myhill,2,90,0,0,1,0,Left Foot,120.0,40.0,1.5,Goal,1,0.7835
+3900502,2015-11-07,21:00:00.000,2755,Ligue 1,2015/2016,Troyes,Lorient,3002,Benjamin Nivet,Benjamin Lecomte,2,61,0,0,-2,0,Right Foot,120.0,37.4,1.5,Goal,1,0.7835
+3900502,2015-11-07,21:00:00.000,3953,Ligue 1,2015/2016,Lorient,Troyes,33178,Benjamin Moukandjo Bilé,Paul Bernardoni,2,91,0,0,2,0,Right Foot,120.0,42.4,1.5,Goal,1,0.7835
+3825653,2015-11-07,21:30:00.000,2020,La Liga,2015/2016,Eibar,Getafe,24070,Saúl Berjón Pérez,Vicente Guaita Panadero,2,60,0,0,1,0,Right Foot,120.0,37.4,2.2,Goal,1,0.7835
+3879610,2015-11-08,16:00:00.000,409,Serie A,2015/2016,AS Roma,Lazio,6973,Edin Džeko,Federico Marchetti,1,9,0,0,0,0,Right Foot,120.0,39.3,0.6,Goal,1,0.7835
+3825660,2015-11-08,17:00:00.000,2634,La Liga,2015/2016,Barcelona,Villarreal,5246,Luis Alberto Suárez Díaz,Alphonse Areola,2,69,0,0,1,0,Right Foot,120.0,36.8,0.3,Goal,1,0.7835
+3879616,2015-11-08,21:45:00.000,324,Serie A,2015/2016,Fiorentina,Sampdoria,7139,Josip Iličić,Emiliano Viviano,1,9,0,0,0,0,Left Foot,120.0,43.2,0.3,Goal,1,0.7835
+3754185,2015-11-21,13:45:00.000,3038,Premier League,2015/2016,Watford,Manchester United,3454,Troy Deeney,David de Gea Quintana,2,86,0,0,-1,0,Right Foot,120.0,38.2,2.0,Goal,1,0.7835
+3753972,2015-11-21,16:00:00.000,1397,Premier League,2015/2016,Swansea City,AFC Bournemouth,3057,Jonjo Shelvey,Adam Federici,1,38,0,0,-1,0,Right Foot,120.0,43.8,0.2,Goal,1,0.7835
+3754301,2015-11-21,16:00:00.000,3139,Premier League,2015/2016,Arsenal,West Bromwich Albion,11386,Santiago Cazorla González,Glyn Oliver Myhill,2,83,0,0,-1,0,Right Foot,120.0,42.8,,Wayward,0,0.7835
+3879617,2015-11-21,19:00:00.000,1580,Serie A,2015/2016,AS Roma,Bologna,6947,Miralem Pjanić,Antonio Mirante,2,51,0,0,-1,0,Right Foot,120.0,37.3,0.2,Goal,1,0.7835
+3879617,2015-11-21,19:00:00.000,2266,Serie A,2015/2016,AS Roma,Bologna,6973,Edin Džeko,Antonio Mirante,2,71,0,0,0,0,Right Foot,120.0,37.0,0.3,Goal,1,0.7835
+3879617,2015-11-21,19:00:00.000,2649,Serie A,2015/2016,Bologna,AS Roma,8103,Mattia Destro,Wojciech Szczęsny,2,86,0,0,-1,0,Right Foot,120.0,43.1,1.4,Goal,1,0.7835
+3900514,2015-11-21,21:00:00.000,1417,Ligue 1,2015/2016,Guingamp,Toulouse,3213,Jimmy Briand,Ali Nadhoim Ahamada,1,41,0,0,0,0,Right Foot,118.7,37.1,0.3,Saved,0,0.7835
+3825662,2015-11-21,23:05:00.000,867,La Liga,2015/2016,Celta Vigo,RC Deportivo La Coruña,6724,Manuel Agudo Durán,Germán Darío Lux,1,25,0,0,-1,0,Right Foot,119.6,36.9,0.3,Saved,0,0.7835
+3825668,2015-11-22,13:00:00.000,2373,La Liga,2015/2016,Sporting Gijón,Levante UD,6581,Jonathan Rodríguez Menéndez,Rubén Iván Martínez Andrade,2,62,0,0,-3,0,Left Foot,119.0,37.6,0.9,Saved,0,0.7835
+3879624,2015-11-22,16:00:00.000,2588,Serie A,2015/2016,Lazio,Palermo,7776,Antonio Candreva,Stefano Sorrentino,2,69,0,0,-1,0,Right Foot,120.0,36.9,0.2,Goal,1,0.7835
+3825667,2015-11-22,17:00:00.000,1302,La Liga,2015/2016,Eibar,Villarreal,6775,Daniel García Carrillo,Alphonse Areola,1,41,0,0,1,0,Right Foot,119.2,37.8,0.5,Saved,0,0.7835
+3900519,2015-11-22,18:00:00.000,3526,Ligue 1,2015/2016,Rennes,Bordeaux,3018,Giovanni-Guy Yann Sio,Cédric Carrasso,2,95,0,0,0,0,Left Foot,118.8,38.6,0.9,Saved,0,0.7835
+3825669,2015-11-23,21:30:00.000,2477,La Liga,2015/2016,Rayo Vallecano,Getafe,26848,Roberto Trashorras Gayoso,Vicente Guaita Panadero,2,72,0,0,-1,0,Right Foot,119.7,39.2,1.0,Saved,0,0.7835
+3900521,2015-11-28,18:10:00.000,2709,Ligue 1,2015/2016,Paris Saint-Germain,Troyes,3672,Zlatan Ibrahimović,Paul Bernardoni,2,57,0,0,1,0,Right Foot,120.0,43.2,0.1,Goal,1,0.7835
+3900522,2015-11-28,21:00:00.000,1406,Ligue 1,2015/2016,Toulouse,OGC Nice,4447,Martin Braithwaite Christensen,Yoan Cardinale,1,30,0,0,0,0,Right Foot,120.0,38.2,0.2,Goal,1,0.7835
+3900524,2015-11-28,21:00:00.000,1178,Ligue 1,2015/2016,Lorient,Gazélec Ajaccio,33178,Benjamin Moukandjo Bilé,Jules Goda,1,30,0,0,-1,0,Right Foot,120.0,39.0,2.3,Goal,1,0.7835
+3879628,2015-11-28,21:45:00.000,1496,Serie A,2015/2016,AC Milan,Sampdoria,5661,M''Baye Babacar Niang,Emiliano Viviano,1,37,0,0,1,0,Right Foot,120.0,39.1,2.4,Goal,1,0.7835
+3879628,2015-11-28,21:45:00.000,3448,Serie A,2015/2016,Sampdoria,AC Milan,7000,Eder Citadin Martins,Gianluigi Donnarumma,2,86,0,0,-4,0,Right Foot,120.0,42.8,0.4,Goal,1,0.7835
+3900529,2015-11-29,15:00:00.000,2431,Ligue 1,2015/2016,Saint-Étienne,Guingamp,4254,Valentin Eysseric,Jonas Lössl,2,86,0,0,1,0,Right Foot,120.0,36.6,0.4,Goal,1,0.7835
+3754047,2015-11-29,15:15:00.000,2667,Premier League,2015/2016,Liverpool,Swansea City,3473,James Philip Milner,Łukasz Fabiański,2,61,0,0,0,0,Right Foot,120.0,39.9,2.1,Goal,1,0.7835
+3879629,2015-11-29,16:00:00.000,596,Serie A,2015/2016,Frosinone,Hellas Verona,13613,Daniel Ciofani,Pierluigi Gollini,1,21,0,0,0,0,Right Foot,120.0,36.6,1.0,Goal,1,0.7835
+3879632,2015-11-29,16:00:00.000,3060,Serie A,2015/2016,Atalanta,AS Roma,49439,Germán Gustavo Denis,Morgan De Sanctis,2,81,0,0,1,0,Right Foot,120.0,41.7,2.1,Goal,1,0.7835
+3825678,2015-11-29,17:00:00.000,3105,La Liga,2015/2016,Real Madrid,Eibar,5207,Cristiano Ronaldo dos Santos Aveiro,Asier Riesgo Unamuno,2,81,0,0,1,0,Right Foot,120.0,41.7,0.2,Goal,1,0.7835
+3825675,2015-11-29,19:15:00.000,858,La Liga,2015/2016,Athletic Club,Rayo Vallecano,6394,Aritz Aduriz Zubeldia,Juan Carlos Martín Corral,1,23,0,0,1,0,Right Foot,120.0,40.2,1.9,Goal,1,0.7835
+3900540,2015-12-04,21:30:00.000,1842,Ligue 1,2015/2016,Paris Saint-Germain,OGC Nice,3672,Zlatan Ibrahimović,Yoan Cardinale,1,43,0,0,1,0,Right Foot,120.0,36.9,0.2,Goal,1,0.7835
+3754286,2015-12-05,16:00:00.000,1028,Premier League,2015/2016,Watford,Norwich City,3454,Troy Deeney,Declan Rudd,1,29,0,0,0,0,Right Foot,120.0,42.0,1.3,Goal,1,0.7835
+3879639,2015-12-05,16:00:00.000,3407,Serie A,2015/2016,Torino,AS Roma,8193,Maximiliano Gastón López,Wojciech Szczęsny,2,93,0,0,-1,0,Right Foot,120.0,36.6,0.2,Goal,1,0.7835
+3900542,2015-12-05,19:00:00.000,2526,Ligue 1,2015/2016,Stade Malherbe Caen,Lille,3038,Andy Delort,Vincent Enyeama,2,69,0,0,-2,0,Right Foot,120.0,43.7,2.4,Goal,1,0.7835
+3879640,2015-12-06,16:00:00.000,2865,Serie A,2015/2016,Chievo,Frosinone,6950,Alberto Paloschi,Nicola Leali,2,88,0,0,0,0,Right Foot,120.0,37.0,1.1,Goal,1,0.7835
+3879646,2015-12-06,16:00:00.000,2570,Serie A,2015/2016,Fiorentina,Udinese,7139,Josip Iličić,Orestis Karnezis,2,61,0,0,1,0,Left Foot,120.0,36.4,2.1,Goal,1,0.7835
+3900549,2015-12-06,22:00:00.000,3183,Ligue 1,2015/2016,Saint-Étienne,Rennes,4254,Valentin Eysseric,Benoît Guy Robert Costil,2,78,0,0,-1,0,Right Foot,120.0,43.6,0.2,Goal,1,0.7835
+3900553,2015-12-12,17:00:00.000,3473,Ligue 1,2015/2016,Stade de Reims,OGC Nice,7363,Diego Rigonato Rodrigues,Yoan Cardinale,2,77,0,0,-1,0,Left Foot,120.0,42.4,2.0,Goal,1,0.7835
+3825692,2015-12-12,21:30:00.000,2602,La Liga,2015/2016,Sevilla,Sporting Gijón,6401,Kevin Gameiro,Iván Cuéllar Sacristán,2,74,0,0,0,0,Right Foot,120.0,37.9,1.2,Goal,1,0.7835
+3754117,2015-12-13,12:30:00.000,308,Premier League,2015/2016,Arsenal,Aston Villa,3604,Olivier Giroud,Bradley Guzan,1,7,0,0,0,0,Left Foot,120.0,42.9,0.0,Goal,1,0.7835
+3900558,2015-12-13,15:00:00.000,2864,Ligue 1,2015/2016,AS Monaco,Saint-Étienne,3247,Fábio Henrique Tavares,Stéphane Ruffier,2,81,0,0,0,0,Right Foot,120.0,36.3,2.0,Goal,1,0.7835
+3879652,2015-12-13,16:00:00.000,2080,Serie A,2015/2016,Hellas Verona,AC Milan,20252,Luca Toni,Gianluigi Donnarumma,2,56,0,0,-1,0,Right Foot,120.0,39.3,2.1,Goal,1,0.7835
+3879654,2015-12-13,16:00:00.000,2352,Serie A,2015/2016,Chievo,Atalanta,6950,Alberto Paloschi,Marco Sportiello,2,67,0,0,0,0,Right Foot,119.6,42.4,1.0,Saved,0,0.7835
+3900559,2015-12-13,16:00:00.000,839,Ligue 1,2015/2016,Gazélec Ajaccio,Olympique de Marseille,401505,Jacques Zoua Daogari,Steve Mandanda,1,18,0,0,0,0,Right Foot,120.0,43.5,0.2,Goal,1,0.7835
+3825694,2015-12-13,17:00:00.000,2230,La Liga,2015/2016,Eibar,Valencia,24070,Saúl Berjón Pérez,Jaume Doménech Sánchez,2,65,0,0,1,0,Right Foot,119.0,37.1,1.0,Saved,0,0.7835
+3879653,2015-12-13,21:45:00.000,80,Serie A,2015/2016,Fiorentina,Juventus,7139,Josip Iličić,Gianluigi Buffon,1,2,0,0,0,0,Left Foot,120.0,43.3,1.6,Goal,1,0.7835
+3900557,2015-12-13,22:00:00.000,2994,Ligue 1,2015/2016,Paris Saint-Germain,Lyon,3672,Zlatan Ibrahimović,Anthony Lopes,2,76,0,0,2,0,Right Foot,120.0,36.6,0.2,Goal,1,0.7835
+3754025,2015-12-19,16:00:00.000,1909,Premier League,2015/2016,Chelsea,Sunderland,40122,Oscar dos Santos Emboaba Júnior,Costel Fane Pantilimon,2,49,0,0,2,0,Right Foot,120.0,42.7,0.5,Goal,1,0.7835
+3754153,2015-12-19,16:00:00.000,1675,Premier League,2015/2016,Crystal Palace,Stoke City,20641,Connor Wickham,Jack Butland,1,45,0,0,0,0,Right Foot,120.0,40.8,0.7,Goal,1,0.7835
+3754153,2015-12-19,16:00:00.000,2487,Premier League,2015/2016,Stoke City,Crystal Palace,4913,Bojan Krkíc Pérez,Wayne Hennessey,2,75,0,0,-1,0,Right Foot,119.9,37.1,1.6,Goal,1,0.7835
+3754166,2015-12-19,16:00:00.000,976,Premier League,2015/2016,Leicester City,Everton,3814,Riyad Mahrez,Tim Howard,1,26,0,0,0,0,Left Foot,120.0,36.3,0.2,Goal,1,0.7835
+3754166,2015-12-19,16:00:00.000,2344,Premier League,2015/2016,Leicester City,Everton,3814,Riyad Mahrez,Tim Howard,2,64,0,0,0,0,Left Foot,120.0,43.0,0.2,Goal,1,0.7835
+3754219,2015-12-19,16:00:00.000,2800,Premier League,2015/2016,AFC Bournemouth,West Bromwich Albion,3345,Charlie Daniels,Glyn Oliver Myhill,2,86,0,0,0,0,Left Foot,120.0,42.4,2.1,Goal,1,0.7835
+3900562,2015-12-19,16:00:00.000,3441,Ligue 1,2015/2016,Stade Malherbe Caen,Paris Saint-Germain,3038,Andy Delort,Kevin Trapp,2,84,0,0,-3,0,Right Foot,118.3,38.2,0.4,Saved,0,0.7835
+3900564,2015-12-19,21:00:00.000,142,Ligue 1,2015/2016,AS Monaco,Troyes,3553,Lacina Traoré,Paul Bernardoni,1,4,0,0,0,0,Left Foot,119.0,42.7,0.0,Saved,0,0.7835
+3825698,2015-12-19,23:05:00.000,1320,La Liga,2015/2016,RC Deportivo La Coruña,Eibar,6732,Lucas Pérez Martínez,Asier Riesgo Unamuno,1,40,0,0,0,0,Left Foot,120.0,41.9,0.1,Goal,1,0.7835
+3879661,2015-12-20,16:00:00.000,2308,Serie A,2015/2016,Napoli,Atalanta,7025,Marek Hamšík,Davide Bassi,2,51,0,0,0,0,Right Foot,120.0,43.1,2.4,Goal,1,0.7835
+3879661,2015-12-20,16:00:00.000,3598,Serie A,2015/2016,Napoli,Atalanta,7025,Marek Hamšík,Davide Bassi,2,90,0,0,2,0,Right Foot,120.0,37.0,4.5,Off T,0,0.7835
+3825700,2015-12-20,17:00:00.000,907,La Liga,2015/2016,Real Madrid,Rayo Vallecano,5207,Cristiano Ronaldo dos Santos Aveiro,Yoel Rodríguez Oterino,1,29,0,0,0,0,Right Foot,120.0,36.6,0.5,Goal,1,0.7835
+3879659,2015-12-20,21:45:00.000,3373,Serie A,2015/2016,Lazio,Inter Milan,7776,Antonio Candreva,Samir Handanovič,2,86,0,0,0,0,Right Foot,119.3,37.5,0.5,Saved,0,0.7835
+3754054,2015-12-26,16:00:00.000,2664,Premier League,2015/2016,Manchester City,Sunderland,3598,Wilfried Guemiand Bony,Vito Mannone,2,68,0,0,3,0,Right Foot,120.0,42.9,4.2,Off T,0,0.7835
+3754057,2015-12-26,16:00:00.000,802,Premier League,2015/2016,Tottenham Hotspur,Norwich City,10955,Harry Kane,Declan Rudd,1,25,0,0,0,0,Right Foot,120.0,39.4,1.5,Goal,1,0.7835
+3754285,2015-12-26,16:00:00.000,2077,Premier League,2015/2016,Aston Villa,West Ham United,3450,Jordan Ayew,Adrián San Miguel del Castillo,2,61,0,0,-1,0,Right Foot,119.9,39.4,2.0,Goal,1,0.7835
+3754287,2015-12-26,16:00:00.000,1429,Premier League,2015/2016,Watford,Chelsea,3454,Troy Deeney,Thibaut Courtois,1,41,0,0,-1,0,Right Foot,120.0,43.1,0.1,Goal,1,0.7835
+3754287,2015-12-26,16:00:00.000,2764,Premier League,2015/2016,Chelsea,Watford,40122,Oscar dos Santos Emboaba Júnior,Heurelho da Silva Gomes,2,79,0,0,0,0,Right Foot,120.0,40.1,4.9,Off T,0,0.7835
+3754056,2015-12-28,16:00:00.000,3469,Premier League,2015/2016,Stoke City,Everton,3325,Marko Arnautović,Tim Howard,2,90,0,0,0,0,Right Foot,120.0,39.5,1.5,Goal,1,0.7835
+3825710,2015-12-30,17:00:00.000,933,La Liga,2015/2016,Real Madrid,Real Sociedad,5207,Cristiano Ronaldo dos Santos Aveiro,Gerónimo Rulli,1,23,0,0,0,0,Right Foot,120.0,41.5,5.3,Off T,0,0.7835
+3825710,2015-12-30,17:00:00.000,1606,La Liga,2015/2016,Real Madrid,Real Sociedad,5207,Cristiano Ronaldo dos Santos Aveiro,Gerónimo Rulli,1,41,0,0,0,0,Right Foot,120.0,43.8,0.7,Goal,1,0.7835
+267327,2015-12-30,20:30:00.000,1037,La Liga,2015/2016,Barcelona,Real Betis,4320,Neymar da Silva Santos Junior,Antonio Adán Garrido,1,28,0,0,0,0,Right Foot,120.0,42.5,3.0,Post,0,0.7835
+3825707,2015-12-30,22:00:00.000,2874,La Liga,2015/2016,Las Palmas,Granada,10755,Jonathan Viera Ramos,Andrés Eduardo Fernández Moreno,2,79,0,0,1,0,Right Foot,120.0,38.5,0.4,Goal,1,0.7835
+3754058,2016-01-02,16:00:00.000,2524,Premier League,2015/2016,Leicester City,AFC Bournemouth,3814,Riyad Mahrez,Artur Boruc,2,58,0,0,0,0,Left Foot,118.9,43.0,0.9,Saved,0,0.7835
+3825715,2016-01-02,23:05:00.000,2209,La Liga,2015/2016,Málaga,Celta Vigo,3302,Nordin Amrabat,Sergio Álvarez Conde,2,65,0,0,2,0,Right Foot,119.7,42.0,0.2,Saved,0,0.7835
+3825719,2016-01-03,19:15:00.000,594,La Liga,2015/2016,Athletic Club,Las Palmas,6394,Aritz Aduriz Zubeldia,Javier Varas Herrera,1,16,0,0,0,0,Right Foot,120.0,36.6,0.4,Goal,1,0.7835
+3825721,2016-01-03,19:15:00.000,3371,La Liga,2015/2016,Villarreal,RC Deportivo La Coruña,22819,Bruno Soriano Llido,Germán Darío Lux,2,94,0,0,0,0,Left Foot,120.0,37.8,0.2,Goal,1,0.7835
+3825718,2016-01-03,21:30:00.000,1807,La Liga,2015/2016,Valencia,Real Madrid,6595,Daniel Parejo Muñoz,Keylor Navas Gamboa,1,45,0,0,-1,0,Right Foot,120.0,43.4,0.2,Goal,1,0.7835
+3825722,2016-01-04,21:30:00.000,1919,La Liga,2015/2016,Getafe,Sporting Gijón,6907,Pedro León Sánchez Gil,Iván Cuéllar Sacristán,2,57,0,0,-1,0,Right Foot,120.0,36.0,0.2,Post,0,0.7835
+3879669,2016-01-06,21:45:00.000,1588,Serie A,2015/2016,Torino,Napoli,7011,Fabio Quagliarella,José Manuel Reina Páez,1,32,0,0,-1,0,Right Foot,120.0,36.6,0.7,Goal,1,0.7835
+3825726,2016-01-09,19:15:00.000,2209,La Liga,2015/2016,Sevilla,Athletic Club,6401,Kevin Gameiro,Gorka Iraizoz Moreno,2,58,0,0,1,0,Right Foot,120.0,37.5,0.2,Goal,1,0.7835
+3900572,2016-01-09,21:00:00.000,2085,Ligue 1,2015/2016,AS Monaco,Gazélec Ajaccio,3247,Fábio Henrique Tavares,Clément Maury,2,50,0,0,-2,0,Right Foot,120.0,36.7,0.5,Goal,1,0.7835
+3879681,2016-01-10,13:30:00.000,3450,Serie A,2015/2016,Sassuolo,Inter Milan,7131,Domenico Berardi,Samir Handanovič,2,94,0,0,0,0,Left Foot,120.0,43.5,0.3,Goal,1,0.7835
+3900579,2016-01-10,15:00:00.000,434,Ligue 1,2015/2016,Saint-Étienne,Nantes,3179,Nolan Roux,Rémy Riou,1,13,0,0,0,0,Right Foot,120.0,43.0,0.8,Goal,1,0.7835
+3879679,2016-01-10,16:00:00.000,1239,Serie A,2015/2016,Napoli,Frosinone,5497,Gonzalo Gerardo Higuaín,Massimo Zenildo Zappino,1,29,0,0,1,0,Right Foot,120.0,38.8,0.9,Goal,1,0.7835
+3879680,2016-01-10,16:00:00.000,1401,Serie A,2015/2016,Bologna,Chievo,8103,Mattia Destro,Albano Benjamín Bizzarri,1,36,0,0,0,0,Right Foot,119.3,40.7,0.5,Saved,0,0.7835
+3825727,2016-01-10,19:15:00.000,2543,La Liga,2015/2016,Eibar,Espanyol,6566,Borja González Tomás,Pau López Sabata,2,73,0,0,0,0,Right Foot,120.0,39.3,1.2,Goal,1,0.7835
+3754088,2016-01-12,20:45:00.000,342,Premier League,2015/2016,Manchester United,Newcastle United,3538,Wayne Mark Rooney,Rob Elliot,1,8,0,0,0,0,Right Foot,119.9,42.0,0.2,Goal,1,0.7835
+3754088,2016-01-12,20:45:00.000,2723,Premier League,2015/2016,Newcastle United,Manchester United,4269,Aleksandar Mitrović,David de Gea Quintana,2,66,0,0,-1,0,Right Foot,120.0,42.5,0.2,Goal,1,0.7835
+3754071,2016-01-13,20:45:00.000,851,Premier League,2015/2016,Swansea City,Sunderland,3944,Gylfi Þór Sigurðsson,Vito Mannone,1,20,0,0,-1,0,Right Foot,120.0,37.5,1.0,Goal,1,0.7835
+3900580,2016-01-15,21:30:00.000,3437,Ligue 1,2015/2016,OGC Nice,Angers,16462,Hatem Ben Arfa,Alexandre Letellier,2,79,0,0,-1,0,Left Foot,120.0,41.6,1.3,Goal,1,0.7835
+3900580,2016-01-15,21:30:00.000,3543,Ligue 1,2015/2016,OGC Nice,Angers,16462,Hatem Ben Arfa,Alexandre Letellier,2,83,0,0,0,0,Left Foot,120.0,37.9,0.2,Goal,1,0.7835
+3754027,2016-01-16,13:45:00.000,2905,Premier League,2015/2016,Tottenham Hotspur,Sunderland,10955,Harry Kane,Jordan Pickford,2,78,0,0,2,0,Right Foot,120.0,36.4,0.2,Goal,1,0.7835
+3754004,2016-01-16,16:00:00.000,2087,Premier League,2015/2016,AFC Bournemouth,Norwich City,3345,Charlie Daniels,Declan Rudd,2,53,0,0,1,0,Left Foot,120.0,43.2,0.4,Goal,1,0.7835
+3754168,2016-01-16,16:00:00.000,1270,Premier League,2015/2016,Southampton,West Bromwich Albion,3328,James Ward-Prowse,Glyn Oliver Myhill,1,34,0,0,1,0,Right Foot,120.0,36.7,0.2,Goal,1,0.7835
+3754250,2016-01-16,18:30:00.000,1043,Premier League,2015/2016,Leicester City,Aston Villa,3814,Riyad Mahrez,Mark Bunn,1,32,0,0,1,0,Left Foot,119.7,38.4,1.0,Saved,0,0.7835
+3879687,2016-01-16,19:00:00.000,231,Serie A,2015/2016,Torino,Frosinone,7788,Ciro Immobile,Nicola Leali,1,8,0,0,0,0,Right Foot,120.0,37.0,0.0,Goal,1,0.7835
+3900583,2016-01-16,21:00:00.000,957,Ligue 1,2015/2016,Rennes,Troyes,3022,Fallou Diagne,Paul Bernardoni,1,20,0,0,-2,0,Right Foot,120.0,37.0,0.5,Goal,1,0.7835
+3900583,2016-01-16,21:00:00.000,1565,Ligue 1,2015/2016,Rennes,Troyes,3022,Fallou Diagne,Paul Bernardoni,1,38,0,0,0,0,Right Foot,120.0,43.0,2.4,Goal,1,0.7835
+3879686,2016-01-16,21:45:00.000,59,Serie A,2015/2016,Sassuolo,Napoli,8093,Diego Falcinelli,José Manuel Reina Páez,1,2,0,0,0,0,Left Foot,120.0,37.7,1.1,Goal,1,0.7835
+3825734,2016-01-16,23:05:00.000,3073,La Liga,2015/2016,Real Sociedad,RC Deportivo La Coruña,6690,Xabier Prieto Argarate,Germán Darío Lux,2,74,0,0,-1,0,Right Foot,120.0,39.8,2.0,Goal,1,0.7835
+3879689,2016-01-17,16:00:00.000,2118,Serie A,2015/2016,Carpi,Sampdoria,32608,Jerry Uche Mbakogu,Emiliano Viviano,2,54,0,0,0,0,Right Foot,120.0,37.1,0.0,Goal,1,0.7835
+3879691,2016-01-17,16:00:00.000,2450,Serie A,2015/2016,Hellas Verona,AS Roma,6686,Giampaolo Pazzini,Wojciech Szczęsny,2,60,0,0,-1,0,Right Foot,120.0,43.0,2.3,Goal,1,0.7835
+3879693,2016-01-17,16:00:00.000,786,Serie A,2015/2016,Juventus,Udinese,5743,Paulo Bruno Exequiel Dybala,Orestis Karnezis,1,25,0,0,2,0,Right Foot,120.0,37.0,0.2,Goal,1,0.7835
+3879694,2016-01-17,16:00:00.000,2681,Serie A,2015/2016,Lazio,Bologna,7776,Antonio Candreva,Antonio Mirante,2,70,0,0,-2,0,Right Foot,120.0,37.6,1.2,Goal,1,0.7835
+266149,2016-01-17,20:30:00.000,158,La Liga,2015/2016,Barcelona,Athletic Club,5503,Lionel Andrés Messi Cuccittini,Iago Herrerín Buisán,1,6,0,0,0,0,Left Foot,120.0,43.7,0.1,Goal,1,0.7835
+3754348,2016-01-23,13:45:00.000,2013,Premier League,2015/2016,Norwich City,Liverpool,10966,Wes Hoolahan,Simon Mignolet,2,53,0,0,1,0,Left Foot,120.0,41.8,0.9,Goal,1,0.7835
+3754110,2016-01-23,18:30:00.000,338,Premier League,2015/2016,Manchester City,West Ham United,3237,Sergio Leonel Agüero del Castillo,Adrián San Miguel del Castillo,1,8,0,0,-1,0,Right Foot,120.0,37.0,0.0,Goal,1,0.7835
+3900593,2016-01-23,21:00:00.000,1067,Ligue 1,2015/2016,Lille,Troyes,3625,Sofiane Boufal,Paul Bernardoni,1,24,0,0,0,0,Right Foot,120.0,36.7,0.5,Goal,1,0.7835
+3900596,2016-01-23,21:00:00.000,3181,Ligue 1,2015/2016,Guingamp,Bastia,4434,Thibault Giresse,Jean-Louis Leca,2,93,0,0,0,0,Left Foot,120.0,37.2,0.2,Goal,1,0.7835
+3825747,2016-01-24,13:00:00.000,1726,La Liga,2015/2016,Eibar,Athletic Club,6566,Borja González Tomás,Iago Herrerín Buisán,2,49,0,0,-2,0,Right Foot,120.0,36.9,2.0,Goal,1,0.7835
+3754163,2016-01-24,14:30:00.000,809,Premier League,2015/2016,Swansea City,Everton,3944,Gylfi Þór Sigurðsson,Tim Howard,1,16,0,0,0,0,Right Foot,120.0,36.4,2.0,Goal,1,0.7835
+3900598,2016-01-24,15:00:00.000,1311,Ligue 1,2015/2016,Toulouse,AS Monaco,6723,Wissam Ben Yedder,Danijel Subašić,1,38,0,0,-2,0,Right Foot,118.7,36.5,0.1,Saved,0,0.7835
+3879699,2016-01-24,16:00:00.000,619,Serie A,2015/2016,Napoli,Sampdoria,7037,Lorenzo Insigne,Emiliano Viviano,1,17,0,0,1,0,Right Foot,120.0,37.0,0.5,Goal,1,0.7835
+3879703,2016-01-24,16:00:00.000,2701,Serie A,2015/2016,Lazio,Chievo,7776,Antonio Candreva,Albano Benjamín Bizzarri,2,65,0,0,-1,0,Right Foot,120.0,37.1,0.1,Goal,1,0.7835
+3879703,2016-01-24,16:00:00.000,3315,Serie A,2015/2016,Chievo,Lazio,6950,Alberto Paloschi,Etrit Berisha,2,83,0,0,-2,0,Right Foot,119.7,36.5,0.9,Saved,0,0.7835
+3879709,2016-01-30,16:00:00.000,2748,Serie A,2015/2016,Carpi,Palermo,15415,Matteo Mancosu,Stefano Sorrentino,2,73,0,0,-1,0,Right Foot,120.0,37.8,1.2,Goal,1,0.7835
+3890427,2016-01-30,16:30:00.000,2230,1. Bundesliga,2015/2016,Bayer Leverkusen,Hannover 96,3058,Javier Hernández Balcázar,Ron-Robert Zieler,2,62,0,0,1,0,Right Foot,120.0,43.4,0.9,Goal,1,0.7835
+3879708,2016-01-30,19:00:00.000,1218,Serie A,2015/2016,Atalanta,Sassuolo,49439,Germán Gustavo Denis,Andrea Consigli,1,31,0,0,-1,0,Right Foot,119.2,42.0,0.2,Saved,0,0.7835
+3900601,2016-01-30,21:00:00.000,1281,Ligue 1,2015/2016,Montpellier,Gazélec Ajaccio,2950,Jonas Martin,Clément Maury,1,40,0,0,1,0,Right Foot,120.0,36.6,0.6,Goal,1,0.7835
+3900603,2016-01-30,21:00:00.000,2397,Ligue 1,2015/2016,Toulouse,Guingamp,6723,Wissam Ben Yedder,Jonas Lössl,2,63,0,0,-1,0,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+3900603,2016-01-30,21:00:00.000,3261,Ligue 1,2015/2016,Toulouse,Guingamp,6723,Wissam Ben Yedder,Jonas Lössl,2,88,0,0,-1,0,Right Foot,119.2,38.3,0.9,Saved,0,0.7835
+3825753,2016-01-30,21:30:00.000,2126,La Liga,2015/2016,Villarreal,Granada,22819,Bruno Soriano Llido,Andrés Eduardo Fernández Moreno,2,54,0,0,0,0,Left Foot,120.0,43.2,0.2,Goal,1,0.7835
+3900608,2016-01-31,13:00:00.000,1459,Ligue 1,2015/2016,Stade Malherbe Caen,OGC Nice,3038,Andy Delort,Yoan Cardinale,1,40,0,0,1,0,Right Foot,120.0,43.7,0.4,Goal,1,0.7835
+3879710,2016-01-31,16:00:00.000,3518,Serie A,2015/2016,Bologna,Sampdoria,8103,Mattia Destro,Emiliano Viviano,2,86,0,0,0,0,Right Foot,120.0,37.4,0.5,Goal,1,0.7835
+3825755,2016-01-31,17:00:00.000,1731,La Liga,2015/2016,Sporting Gijón,Valencia,6880,Arnaldo Antonio Sanabria Ayala,Mathew Ryan,2,49,0,0,0,0,Right Foot,120.0,43.3,0.2,Goal,1,0.7835
+3825754,2016-01-31,19:15:00.000,1047,La Liga,2015/2016,Las Palmas,Celta Vigo,10755,Jonathan Viera Ramos,Sergio Álvarez Conde,1,32,0,0,-1,0,Right Foot,120.0,43.4,0.3,Goal,1,0.7835
+3825757,2016-01-31,21:30:00.000,512,La Liga,2015/2016,Real Madrid,Espanyol,5207,Cristiano Ronaldo dos Santos Aveiro,Giedrius Arlauskis,1,11,0,0,1,0,Right Foot,120.0,36.8,0.5,Goal,1,0.7835
+3879712,2016-01-31,21:45:00.000,2511,Serie A,2015/2016,Inter Milan,AC Milan,6987,Mauro Emanuel Icardi Rivero,Gianluigi Donnarumma,2,69,0,0,-1,0,Right Foot,120.0,44.2,1.3,Post,0,0.7835
+3754317,2016-02-02,20:45:00.000,944,Premier League,2015/2016,Tottenham Hotspur,Norwich City,10955,Harry Kane,Declan Rudd,1,29,0,0,1,0,Right Foot,120.0,42.6,0.3,Goal,1,0.7835
+3879717,2016-02-02,21:45:00.000,3451,Serie A,2015/2016,Sassuolo,AS Roma,7131,Domenico Berardi,Wojciech Szczęsny,2,87,0,0,-1,0,Left Foot,120.0,40.9,3.0,Post,0,0.7835
+3879725,2016-02-03,19:30:00.000,2708,Serie A,2015/2016,Frosinone,Bologna,24235,Federico Dionisi,Antonio Mirante,2,76,0,0,0,0,Right Foot,120.0,43.7,0.3,Goal,1,0.7835
+3754252,2016-02-03,20:45:00.000,3284,Premier League,2015/2016,Everton,Newcastle United,4275,Ross Barkley,Rob Elliot,2,87,0,0,1,0,Right Foot,120.0,37.5,0.3,Goal,1,0.7835
+3754252,2016-02-03,20:45:00.000,3445,Premier League,2015/2016,Everton,Newcastle United,4275,Ross Barkley,Rob Elliot,2,93,0,0,2,0,Right Foot,120.0,40.0,2.4,Goal,1,0.7835
+3879718,2016-02-03,21:45:00.000,2542,Serie A,2015/2016,Empoli,Udinese,7150,Riccardo Saponara,Orestis Karnezis,2,66,0,0,-1,0,Right Foot,118.5,39.2,0.2,Saved,0,0.7835
+3879721,2016-02-03,21:45:00.000,1218,Serie A,2015/2016,AC Milan,Palermo,5661,M''Baye Babacar Niang,Stefano Sorrentino,1,32,0,0,1,0,Right Foot,120.0,43.6,1.6,Goal,1,0.7835
+3754127,2016-02-06,16:00:00.000,395,Premier League,2015/2016,Everton,Stoke City,3289,Romelu Lukaku Menama,Jack Butland,1,10,0,0,0,0,Left Foot,120.0,40.1,0.2,Goal,1,0.7835
+3900622,2016-02-06,21:00:00.000,2943,Ligue 1,2015/2016,Bastia,Troyes,15689,Floyd Ayité,Matthieu Dreyer,2,81,0,0,1,0,Right Foot,120.0,37.2,0.2,Goal,1,0.7835
+3900628,2016-02-07,15:00:00.000,3416,Ligue 1,2015/2016,Rennes,Lille,5477,Ousmane Dembélé,Vincent Enyeama,2,88,0,0,-1,0,Right Foot,120.0,43.3,1.3,Goal,1,0.7835
+3879731,2016-02-07,16:00:00.000,2814,Serie A,2015/2016,Napoli,Carpi,5497,Gonzalo Gerardo Higuaín,Vid Belec,2,68,0,0,0,0,Right Foot,120.0,37.3,0.8,Goal,1,0.7835
+3879732,2016-02-07,16:00:00.000,2637,Serie A,2015/2016,Chievo,Torino,7045,Valter Birsa,Daniele Padelli,2,71,0,0,0,0,Left Foot,120.0,37.7,0.2,Goal,1,0.7835
+3900627,2016-02-07,18:00:00.000,1424,Ligue 1,2015/2016,Saint-Étienne,Bordeaux,3423,Alexander Toft Søderlund,Paul Bernardoni,1,44,0,0,1,0,Right Foot,119.6,38.9,0.8,Saved to Post,0,0.7835
+3879737,2016-02-11,21:45:00.000,3448,Serie A,2015/2016,Lazio,Hellas Verona,7776,Antonio Candreva,Pierluigi Gollini,2,89,0,0,2,0,Right Foot,120.0,36.5,0.7,Goal,1,0.7835
+3754039,2016-02-13,16:00:00.000,488,Premier League,2015/2016,Watford,Crystal Palace,3454,Troy Deeney,Wayne Hennessey,1,15,0,0,0,0,Right Foot,120.0,37.9,0.2,Goal,1,0.7835
+3879740,2016-02-13,16:00:00.000,2401,Serie A,2015/2016,Frosinone,Empoli,13613,Daniel Ciofani,Łukasz Skorupski,2,72,0,0,0,0,Right Foot,120.0,38.0,0.0,Goal,1,0.7835
+3879741,2016-02-13,19:00:00.000,964,Serie A,2015/2016,Chievo,Sassuolo,7045,Valter Birsa,Andrea Consigli,1,28,0,0,0,0,Left Foot,120.0,37.9,0.2,Goal,1,0.7835
+3900636,2016-02-13,21:00:00.000,3109,Ligue 1,2015/2016,Lorient,Nantes,33178,Benjamin Moukandjo Bilé,Rémy Riou,2,78,0,0,-2,0,Right Foot,120.0,36.6,0.3,Goal,1,0.7835
+3754261,2016-02-14,11:00:00.000,1804,Premier League,2015/2016,Leicester City,Arsenal,10960,Jamie Vardy,Petr Čech,1,44,0,0,0,0,Right Foot,120.0,42.0,1.2,Goal,1,0.7835
+3879745,2016-02-14,16:00:00.000,630,Serie A,2015/2016,Torino,Palermo,7788,Ciro Immobile,Stefano Sorrentino,1,18,0,0,-1,0,Right Foot,120.0,36.7,0.0,Goal,1,0.7835
+3754147,2016-02-14,17:15:00.000,2372,Premier League,2015/2016,Tottenham Hotspur,Manchester City,10955,Harry Kane,Joe Hart,2,52,0,0,0,0,Right Foot,119.9,42.1,1.4,Goal,1,0.7835
+266254,2016-02-14,21:30:00.000,1519,La Liga,2015/2016,Celta Vigo,Barcelona,6038,John Guidetti,Claudio Andrés Bravo Muñoz,1,38,0,0,-1,0,Right Foot,120.0,37.3,1.0,Goal,1,0.7835
+266254,2016-02-14,21:30:00.000,3202,La Liga,2015/2016,Barcelona,Celta Vigo,5503,Lionel Andrés Messi Cuccittini,Sergio Álvarez Conde,2,80,0,0,2,0,Left Foot,111.4,43.2,,Wayward,0,0.7835
+266815,2016-02-17,18:30:00.000,2432,La Liga,2015/2016,Barcelona,Sporting Gijón,5246,Luis Alberto Suárez Díaz,Iván Cuéllar Sacristán,2,61,0,0,1,0,Right Foot,118.9,37.1,0.9,Saved,0,0.7835
+3825777,2016-02-19,21:30:00.000,1385,La Liga,2015/2016,Levante UD,Getafe,7141,Giuseppe Rossi,Vicente Guaita Panadero,1,42,0,0,1,0,Left Foot,120.0,36.6,0.2,Goal,1,0.7835
+3879748,2016-02-20,19:00:00.000,1174,Serie A,2015/2016,Hellas Verona,Chievo,20252,Luca Toni,Albano Benjamín Bizzarri,1,28,0,0,0,0,Right Foot,119.3,37.4,0.2,Saved,0,0.7835
+3879748,2016-02-20,19:00:00.000,2395,Serie A,2015/2016,Chievo,Hellas Verona,8644,Sergio Pellissier,Pierluigi Gollini,2,70,0,0,-2,0,Right Foot,120.0,43.4,0.2,Goal,1,0.7835
+3825779,2016-02-20,23:05:00.000,2954,La Liga,2015/2016,Eibar,Celta Vigo,24070,Saúl Berjón Pérez,Sergio Álvarez Conde,2,83,0,0,-3,0,Right Foot,120.0,37.9,1.4,Goal,1,0.7835
+3879752,2016-02-21,16:00:00.000,2183,Serie A,2015/2016,Genoa,Udinese,7702,Alessio Cerci,Orestis Karnezis,2,56,0,0,-1,0,Left Foot,120.0,36.4,2.1,Goal,1,0.7835
+3879752,2016-02-21,16:00:00.000,3214,Serie A,2015/2016,Udinese,Genoa,19846,Antonio Di Natale,Mattia Perin,2,89,0,0,-1,0,Right Foot,118.4,42.1,0.9,Saved,0,0.7835
+3879753,2016-02-21,16:00:00.000,2580,Serie A,2015/2016,Empoli,Sassuolo,40252,Massimo Maccarone,Andrea Consigli,2,69,0,0,-2,0,Right Foot,120.0,43.2,0.3,Goal,1,0.7835
+3879754,2016-02-21,16:00:00.000,2602,Serie A,2015/2016,Torino,Carpi,8193,Maximiliano Gastón López,Vid Belec,2,76,0,0,0,0,Right Foot,119.3,43.4,0.4,Saved,0,0.7835
+3825785,2016-02-21,17:00:00.000,1212,La Liga,2015/2016,Real Madrid,Málaga,5207,Cristiano Ronaldo dos Santos Aveiro,Idriss Carlos Kameni,1,35,0,0,1,0,Right Foot,119.1,42.4,0.3,Saved,0,0.7835
+3754321,2016-02-27,16:00:00.000,2031,Premier League,2015/2016,Stoke City,Aston Villa,3325,Marko Arnautović,Mark Bunn,2,50,0,0,0,0,Right Foot,120.0,38.8,2.2,Goal,1,0.7835
+3901156,2016-02-27,21:00:00.000,2401,Ligue 1,2015/2016,Guingamp,Angers,4434,Thibault Giresse,Alexandre Letellier,2,65,0,0,0,0,Left Foot,120.0,43.3,1.1,Goal,1,0.7835
+3901156,2016-02-27,21:00:00.000,2746,Ligue 1,2015/2016,Angers,Guingamp,4441,Billy Ketkeophomphone,Jonas Lössl,2,78,0,0,-1,0,Right Foot,120.0,38.6,0.7,Goal,1,0.7835
+3879761,2016-02-28,16:00:00.000,2327,Serie A,2015/2016,Carpi,Atalanta,7170,Simone Verdi,Marco Sportiello,2,74,0,0,-1,0,Right Foot,120.0,43.3,0.5,Goal,1,0.7835
+3890463,2016-02-28,18:30:00.000,2264,1. Bundesliga,2015/2016,FSV Mainz 05,Bayer Leverkusen,8679,Yunus Mallı,Bernd Leno,2,57,0,0,2,0,Right Foot,120.0,36.5,1.4,Goal,1,0.7835
+3825792,2016-02-28,19:15:00.000,859,La Liga,2015/2016,Granada,RC Deportivo La Coruña,27109,Youssef El-Arabi,Germán Darío Lux,1,23,0,0,0,0,Right Foot,120.0,43.6,0.5,Goal,1,0.7835
+3879759,2016-02-28,21:45:00.000,3390,Serie A,2015/2016,Juventus,Inter Milan,3477,Álvaro Borja Morata Martín,Samir Handanovič,2,83,0,0,1,0,Right Foot,120.0,43.4,1.6,Goal,1,0.7835
+3879766,2016-02-29,20:00:00.000,1532,Serie A,2015/2016,Sassuolo,Lazio,7131,Domenico Berardi,Etrit Berisha,1,40,0,0,0,0,Left Foot,120.0,41.4,1.2,Goal,1,0.7835
+3825795,2016-03-01,22:00:00.000,2852,La Liga,2015/2016,Atlético Madrid,Real Sociedad,5487,Antoine Griezmann,Gerónimo Rulli,2,60,0,0,2,0,Left Foot,120.0,43.3,0.3,Goal,1,0.7835
+3825796,2016-03-01,23:00:00.000,1019,La Liga,2015/2016,Las Palmas,Getafe,10755,Jonathan Viera Ramos,Vicente Guaita Panadero,1,27,0,0,1,0,Right Foot,120.0,43.0,0.2,Goal,1,0.7835
+3890472,2016-03-02,21:00:00.000,2398,1. Bundesliga,2015/2016,Werder Bremen,Bayer Leverkusen,11132,Claudio Miguel Pizarro Bossio,Bernd Leno,2,64,0,0,2,0,Right Foot,120.0,43.6,0.0,Goal,1,0.7835
+3825798,2016-03-02,22:00:00.000,1290,La Liga,2015/2016,Real Madrid,Levante UD,5207,Cristiano Ronaldo dos Santos Aveiro,Diego Mariño Villar,1,33,0,0,0,0,Right Foot,120.0,36.5,0.0,Goal,1,0.7835
+3825803,2016-03-03,21:00:00.000,2675,La Liga,2015/2016,Granada,Sporting Gijón,27109,Youssef El-Arabi,Iván Cuéllar Sacristán,2,71,0,0,0,0,Right Foot,120.0,42.7,1.0,Goal,1,0.7835
+266653,2016-03-03,22:00:00.000,2484,La Liga,2015/2016,Barcelona,Rayo Vallecano,5246,Luis Alberto Suárez Díaz,Juan Carlos Martín Corral,2,68,0,0,2,0,Right Foot,119.5,38.8,0.9,Saved,0,0.7835
+3901162,2016-03-04,19:30:00.000,2579,Ligue 1,2015/2016,Stade Malherbe Caen,AS Monaco,2959,Julien Féret,Danijel Subašić,2,63,0,0,-1,0,Right Foot,120.0,36.6,0.3,Goal,1,0.7835
+3879767,2016-03-04,21:45:00.000,1888,Serie A,2015/2016,Fiorentina,AS Roma,7139,Josip Iličić,Wojciech Szczęsny,1,47,0,0,-3,0,Left Foot,120.0,43.5,1.2,Goal,1,0.7835
+3754249,2016-03-05,16:00:00.000,3250,Premier League,2015/2016,Manchester City,Aston Villa,3237,Sergio Leonel Agüero del Castillo,Bradley Guzan,2,72,0,0,4,0,Right Foot,120.0,44.1,0.4,Post,0,0.7835
+3754277,2016-03-05,16:00:00.000,2335,Premier League,2015/2016,Everton,West Ham United,3289,Romelu Lukaku Menama,Adrián San Miguel del Castillo,2,68,0,0,2,0,Left Foot,118.5,38.1,1.3,Saved,0,0.7835
+3890477,2016-03-05,16:30:00.000,3799,1. Bundesliga,2015/2016,Bayer Leverkusen,Augsburg,7039,Hakan Çalhanoğlu,Marwin Hitz,2,92,0,0,-1,0,Right Foot,120.0,42.8,0.3,Goal,1,0.7835
+3901165,2016-03-05,21:00:00.000,1584,Ligue 1,2015/2016,Bordeaux,Gazélec Ajaccio,7130,Cheick Tidiane Diabaté,Clément Maury,1,37,0,0,0,0,Right Foot,120.0,37.0,1.0,Goal,1,0.7835
+3879772,2016-03-06,13:30:00.000,821,Serie A,2015/2016,Torino,Lazio,7788,Ciro Immobile,Federico Marchetti,1,21,0,0,1,0,Right Foot,120.0,43.5,3.8,Off T,0,0.7835
+3879772,2016-03-06,13:30:00.000,2953,Serie A,2015/2016,Lazio,Torino,5510,Lucas Rodrigo Biglia,Daniele Padelli,2,77,0,0,-1,0,Right Foot,120.0,36.7,0.9,Goal,1,0.7835
+3754220,2016-03-06,14:30:00.000,3572,Premier League,2015/2016,Liverpool,Crystal Palace,3380,Christian Benteke Liolo,Alex McCarthy,2,95,0,0,0,0,Right Foot,120.0,43.4,0.2,Goal,1,0.7835
+266056,2016-03-06,17:00:00.000,3310,La Liga,2015/2016,Barcelona,Eibar,5503,Lionel Andrés Messi Cuccittini,Asier Riesgo Unamuno,2,75,0,0,2,0,Left Foot,120.0,40.1,1.3,Goal,1,0.7835
+266498,2016-03-12,17:00:00.000,440,La Liga,2015/2016,Barcelona,Getafe,5503,Lionel Andrés Messi Cuccittini,Vicente Guaita Panadero,1,10,0,0,1,0,Left Foot,119.3,42.3,0.1,Saved,0,0.7835
+3901176,2016-03-12,21:00:00.000,1888,Ligue 1,2015/2016,Toulouse,Bordeaux,6723,Wissam Ben Yedder,Paul Bernardoni,2,49,0,0,1,0,Right Foot,120.0,43.4,0.2,Goal,1,0.7835
+3901176,2016-03-12,21:00:00.000,2987,Ligue 1,2015/2016,Toulouse,Bordeaux,4447,Martin Braithwaite Christensen,Paul Bernardoni,2,85,0,0,2,0,Right Foot,120.0,36.4,1.9,Goal,1,0.7835
+3901183,2016-03-13,15:00:00.000,3324,Ligue 1,2015/2016,Paris Saint-Germain,Troyes,4319,Edinson Roberto Cavani Gómez,Matthieu Dreyer,2,74,0,0,7,0,Right Foot,119.6,38.0,0.0,Saved,0,0.7835
+3879782,2016-03-13,16:00:00.000,3258,Serie A,2015/2016,Carpi,Frosinone,8675,Jonathan de Guzmán,Nicola Leali,2,89,0,0,0,0,Right Foot,120.0,43.3,0.2,Goal,1,0.7835
+3879784,2016-03-13,16:00:00.000,752,Serie A,2015/2016,Genoa,Torino,7702,Alessio Cerci,Daniele Padelli,1,19,0,0,-2,0,Left Foot,120.0,40.2,1.3,Goal,1,0.7835
+3879784,2016-03-13,16:00:00.000,1620,Serie A,2015/2016,Genoa,Torino,7702,Alessio Cerci,Daniele Padelli,1,46,0,0,-1,0,Left Foot,120.0,43.3,2.4,Goal,1,0.7835
+3879786,2016-03-13,21:45:00.000,929,Serie A,2015/2016,Napoli,Palermo,5497,Gonzalo Gerardo Higuaín,Stefano Sorrentino,1,22,0,0,0,0,Right Foot,120.0,43.0,1.7,Goal,1,0.7835
+3753973,2016-03-19,16:00:00.000,3322,Premier League,2015/2016,Chelsea,West Ham United,3478,Francesc Fàbregas i Soler,Adrián San Miguel del Castillo,2,88,0,0,-1,0,Right Foot,120.0,43.3,1.3,Goal,1,0.7835
+3825818,2016-03-19,19:15:00.000,434,La Liga,2015/2016,Las Palmas,Real Sociedad,10755,Jonathan Viera Ramos,Gerónimo Rulli,1,12,0,0,0,0,Right Foot,118.8,37.6,1.0,Saved,0,0.7835
+3825887,2016-03-19,19:15:00.000,1856,La Liga,2015/2016,Granada,Rayo Vallecano,27109,Youssef El-Arabi,Juan Carlos Martín Corral,2,53,0,0,0,0,Right Foot,120.0,36.7,0.4,Goal,1,0.7835
+3901187,2016-03-19,21:00:00.000,3088,Ligue 1,2015/2016,Angers,Lorient,3185,Thomas Mangani,Benjamin Lecomte,2,90,0,0,3,0,Left Foot,120.0,40.5,1.3,Goal,1,0.7835
+3901186,2016-03-19,22:00:00.000,3748,Ligue 1,2015/2016,Lyon,Nantes,3451,Alexandre Lacazette,Rémy Riou,2,93,0,0,1,0,Right Foot,120.0,42.8,0.5,Goal,1,0.7835
+3879794,2016-03-20,13:30:00.000,2742,Serie A,2015/2016,Atalanta,Bologna,36770,Mauricio Ricardo Pinilla Ferreira,Antonio Mirante,2,76,0,0,2,0,Right Foot,119.6,37.0,0.9,Saved,0,0.7835
+3754064,2016-03-20,14:30:00.000,2089,Premier League,2015/2016,Southampton,Liverpool,3629,Sadio Mané,Simon Mignolet,2,49,0,0,-2,0,Right Foot,119.1,36.8,1.3,Saved,0,0.7835
+3879790,2016-03-20,16:00:00.000,1700,Serie A,2015/2016,Torino,Juventus,7471,Andrea Belotti,Gianluigi Buffon,2,47,0,0,-2,0,Right Foot,120.0,37.6,0.2,Goal,1,0.7835
+3879792,2016-03-20,16:00:00.000,1112,Serie A,2015/2016,Chievo,Sampdoria,7045,Valter Birsa,Emiliano Viviano,1,29,0,0,1,0,Left Foot,118.8,38.2,0.2,Saved,0,0.7835
+266106,2016-03-20,17:00:00.000,1708,La Liga,2015/2016,Barcelona,Villarreal,4320,Neymar da Silva Santos Junior,Sergio Asenjo Andrés,1,40,0,0,1,0,Right Foot,120.0,37.5,1.0,Goal,1,0.7835
+3825820,2016-03-20,21:30:00.000,1029,La Liga,2015/2016,Sevilla,Real Madrid,6401,Kevin Gameiro,Keylor Navas Gamboa,1,26,0,0,-1,0,Right Foot,118.7,38.2,0.2,Saved,0,0.7835
+3825820,2016-03-20,21:30:00.000,2233,La Liga,2015/2016,Real Madrid,Sevilla,5207,Cristiano Ronaldo dos Santos Aveiro,Sergio Rico González,2,57,0,0,1,0,Right Foot,120.0,40.5,3.8,Off T,0,0.7835
+3901193,2016-03-20,22:00:00.000,3106,Ligue 1,2015/2016,AS Monaco,Paris Saint-Germain,3247,Fábio Henrique Tavares,Kevin Trapp,2,67,0,0,1,0,Right Foot,120.0,40.3,2.0,Goal,1,0.7835
+3901194,2016-04-01,20:30:00.000,3546,Ligue 1,2015/2016,AS Monaco,Bordeaux,18953,Vágner Silva de Souza,Jérôme Prior,2,90,0,0,-2,0,Right Foot,117.7,42.4,1.0,Saved,0,0.7835
+3754075,2016-04-02,13:45:00.000,1839,Premier League,2015/2016,Chelsea,Aston Villa,25351,Alexandre Rodrigues da Silva,Bradley Guzan,1,47,0,0,1,0,Right Foot,120.0,36.6,2.2,Goal,1,0.7835
+3754243,2016-04-02,16:00:00.000,2949,Premier League,2015/2016,Newcastle United,Norwich City,4269,Aleksandar Mitrović,John Ruddy,2,85,0,0,-1,0,Right Foot,120.0,43.5,0.5,Goal,1,0.7835
+3825822,2016-04-02,18:15:00.000,2064,La Liga,2015/2016,Las Palmas,Valencia,10755,Jonathan Viera Ramos,Diego Alves Carreira,2,49,0,0,-1,0,Right Foot,120.0,42.4,1.9,Goal,1,0.7835
+3825877,2016-04-03,12:00:00.000,1692,La Liga,2015/2016,Athletic Club,Granada,6394,Aritz Aduriz Zubeldia,Andrés Eduardo Fernández Moreno,1,44,0,0,1,0,Right Foot,120.0,36.0,0.5,Post,0,0.7835
+3879803,2016-04-03,12:30:00.000,537,Serie A,2015/2016,Udinese,Napoli,5204,Bruno Miguel Borges Fernandes,Gabriel Vasconelos Ferreira,1,13,0,0,0,0,Right Foot,120.0,42.6,0.3,Goal,1,0.7835
+3879803,2016-04-03,12:30:00.000,904,Serie A,2015/2016,Udinese,Napoli,5204,Bruno Miguel Borges Fernandes,Gabriel Vasconelos Ferreira,1,25,0,0,0,0,Right Foot,119.3,38.0,0.4,Saved,0,0.7835
+3879805,2016-04-03,15:00:00.000,123,Serie A,2015/2016,AC Milan,Atalanta,21272,Luiz Adriano de Souza da Silva,Marco Sportiello,1,4,0,0,0,0,Right Foot,120.0,43.6,1.3,Goal,1,0.7835
+3825905,2016-04-03,16:00:00.000,1581,La Liga,2015/2016,Málaga,Espanyol,8419,Duje Čop,Pau López Sabata,1,44,0,0,-1,0,Right Foot,120.0,43.1,2.1,Goal,1,0.7835
+3901201,2016-04-03,17:00:00.000,2055,Ligue 1,2015/2016,Bastia,Marseille,7349,Gaël Danic,Steve Mandanda,2,55,0,0,1,0,Left Foot,120.0,40.3,0.6,Goal,1,0.7835
+3825823,2016-04-03,20:30:00.000,1886,La Liga,2015/2016,Sevilla,Real Sociedad,6401,Kevin Gameiro,Gerónimo Rulli,2,50,0,0,-2,0,Right Foot,120.0,37.0,0.3,Goal,1,0.7835
+3879801,2016-04-03,20:45:00.000,662,Serie A,2015/2016,Inter Milan,Torino,6987,Mauro Emanuel Icardi Rivero,Daniele Padelli,1,16,0,0,0,0,Right Foot,120.0,43.1,1.3,Goal,1,0.7835
+3879801,2016-04-03,20:45:00.000,2957,Serie A,2015/2016,Torino,Inter Milan,7471,Andrea Belotti,Samir Handanovič,2,72,0,0,0,0,Right Foot,120.0,37.0,0.2,Goal,1,0.7835
+3901208,2016-04-09,17:00:00.000,2323,Ligue 1,2015/2016,Paris Saint-Germain,Guingamp,3745,Lucas Rodrigues Moura da Silva,Jonas Lössl,2,55,0,0,0,0,Right Foot,120.0,37.1,0.2,Goal,1,0.7835
+3901205,2016-04-09,18:00:00.000,1908,Ligue 1,2015/2016,Lorient,Stade Malherbe Caen,7615,Abdul Majeed Waris,Rémy Vercoutre,2,46,0,0,1,0,Right Foot,120.0,41.7,0.4,Goal,1,0.7835
+3754035,2016-04-09,18:30:00.000,515,Premier League,2015/2016,Manchester City,West Bromwich Albion,3237,Sergio Leonel Agüero del Castillo,Ben Foster,1,18,0,0,-1,0,Right Foot,120.0,43.3,0.7,Goal,1,0.7835
+3879811,2016-04-10,15:00:00.000,1843,Serie A,2015/2016,Napoli,Hellas Verona,7037,Lorenzo Insigne,Pierluigi Gollini,1,46,0,0,1,0,Right Foot,120.0,36.3,0.6,Goal,1,0.7835
+3901213,2016-04-10,17:00:00.000,1305,Ligue 1,2015/2016,OGC Nice,Rennes,16462,Hatem Ben Arfa,Benoît Guy Robert Costil,1,32,0,0,0,0,Left Foot,120.0,37.7,0.5,Goal,1,0.7835
+3754172,2016-04-16,13:45:00.000,1271,Premier League,2015/2016,Sunderland,Norwich City,7171,Fabio Borini,John Ruddy,1,40,0,0,0,0,Right Foot,120.0,36.5,0.4,Goal,1,0.7835
+3879818,2016-04-16,15:00:00.000,3819,Serie A,2015/2016,Torino,Bologna,7471,Andrea Belotti,Antonio Mirante,2,92,0,0,0,0,Right Foot,120.0,36.5,0.3,Goal,1,0.7835
+3754155,2016-04-16,16:00:00.000,2234,Premier League,2015/2016,West Bromwich Albion,Watford,4630,Saido Berahino,Heurelho da Silva Gomes,2,66,0,0,-1,0,Right Foot,119.0,38.2,0.2,Saved,0,0.7835
+3754155,2016-04-16,16:00:00.000,2818,Premier League,2015/2016,West Bromwich Albion,Watford,4630,Saido Berahino,Heurelho da Silva Gomes,2,86,0,0,-1,0,Right Foot,119.8,43.4,0.2,Saved,0,0.7835
+3754322,2016-04-16,18:30:00.000,3335,Premier League,2015/2016,Manchester City,Chelsea,3237,Sergio Leonel Agüero del Castillo,Asmir Begović,2,79,0,0,2,0,Right Foot,120.0,36.7,0.5,Goal,1,0.7835
+3901217,2016-04-16,20:00:00.000,2005,Ligue 1,2015/2016,Troyes,Stade de Reims,3002,Benjamin Nivet,Johann Carrasso,2,60,0,0,1,0,Right Foot,120.0,38.0,0.3,Goal,1,0.7835
+3754227,2016-04-17,14:30:00.000,2646,Premier League,2015/2016,West Ham United,Leicester City,4271,Andy Carroll,Kasper Schmeichel,2,83,0,0,-1,0,Left Foot,120.0,43.2,0.2,Goal,1,0.7835
+3754227,2016-04-17,14:30:00.000,2933,Premier League,2015/2016,Leicester City,West Ham United,3671,José Leonardo Ulloa,Adrián San Miguel del Castillo,2,94,0,0,-1,0,Right Foot,120.0,43.5,0.9,Goal,1,0.7835
+3879825,2016-04-17,18:00:00.000,243,Serie A,2015/2016,Lazio,Empoli,7776,Antonio Candreva,Alberto Pelagotti,1,5,0,0,0,0,Right Foot,120.0,43.3,0.5,Goal,1,0.7835
+3879827,2016-04-19,20:45:00.000,1584,Serie A,2015/2016,Napoli,Bologna,3949,Manolo Gabbiadini,Antonio Mirante,1,34,0,0,1,0,Left Foot,120.0,36.7,0.2,Goal,1,0.7835
+3879831,2016-04-20,18:30:00.000,3139,Serie A,2015/2016,Sassuolo,Sampdoria,7131,Domenico Berardi,Emiliano Viviano,2,88,0,0,0,0,Left Foot,119.5,43.6,0.3,Saved,0,0.7835
+3754086,2016-04-20,20:45:00.000,1747,Premier League,2015/2016,West Ham United,Watford,3874,Mark Noble,Heurelho da Silva Gomes,1,44,0,0,1,0,Right Foot,120.0,42.5,0.2,Goal,1,0.7835
+3754086,2016-04-20,20:45:00.000,2038,Premier League,2015/2016,West Ham United,Watford,3874,Mark Noble,Heurelho da Silva Gomes,2,52,0,0,2,0,Right Foot,120.0,39.8,1.1,Goal,1,0.7835
+3754086,2016-04-20,20:45:00.000,3148,Premier League,2015/2016,Watford,West Ham United,3454,Troy Deeney,Adrián San Miguel del Castillo,2,91,0,0,-2,0,Right Foot,118.7,39.8,0.5,Saved,0,0.7835
+3825840,2016-04-20,20:45:00.000,409,La Liga,2015/2016,Valencia,Eibar,6402,Francisco Alcácer García,Asier Riesgo Unamuno,1,9,0,0,0,0,Right Foot,119.1,37.0,0.7,Saved,0,0.7835
+3879828,2016-04-20,20:45:00.000,1426,Serie A,2015/2016,Torino,AS Roma,7471,Andrea Belotti,Wojciech Szczęsny,1,34,0,0,0,0,Right Foot,120.0,43.2,0.8,Goal,1,0.7835
+3879828,2016-04-20,20:45:00.000,3201,Serie A,2015/2016,AS Roma,Torino,15780,Francesco Totti,Daniele Padelli,2,88,0,0,0,0,Right Foot,120.0,36.7,0.4,Goal,1,0.7835
+3879832,2016-04-20,20:45:00.000,51,Serie A,2015/2016,Palermo,Atalanta,6719,Franco Damián Vázquez,Marco Sportiello,1,1,0,0,0,0,Left Foot,120.0,43.4,1.4,Goal,1,0.7835
+3879832,2016-04-20,20:45:00.000,482,Serie A,2015/2016,Atalanta,Palermo,8871,Marco Borriello,Stefano Sorrentino,1,10,0,0,-1,0,Left Foot,120.0,37.3,0.4,Goal,1,0.7835
+3879833,2016-04-20,20:45:00.000,2019,Serie A,2015/2016,Juventus,Lazio,5743,Paulo Bruno Exequiel Dybala,Federico Marchetti,2,51,0,0,1,0,Left Foot,120.0,36.8,1.1,Goal,1,0.7835
+3879835,2016-04-20,20:45:00.000,1985,Serie A,2015/2016,Chievo,Frosinone,8644,Sergio Pellissier,Nicola Leali,2,46,0,0,0,0,Right Foot,120.0,37.8,1.4,Goal,1,0.7835
+3825841,2016-04-21,20:30:00.000,2287,La Liga,2015/2016,Getafe,Real Sociedad,24035,Álvaro Vázquez García,Oier Olazábal Paredes,2,55,0,0,0,0,Right Foot,120.0,40.5,0.5,Goal,1,0.7835
+3825896,2016-04-21,21:00:00.000,1155,La Liga,2015/2016,Granada,Levante UD,27109,Youssef El-Arabi,Diego Mariño Villar,1,34,0,0,1,0,Right Foot,120.0,37.0,0.2,Goal,1,0.7835
+3825896,2016-04-21,21:00:00.000,2680,La Liga,2015/2016,Granada,Levante UD,27109,Youssef El-Arabi,Diego Mariño Villar,2,84,0,0,2,0,Right Foot,120.0,43.8,1.0,Goal,1,0.7835
+3901224,2016-04-22,20:30:00.000,2416,Ligue 1,2015/2016,OGC Nice,Stade de Reims,16462,Hatem Ben Arfa,Johann Carrasso,2,55,0,0,1,0,Left Foot,120.0,42.0,0.9,Goal,1,0.7835
+3754307,2016-04-23,13:45:00.000,1730,Premier League,2015/2016,Manchester City,Stoke City,3237,Sergio Leonel Agüero del Castillo,Shay Given,1,42,0,0,1,0,Right Foot,120.0,37.2,1.5,Goal,1,0.7835
+3890534,2016-04-23,18:30:00.000,184,1. Bundesliga,2015/2016,Schalke 04,Bayer Leverkusen,8060,Klaas-Jan Huntelaar,Bernd Leno,1,4,0,0,0,0,Right Foot,118.8,37.9,1.5,Saved,0,0.7835
+265944,2016-04-23,20:30:00.000,3019,La Liga,2015/2016,Barcelona,Sporting Gijón,5246,Luis Alberto Suárez Díaz,Iván Cuéllar Sacristán,2,73,0,0,2,0,Right Foot,120.0,43.2,1.5,Goal,1,0.7835
+265944,2016-04-23,20:30:00.000,3089,La Liga,2015/2016,Barcelona,Sporting Gijón,5246,Luis Alberto Suárez Díaz,Iván Cuéllar Sacristán,2,76,0,0,3,0,Right Foot,120.0,39.3,2.0,Goal,1,0.7835
+265944,2016-04-23,20:30:00.000,3412,La Liga,2015/2016,Barcelona,Sporting Gijón,4320,Neymar da Silva Santos Junior,Iván Cuéllar Sacristán,2,85,0,0,4,0,Right Foot,120.0,38.6,0.4,Goal,1,0.7835
+3879838,2016-04-24,15:00:00.000,1695,Serie A,2015/2016,Lazio,Sampdoria,7776,Antonio Candreva,Emiliano Viviano,1,43,0,0,0,0,Right Foot,119.0,38.2,0.8,Saved,0,0.7835
+3901230,2016-04-24,17:00:00.000,2272,Ligue 1,2015/2016,Gazélec Ajaccio,Bastia,10616,Mohamed Larbi,Jean-Louis Leca,2,62,0,0,1,0,Right Foot,120.0,42.5,0.1,Goal,1,0.7835
+3879839,2016-04-24,20:45:00.000,3956,Serie A,2015/2016,Fiorentina,Juventus,7033,Nikola Kalinić,Gianluigi Buffon,2,89,0,0,-1,0,Right Foot,119.1,42.9,0.5,Saved,0,0.7835
+3879846,2016-04-25,17:00:00.000,2696,Serie A,2015/2016,Hellas Verona,AC Milan,6686,Giampaolo Pazzini,Gianluigi Donnarumma,2,71,0,0,-1,0,Right Foot,120.0,43.8,0.8,Goal,1,0.7835
+3825868,2016-04-25,20:30:00.000,633,La Liga,2015/2016,Celta Vigo,Granada,5217,Iago Aspas Juncal,Andrés Eduardo Fernández Moreno,1,15,0,0,0,0,Left Foot,120.0,41.9,0.9,Goal,1,0.7835
+3754132,2016-04-30,16:00:00.000,2771,Premier League,2015/2016,Sunderland,Stoke City,3337,Jermain Defoe,Jakob Haugaard,2,93,0,0,-1,0,Right Foot,120.0,42.4,0.5,Goal,1,0.7835
+3754170,2016-04-30,16:00:00.000,2606,Premier League,2015/2016,Crystal Palace,Newcastle United,3277,Yohan Cabaye,Karl Darlow,2,69,0,0,-1,0,Right Foot,119.1,42.3,0.9,Saved,0,0.7835
+3901237,2016-04-30,17:00:00.000,165,Ligue 1,2015/2016,Toulouse,Saint-Étienne,6723,Wissam Ben Yedder,Stéphane Ruffier,1,4,0,0,0,0,Right Foot,119.4,37.5,0.2,Saved,0,0.7835
+3825870,2016-05-01,12:00:00.000,1368,La Liga,2015/2016,Athletic Club,Celta Vigo,6394,Aritz Aduriz Zubeldia,Sergio Álvarez Conde,1,37,0,0,-1,0,Right Foot,120.0,43.7,1.1,Goal,1,0.7835
+3879851,2016-05-01,15:00:00.000,1379,Serie A,2015/2016,AC Milan,Frosinone,3371,Mario Barwuah Balotelli,Francesco Bardi,2,47,0,0,-2,0,Right Foot,119.1,37.6,0.2,Saved,0,0.7835
+3879851,2016-05-01,15:00:00.000,2786,Serie A,2015/2016,AC Milan,Frosinone,20300,Jérémy Ménez,Francesco Bardi,2,91,0,0,-1,0,Right Foot,120.0,36.3,0.2,Goal,1,0.7835
+3879853,2016-05-01,20:45:00.000,3436,Serie A,2015/2016,Lazio,Inter Milan,7776,Antonio Candreva,Samir Handanovič,2,83,0,0,1,0,Right Foot,120.0,37.2,2.0,Goal,1,0.7835
+3754225,2016-05-07,16:00:00.000,1566,Premier League,2015/2016,West Bromwich Albion,AFC Bournemouth,9485,Craig Gardner,Artur Boruc,1,42,0,0,1,0,Right Foot,119.1,36.5,1.4,Saved to Post,0,0.7835
+3754033,2016-05-07,18:30:00.000,2418,Premier League,2015/2016,Leicester City,Everton,10960,Jamie Vardy,Joel Robles Blázquez,2,64,0,0,2,0,Right Foot,120.0,36.6,0.0,Goal,1,0.7835
+3754033,2016-05-07,18:30:00.000,2545,Premier League,2015/2016,Leicester City,Everton,10960,Jamie Vardy,Joel Robles Blázquez,2,71,0,0,3,0,Right Foot,120.0,40.1,4.5,Off T,0,0.7835
+3879858,2016-05-07,20:45:00.000,1495,Serie A,2015/2016,AC Milan,Bologna,5688,Carlos Arturo Bacca Ahumada,Angelo Esmael da Costa Júnior,1,39,0,0,0,0,Right Foot,120.0,36.9,1.7,Goal,1,0.7835
+3901243,2016-05-07,21:00:00.000,2100,Ligue 1,2015/2016,Angers,Bastia,3185,Thomas Mangani,Jean-Louis Leca,2,49,0,0,-1,0,Left Foot,120.0,42.8,2.8,Post,0,0.7835
+3901246,2016-05-07,21:00:00.000,1927,Ligue 1,2015/2016,Caen,Nantes,3038,Andy Delort,Rémy Riou,1,45,0,0,1,0,Right Foot,120.0,36.7,0.2,Goal,1,0.7835
+3879859,2016-05-08,15:00:00.000,468,Serie A,2015/2016,Carpi,Lazio,32608,Jerry Uche Mbakogu,Federico Marchetti,1,11,0,0,0,0,Right Foot,119.6,43.6,1.3,Saved,0,0.7835
+3879859,2016-05-08,15:00:00.000,1412,Serie A,2015/2016,Carpi,Lazio,32608,Jerry Uche Mbakogu,Federico Marchetti,1,40,0,0,-2,0,Right Foot,119.2,42.9,0.2,Saved,0,0.7835
+3879863,2016-05-08,15:00:00.000,719,Serie A,2015/2016,Atalanta,Udinese,386607,Gianpaolo Bellini,Orestis Karnezis,1,18,0,0,-1,0,Right Foot,120.0,37.1,1.2,Goal,1,0.7835
+3825853,2016-05-08,17:00:00.000,2926,La Liga,2015/2016,Granada,Sevilla,27109,Youssef El-Arabi,António Alberto Bastos Pimparel,2,85,0,0,1,0,Right Foot,120.0,42.7,0.7,Goal,1,0.7835
+3879864,2016-05-08,20:45:00.000,1769,Serie A,2015/2016,Hellas Verona,Juventus,20252,Luca Toni,Norberto Murara Neto,1,42,0,0,0,0,Right Foot,120.0,38.5,1.6,Goal,1,0.7835
+3879864,2016-05-08,20:45:00.000,3534,Serie A,2015/2016,Juventus,Hellas Verona,5743,Paulo Bruno Exequiel Dybala,Pierluigi Gollini,2,93,0,0,-2,0,Left Foot,120.0,37.4,0.7,Goal,1,0.7835
+3890563,2016-05-14,15:30:00.000,2231,1. Bundesliga,2015/2016,Ingolstadt,Bayer Leverkusen,40464,Moritz Hartmann,David Yelldell,2,68,0,0,-2,0,Right Foot,120.0,36.9,0.5,Goal,1,0.7835
+3879870,2016-05-14,17:00:00.000,603,Serie A,2015/2016,Juventus,Sampdoria,5743,Paulo Bruno Exequiel Dybala,Alberto Brignoli,1,14,0,0,1,0,Left Foot,120.0,36.3,0.2,Goal,1,0.7835
+3901259,2016-05-14,19:00:00.000,3584,Ligue 1,2015/2016,Olympique de Marseille,Troyes,9554,Steven Fletcher,Matthieu Dreyer,2,81,0,0,0,0,Left Foot,119.0,42.8,0.3,Saved,0,0.7835
+3901262,2016-05-14,19:00:00.000,521,Ligue 1,2015/2016,Stade Malherbe Caen,Bordeaux,3038,Andy Delort,Jérôme Prior,1,13,0,0,0,0,Right Foot,120.0,36.5,2.4,Goal,1,0.7835
+3901254,2016-05-14,21:00:00.000,2076,Ligue 1,2015/2016,Stade de Reims,Lyon,7367,Grejohn Kyei,Anthony Lopes,2,55,0,0,3,0,Right Foot,120.0,37.3,2.3,Goal,1,0.7835
+3901255,2016-05-14,21:00:00.000,862,Ligue 1,2015/2016,Toulouse,Angers,4447,Martin Braithwaite Christensen,Alexandre Letellier,1,30,0,0,-1,0,Right Foot,120.0,40.8,4.4,Off T,0,0.7835
+3901256,2016-05-14,21:00:00.000,1242,Ligue 1,2015/2016,AS Monaco,Montpellier,3247,Fábio Henrique Tavares,Laurent Pionnier,1,31,0,0,1,0,Right Foot,120.0,41.9,0.9,Goal,1,0.7835
+3901257,2016-05-14,21:00:00.000,1683,Ligue 1,2015/2016,Lille,Saint-Étienne,15996,Éderzito António Macedo Lopes,Stéphane Ruffier,1,40,0,0,0,0,Right Foot,120.0,36.7,1.3,Goal,1,0.7835
+3825883,2016-05-15,12:00:00.000,1683,La Liga,2015/2016,Málaga,Las Palmas,6707,Charles Días Barbosa de Oliveira,Raúl Lizoáin Cruz,1,45,0,0,0,0,Right Foot,120.0,36.9,0.2,Goal,1,0.7835
+3753994,2016-05-15,16:00:00.000,2749,Premier League,2015/2016,Southampton,Crystal Palace,20045,Ryan Bertrand,Julián Speroni,2,74,0,0,1,0,Left Foot,120.0,37.2,1.8,Goal,1,0.7835
+3754123,2016-05-15,16:00:00.000,1493,Premier League,2015/2016,Everton,Norwich City,3518,Leighton Baines,John Ruddy,1,43,0,0,1,0,Left Foot,120.0,39.7,0.9,Goal,1,0.7835
+3754229,2016-05-15,16:00:00.000,2867,Premier League,2015/2016,Chelsea,Leicester City,3478,Francesc Fàbregas i Soler,Kasper Schmeichel,2,65,0,0,0,0,Right Foot,120.0,36.8,0.0,Goal,1,0.7835
+3754308,2016-05-15,16:00:00.000,2034,Premier League,2015/2016,Watford,Sunderland,3454,Troy Deeney,Jordan Pickford,2,60,0,0,-1,0,Right Foot,120.0,42.8,0.8,Goal,1,0.7835
+3754333,2016-05-15,16:00:00.000,2962,Premier League,2015/2016,Newcastle United,Tottenham Hotspur,3567,Georginio Wijnaldum,Hugo Lloris,2,72,0,0,1,0,Right Foot,120.0,43.1,0.2,Goal,1,0.7835
+3825908,2016-05-15,19:00:00.000,2166,La Liga,2015/2016,Eibar,Espanyol,6566,Borja González Tomás,Pau López Sabata,2,56,0,0,-2,0,Right Foot,120.0,37.6,0.3,Goal,1,0.7835
+3825876,2016-05-15,19:30:00.000,2648,La Liga,2015/2016,Real Betis,Getafe,6832,Rubén Castro Martín,Vicente Guaita Panadero,2,72,0,0,1,0,Right Foot,120.0,43.8,0.2,Goal,1,0.7835
+3825902,2016-05-15,19:30:00.000,2220,La Liga,2015/2016,Levante UD,Rayo Vallecano,24149,José Antonio García Rabasco,Yoel Rodríguez Oterino,2,59,0,0,-2,0,Right Foot,120.0,36.9,2.0,Goal,1,0.7835
+3879871,2016-05-15,20:45:00.000,1335,Serie A,2015/2016,Carpi,Udinese,7170,Simone Verdi,Orestis Karnezis,1,35,0,0,0,0,Right Foot,120.0,43.3,0.3,Goal,1,0.7835
+3879871,2016-05-15,20:45:00.000,2871,Serie A,2015/2016,Udinese,Carpi,19846,Antonio Di Natale,Simone Colombi,2,78,0,0,-2,0,Right Foot,120.0,36.9,0.3,Goal,1,0.7835
+3879874,2016-05-15,20:45:00.000,3123,Serie A,2015/2016,Lazio,Fiorentina,19286,Miroslav Klose,Luca Lezzerini,2,73,0,0,-3,0,Right Foot,120.0,43.4,2.1,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,2023,Champions League,2015/2016,Atlético Madrid,Real Madrid,5487,Antoine Griezmann,Keylor Navas Gamboa,2,47,0,0,-1,0,Left Foot,120.0,40.3,2.7,Post,0,0.7835
+18243,2016-05-28,20:45:00.000,4689,Champions League,2015/2016,Real Madrid,Atlético Madrid,5200,Lucas Vázquez Iglesias,Jan Oblak,5,120,1,1,0,0,Right Foot,120.0,42.8,0.3,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,4691,Champions League,2015/2016,Atlético Madrid,Real Madrid,5487,Antoine Griezmann,Keylor Navas Gamboa,5,120,1,1,0,-1,Left Foot,120.0,38.0,0.3,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,4693,Champions League,2015/2016,Real Madrid,Atlético Madrid,5552,Marcelo Vieira da Silva Júnior,Jan Oblak,5,121,1,2,0,0,Left Foot,120.0,43.6,1.3,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,4695,Champions League,2015/2016,Atlético Madrid,Real Madrid,6384,Gabriel Fernández Arenas,Keylor Navas Gamboa,5,121,1,2,0,-1,Right Foot,120.0,36.8,2.2,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,4697,Champions League,2015/2016,Real Madrid,Atlético Madrid,6399,Gareth Frank Bale,Jan Oblak,5,122,1,3,0,0,Left Foot,120.0,43.6,0.2,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,4699,Champions League,2015/2016,Atlético Madrid,Real Madrid,6381,Saúl Ñíguez Esclapez,Keylor Navas Gamboa,5,123,1,3,0,-1,Left Foot,120.0,36.8,0.1,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,4701,Champions League,2015/2016,Real Madrid,Atlético Madrid,5201,Sergio Ramos García,Jan Oblak,5,124,1,4,0,0,Right Foot,120.0,43.4,0.4,Goal,1,0.7835
+18243,2016-05-28,20:45:00.000,4703,Champions League,2015/2016,Atlético Madrid,Real Madrid,6375,Juan Francisco Torres Belén,Keylor Navas Gamboa,5,124,1,4,0,-1,Right Foot,120.0,36.0,0.1,Post,0,0.7835
+18243,2016-05-28,20:45:00.000,4705,Champions League,2015/2016,Real Madrid,Atlético Madrid,5207,Cristiano Ronaldo dos Santos Aveiro,Jan Oblak,5,125,1,5,0,1,Right Foot,120.0,42.6,1.8,Goal,1,0.7835
+267212,2016-09-17,13:00:00.000,2213,La Liga,2016/2017,Barcelona,Leganés,5503,Lionel Andrés Messi Cuccittini,Jon Ander Serantes Simon,2,54,0,0,3,0,Left Foot,120.0,43.0,2.0,Goal,1,0.7835
+266033,2016-10-22,16:15:00.000,3680,La Liga,2016/2017,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Diego Alves Carreira,2,93,0,0,0,0,Left Foot,120.0,36.5,0.2,Goal,1,0.7835
+267596,2017-02-19,20:45:00.000,3752,La Liga,2016/2017,Barcelona,Leganés,5503,Lionel Andrés Messi Cuccittini,Iago Herrerín Buisán,2,89,0,0,0,0,Left Foot,120.0,36.8,1.8,Goal,1,0.7835
+266440,2017-03-19,20:45:00.000,1663,La Liga,2016/2017,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Diego Alves Carreira,1,44,0,0,0,0,Left Foot,120.0,40.0,0.2,Goal,1,0.7835
+267101,2017-04-26,19:30:00.000,2789,La Liga,2016/2017,Barcelona,Osasuna,5506,Javier Alejandro Mascherano,Salvatore Sirigu,2,66,0,0,4,0,Right Foot,120.0,39.3,2.1,Goal,1,0.7835
+266952,2017-05-06,18:30:00.000,3490,La Liga,2016/2017,Barcelona,Villarreal,5503,Lionel Andrés Messi Cuccittini,Andrés Eduardo Fernández Moreno,2,81,0,0,2,0,Left Foot,120.0,41.1,2.2,Goal,1,0.7835
+267432,2017-05-21,20:00:00.000,2684,La Liga,2016/2017,Barcelona,Eibar,5503,Lionel Andrés Messi Cuccittini,Yoel Rodríguez Oterino,2,69,0,0,-1,0,Left Foot,119.2,41.3,0.9,Saved,0,0.7835
+267432,2017-05-21,20:00:00.000,2823,La Liga,2016/2017,Barcelona,Eibar,5503,Lionel Andrés Messi Cuccittini,Yoel Rodríguez Oterino,2,74,0,0,0,0,Left Foot,120.0,43.7,1.3,Goal,1,0.7835
+9581,2017-08-26,18:15:00.000,1595,La Liga,2017/2018,Barcelona,Deportivo Alavés,5503,Lionel Andrés Messi Cuccittini,Fernando Pacheco Flores,1,38,0,0,0,0,Left Foot,119.1,36.9,1.1,Saved,0,0.7835
+9609,2017-09-19,22:00:00.000,881,La Liga,2017/2018,Barcelona,Eibar,5503,Lionel Andrés Messi Cuccittini,Marko Dmitrović,1,20,0,0,0,0,Left Foot,120.0,36.9,1.6,Goal,1,0.7835
+9726,2017-12-17,20:45:00.000,3076,La Liga,2017/2018,Barcelona,RC Deportivo La Coruña,5503,Lionel Andrés Messi Cuccittini,Rubén Iván Martínez Andrade,2,69,0,0,3,0,Left Foot,119.3,42.8,1.4,Saved,0,0.7835
+9736,2017-12-23,13:00:00.000,2867,La Liga,2017/2018,Barcelona,Real Madrid,5503,Lionel Andrés Messi Cuccittini,Keylor Navas Gamboa,2,63,0,0,1,0,Left Foot,120.0,41.8,1.6,Goal,1,0.7835
+9827,2018-03-01,21:00:00.000,1605,La Liga,2017/2018,Las Palmas,Barcelona,6930,Jonathan Calleri,Marc-André ter Stegen,2,47,0,0,-1,0,Right Foot,120.0,43.5,2.3,Goal,1,0.7835
+9880,2018-04-14,16:15:00.000,3680,La Liga,2017/2018,Valencia,Barcelona,6595,Daniel Parejo Muñoz,Marc-André ter Stegen,2,86,0,0,-2,0,Right Foot,120.0,43.1,0.2,Goal,1,0.7835
+7576,2018-06-15,18:00:00.000,170,FIFA World Cup,2018,Portugal,Spain,5207,Cristiano Ronaldo dos Santos Aveiro,David de Gea Quintana,1,3,0,0,0,0,Right Foot,120.0,43.8,1.3,Goal,1,0.7835
+7530,2018-06-16,10:00:00.000,2188,FIFA World Cup,2018,France,Australia,5487,Antoine Griezmann,Mathew Ryan,2,57,0,0,0,0,Left Foot,119.0,43.8,1.4,Goal,1,0.7835
+7530,2018-06-16,10:00:00.000,2252,FIFA World Cup,2018,Australia,France,5489,Mile Jedinak,Hugo Lloris,2,61,0,0,-1,0,Right Foot,120.0,42.0,0.2,Goal,1,0.7835
+7531,2018-06-16,13:00:00.000,2434,FIFA World Cup,2018,Argentina,Iceland,5503,Lionel Andrés Messi Cuccittini,Hannes Þór Halldórsson,2,63,0,0,0,0,Left Foot,119.0,38.3,1.3,Saved,0,0.7835
+7532,2018-06-16,16:00:00.000,1526,FIFA World Cup,2018,Peru,Denmark,5519,Christian Alberto Cueva Bravo,Kasper Schmeichel,1,45,0,0,0,0,Right Foot,120.0,40.1,4.1,Off T,0,0.7835
+7529,2018-06-16,19:00:00.000,2511,FIFA World Cup,2018,Croatia,Nigeria,5463,Luka Modrić,Francis Odinaka Uzoho,2,70,0,0,1,0,Right Foot,120.0,36.2,0.3,Goal,1,0.7835
+7538,2018-06-18,12:00:00.000,2158,FIFA World Cup,2018,Sweden,South Korea,5607,Andreas Granqvist,Hyeon-Woo Jo,2,64,0,0,0,0,Right Foot,120.0,43.0,0.4,Goal,1,0.7835
+7537,2018-06-18,18:00:00.000,1200,FIFA World Cup,2018,Tunisia,England,5650,Ferjani Sassi,Jordan Pickford,1,34,0,0,-1,0,Right Foot,119.0,36.4,0.5,Goal,1,0.7835
+7541,2018-06-19,12:00:00.000,164,FIFA World Cup,2018,Japan,Colombia,5684,Shinji Kagawa,David Ospina Ramírez,1,5,0,0,0,0,Right Foot,119.0,41.5,0.3,Goal,1,0.7835
+7540,2018-06-19,18:00:00.000,2488,FIFA World Cup,2018,Egypt,Russia,3531,Mohamed Salah,Igor Akinfeev,2,72,0,0,-3,0,Left Foot,120.0,43.4,2.4,Goal,1,0.7835
+7547,2018-06-21,12:00:00.000,1474,FIFA World Cup,2018,Australia,Denmark,5489,Mile Jedinak,Kasper Schmeichel,1,37,0,0,-1,0,Right Foot,120.0,42.4,0.2,Goal,1,0.7835
+7549,2018-06-22,15:00:00.000,2710,FIFA World Cup,2018,Iceland,Nigeria,3944,Gylfi Þór Sigurðsson,Francis Odinaka Uzoho,2,82,0,0,-2,0,Right Foot,120.0,43.2,3.9,Off T,0,0.7835
+7552,2018-06-23,12:00:00.000,226,FIFA World Cup,2018,Belgium,Tunisia,3621,Eden Hazard,Farouk Ben Mustapha,1,6,0,0,0,0,Right Foot,120.0,37.0,0.0,Goal,1,0.7835
+7553,2018-06-23,15:00:00.000,849,FIFA World Cup,2018,Mexico,South Korea,5560,Carlos Alberto Vela Garrido,Hyeon-Woo Jo,1,25,0,0,0,0,Left Foot,120.0,41.5,1.8,Goal,1,0.7835
+7554,2018-06-24,12:00:00.000,671,FIFA World Cup,2018,England,Panama,10955,Harry Kane,Jaime Manuel Penedo Cano,1,21,0,0,1,0,Right Foot,120.0,36.6,2.0,Goal,1,0.7835
+7554,2018-06-24,12:00:00.000,1322,FIFA World Cup,2018,England,Panama,10955,Harry Kane,Jaime Manuel Penedo Cano,1,45,0,0,4,0,Right Foot,120.0,37.8,1.6,Goal,1,0.7835
+7559,2018-06-25,14:00:00.000,1697,FIFA World Cup,2018,Saudi Arabia,Egypt,5190,Fahad Mosaed Al Muwallad Al Harbi,Essam Kamal Tawfik El Hadary,1,40,0,0,-1,0,Right Foot,120.0,37.6,0.3,Saved,0,0.7835
+7559,2018-06-25,14:00:00.000,1853,FIFA World Cup,2018,Saudi Arabia,Egypt,5178,Salman Mohammed Al Faraj,Essam Kamal Tawfik El Hadary,1,50,0,0,-1,0,Left Foot,120.0,37.4,2.3,Goal,1,0.7835
+7557,2018-06-25,18:00:00.000,2045,FIFA World Cup,2018,Portugal,Iran,5207,Cristiano Ronaldo dos Santos Aveiro,Alireza Safar Beiranvand,2,52,0,0,1,0,Right Foot,119.0,42.4,0.9,Saved,0,0.7835
+7557,2018-06-25,18:00:00.000,3098,FIFA World Cup,2018,Iran,Portugal,5231,Karim Ansarifard,Rui Pedro dos Santos Patrício,2,92,0,0,-1,0,Right Foot,120.0,42.6,2.5,Goal,1,0.7835
+7561,2018-06-26,18:00:00.000,2933,FIFA World Cup,2018,Iceland,Croatia,3944,Gylfi Þór Sigurðsson,Lovre Kalinić,2,75,0,0,-1,0,Right Foot,120.0,40.7,2.4,Goal,1,0.7835
+7564,2018-06-26,18:00:00.000,1971,FIFA World Cup,2018,Nigeria,Argentina,3963,Victor Moses,Franco Armani,2,50,0,0,-1,0,Right Foot,120.0,42.2,0.4,Goal,1,0.7835
+7566,2018-06-27,14:00:00.000,1922,FIFA World Cup,2018,Sweden,Mexico,5607,Andreas Granqvist,Francisco Guillermo Ochoa Magaña,2,61,0,0,1,0,Right Foot,120.0,36.2,2.4,Goal,1,0.7835
+7568,2018-06-27,18:00:00.000,3300,FIFA World Cup,2018,Costa Rica,Switzerland,5592,Bryan Ruiz González,Yann Sommer,2,92,0,0,-1,0,Left Foot,120.0,43.2,2.7,Post,0,0.7835
+7580,2018-06-30,14:00:00.000,439,FIFA World Cup,2018,France,Argentina,5487,Antoine Griezmann,Franco Armani,1,12,0,0,0,0,Left Foot,120.0,38.3,0.2,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,1754,FIFA World Cup,2018,Russia,Spain,5195,Artem Dzyuba,David de Gea Quintana,1,40,0,0,-1,0,Right Foot,120.0,43.0,1.7,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5005,FIFA World Cup,2018,Spain,Russia,5216,Andrés Iniesta Luján,Igor Akinfeev,5,120,1,1,0,0,Right Foot,120.0,42.0,1.6,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5007,FIFA World Cup,2018,Russia,Spain,5194,Fyodor Smolov,David de Gea Quintana,5,120,1,1,0,-1,Right Foot,120.0,37.4,1.2,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5009,FIFA World Cup,2018,Spain,Russia,5213,Gerard Piqué Bernabéu,Igor Akinfeev,5,121,1,2,0,0,Right Foot,120.0,36.2,1.1,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5011,FIFA World Cup,2018,Russia,Spain,5174,Sergei Ignashevich,David de Gea Quintana,5,122,1,2,0,-1,Right Foot,120.0,43.4,1.6,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5013,FIFA World Cup,2018,Spain,Russia,5199,Jorge Resurrección Merodio,Igor Akinfeev,5,122,1,3,0,0,Right Foot,120.0,37.8,0.6,Saved,0,0.7835
+7582,2018-07-01,14:00:00.000,5015,FIFA World Cup,2018,Russia,Spain,5177,Aleksandr Golovin,David de Gea Quintana,5,123,1,3,0,0,Right Foot,120.0,38.5,0.2,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5017,FIFA World Cup,2018,Spain,Russia,5201,Sergio Ramos García,Igor Akinfeev,5,124,1,4,0,-1,Right Foot,120.0,37.8,1.6,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5019,FIFA World Cup,2018,Russia,Spain,5186,Denis Cheryshev,David de Gea Quintana,5,124,1,4,0,0,Left Foot,120.0,40.5,1.3,Goal,1,0.7835
+7582,2018-07-01,14:00:00.000,5021,FIFA World Cup,2018,Spain,Russia,5217,Iago Aspas Juncal,Igor Akinfeev,5,125,1,5,0,-1,Left Foot,119.0,39.1,0.9,Saved,0,0.7835
+7581,2018-07-01,18:00:00.000,4046,FIFA World Cup,2018,Croatia,Denmark,5463,Luka Modrić,Kasper Schmeichel,4,115,0,0,0,0,Right Foot,119.0,43.0,0.2,Saved,0,0.7835
+7581,2018-07-01,18:00:00.000,4264,FIFA World Cup,2018,Denmark,Croatia,3043,Christian Dannemann Eriksen,Danijel Subašić,5,120,1,1,0,0,Right Foot,119.0,36.6,0.6,Saved,0,0.7835
+7581,2018-07-01,18:00:00.000,4266,FIFA World Cup,2018,Croatia,Denmark,6305,Milan Badelj,Kasper Schmeichel,5,120,1,1,0,0,Right Foot,119.0,38.7,0.5,Saved,0,0.7835
+7581,2018-07-01,18:00:00.000,4268,FIFA World Cup,2018,Denmark,Croatia,5534,Simon Thorup Kjær,Danijel Subašić,5,121,1,2,0,0,Right Foot,119.0,42.8,2.5,Goal,1,0.7835
+7581,2018-07-01,18:00:00.000,4270,FIFA World Cup,2018,Croatia,Denmark,5460,Andrej Kramarić,Kasper Schmeichel,5,122,1,2,0,-1,Right Foot,120.0,37.0,0.2,Goal,1,0.7835
+7581,2018-07-01,18:00:00.000,4272,FIFA World Cup,2018,Denmark,Croatia,6356,Michael Krohn-Dehli,Danijel Subašić,5,123,1,3,0,0,Right Foot,120.0,37.0,0.2,Goal,1,0.7835
+7581,2018-07-01,18:00:00.000,4274,FIFA World Cup,2018,Croatia,Denmark,5463,Luka Modrić,Kasper Schmeichel,5,124,1,3,0,-1,Right Foot,120.0,40.3,0.2,Goal,1,0.7835
+7581,2018-07-01,18:00:00.000,4276,FIFA World Cup,2018,Denmark,Croatia,5520,Lasse Schöne,Danijel Subašić,5,125,1,4,0,0,Right Foot,119.0,36.2,0.8,Saved,0,0.7835
+7581,2018-07-01,18:00:00.000,4278,FIFA World Cup,2018,Croatia,Denmark,6308,Josip Pivarić,Kasper Schmeichel,5,126,1,4,0,0,Left Foot,119.0,36.6,0.4,Saved,0,0.7835
+7581,2018-07-01,18:00:00.000,4280,FIFA World Cup,2018,Denmark,Croatia,5522,Nicolai Jørgensen,Danijel Subašić,5,127,1,5,0,0,Right Foot,119.0,41.5,0.2,Saved,0,0.7835
+7581,2018-07-01,18:00:00.000,4282,FIFA World Cup,2018,Croatia,Denmark,5470,Ivan Rakitić,Kasper Schmeichel,5,128,1,5,0,0,Right Foot,120.0,37.2,0.3,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,1973,FIFA World Cup,2018,England,Colombia,10955,Harry Kane,David Ospina Ramírez,2,56,0,0,0,0,Right Foot,119.0,40.3,1.6,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,3998,FIFA World Cup,2018,Colombia,England,3445,Radamel Falcao García Zárate,Jordan Pickford,5,120,1,1,0,0,Right Foot,120.0,39.7,1.5,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,4000,FIFA World Cup,2018,England,Colombia,10955,Harry Kane,David Ospina Ramírez,5,121,1,1,0,-1,Right Foot,120.0,36.2,0.5,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,4002,FIFA World Cup,2018,Colombia,England,5689,Juan Guillermo Cuadrado Bello,Jordan Pickford,5,121,1,2,0,0,Right Foot,120.0,37.0,2.0,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,4004,FIFA World Cup,2018,England,Colombia,3318,Marcus Rashford,David Ospina Ramírez,5,122,1,2,0,-1,Right Foot,120.0,36.2,0.5,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,4006,FIFA World Cup,2018,Colombia,England,6334,Luis Fernando Muriel Fruto,Jordan Pickford,5,123,1,3,0,0,Right Foot,120.0,42.0,0.2,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,4008,FIFA World Cup,2018,England,Colombia,3532,Jordan Brian Henderson,David Ospina Ramírez,5,123,1,3,0,-1,Right Foot,120.0,43.8,0.5,Saved,0,0.7835
+7585,2018-07-03,18:00:00.000,4010,FIFA World Cup,2018,Colombia,England,6193,Andrés Mateus Uribe Villa,Jordan Pickford,5,124,1,4,0,1,Right Foot,120.0,43.4,2.7,Post,0,0.7835
+7585,2018-07-03,18:00:00.000,4012,FIFA World Cup,2018,England,Colombia,3308,Kieran Trippier,David Ospina Ramírez,5,125,1,4,0,-1,Right Foot,119.0,37.0,1.9,Goal,1,0.7835
+7585,2018-07-03,18:00:00.000,4014,FIFA World Cup,2018,Colombia,England,5688,Carlos Arturo Bacca Ahumada,Jordan Pickford,5,126,1,5,0,0,Right Foot,120.0,38.9,1.3,Saved,0,0.7835
+7585,2018-07-03,18:00:00.000,4016,FIFA World Cup,2018,England,Colombia,10956,Eric Dier,David Ospina Ramírez,5,127,1,5,0,0,Right Foot,120.0,36.4,0.4,Goal,1,0.7835
+8652,2018-07-07,18:00:00.000,4020,FIFA World Cup,2018,Russia,Croatia,5194,Fyodor Smolov,Danijel Subašić,5,121,1,1,0,0,Right Foot,119.0,38.1,1.1,Saved,0,0.7835
+8652,2018-07-07,18:00:00.000,4022,FIFA World Cup,2018,Croatia,Russia,5469,Marcelo Brozović,Igor Akinfeev,5,121,1,1,0,0,Right Foot,120.0,43.6,1.7,Goal,1,0.7835
+8652,2018-07-07,18:00:00.000,4024,FIFA World Cup,2018,Russia,Croatia,5180,Alan Dzagoev,Danijel Subašić,5,122,1,2,0,-1,Right Foot,120.0,43.2,0.4,Goal,1,0.7835
+8652,2018-07-07,18:00:00.000,4026,FIFA World Cup,2018,Croatia,Russia,5456,Mateo Kovačić,Igor Akinfeev,5,123,1,2,0,0,Right Foot,120.0,43.8,0.1,Saved,0,0.7835
+8652,2018-07-07,18:00:00.000,4028,FIFA World Cup,2018,Russia,Croatia,5170,Mário Figueira Fernandes,Danijel Subašić,5,124,1,3,0,0,Right Foot,120.0,35.2,0.3,Off T,0,0.7835
+8652,2018-07-07,18:00:00.000,4030,FIFA World Cup,2018,Croatia,Russia,5463,Luka Modrić,Igor Akinfeev,5,125,1,3,0,0,Right Foot,119.0,37.6,0.2,Goal,1,0.7835
+8652,2018-07-07,18:00:00.000,4032,FIFA World Cup,2018,Russia,Croatia,5174,Sergei Ignashevich,Danijel Subašić,5,125,1,4,0,-1,Right Foot,120.0,37.0,0.7,Goal,1,0.7835
+8652,2018-07-07,18:00:00.000,4034,FIFA World Cup,2018,Croatia,Russia,5468,Domagoj Vida,Igor Akinfeev,5,126,1,4,0,0,Right Foot,120.0,36.6,1.6,Goal,1,0.7835
+8652,2018-07-07,18:00:00.000,4036,FIFA World Cup,2018,Russia,Croatia,5179,Daler Kuzyaev,Danijel Subašić,5,127,1,5,0,-1,Right Foot,120.0,36.2,0.4,Goal,1,0.7835
+8652,2018-07-07,18:00:00.000,4038,FIFA World Cup,2018,Croatia,Russia,5470,Ivan Rakitić,Igor Akinfeev,5,127,1,5,0,0,Right Foot,120.0,36.6,0.4,Goal,1,0.7835
+8658,2018-07-15,17:00:00.000,1053,FIFA World Cup,2018,France,Croatia,5487,Antoine Griezmann,Danijel Subašić,1,37,0,0,0,0,Left Foot,120.0,37.6,0.1,Goal,1,0.7835
+15973,2018-09-02,18:30:00.000,3433,La Liga,2018/2019,Barcelona,Huesca,5246,Luis Alberto Suárez Díaz,Axel Werner,2,92,0,0,5,0,Right Foot,120.0,43.1,0.3,Goal,1,0.7835
+16029,2018-10-20,20:45:00.000,2392,La Liga,2018/2019,Barcelona,Sevilla,5246,Luis Alberto Suárez Díaz,Tomáš Vaclík,2,62,0,0,2,0,Right Foot,120.0,37.2,0.2,Goal,1,0.7835
+16056,2018-11-11,16:15:00.000,2526,La Liga,2018/2019,Barcelona,Real Betis,5503,Lionel Andrés Messi Cuccittini,Pau López Sabata,2,67,0,0,-2,0,Left Foot,120.0,43.0,2.1,Goal,1,0.7835
+16157,2019-02-02,18:30:00.000,1478,La Liga,2018/2019,Valencia,Barcelona,6595,Daniel Parejo Muñoz,Marc-André ter Stegen,1,31,0,0,1,0,Right Foot,120.0,36.7,1.4,Goal,1,0.7835
+16157,2019-02-02,18:30:00.000,1723,La Liga,2018/2019,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Norberto Murara Neto,1,38,0,0,-2,0,Left Foot,120.0,41.7,0.2,Goal,1,0.7835
+16182,2019-02-16,20:45:00.000,2139,La Liga,2018/2019,Barcelona,Real Valladolid,5503,Lionel Andrés Messi Cuccittini,Jordi Masip López,1,42,0,0,0,0,Left Foot,120.0,43.6,0.2,Goal,1,0.7835
+16182,2019-02-16,20:45:00.000,4084,La Liga,2018/2019,Barcelona,Real Valladolid,5503,Lionel Andrés Messi Cuccittini,Jordi Masip López,2,84,0,0,1,0,Left Foot,119.1,43.1,0.6,Saved,0,0.7835
+16205,2019-03-09,18:30:00.000,2059,La Liga,2018/2019,Barcelona,Rayo Vallecano,5503,Lionel Andrés Messi Cuccittini,Stole Dimitrievski,2,50,0,0,0,0,Left Foot,120.0,43.1,0.2,Goal,1,0.7835
+16275,2019-04-23,21:30:00.000,2338,La Liga,2018/2019,Barcelona,Deportivo Alavés,5246,Luis Alberto Suárez Díaz,Fernando Pacheco Flores,2,59,0,0,1,0,Right Foot,120.0,43.7,1.1,Goal,1,0.7835
+22912,2019-06-01,21:00:00.000,34,Champions League,2018/2019,Liverpool,Tottenham Hotspur,3531,Mohamed Salah,Hugo Lloris,1,1,0,0,0,0,Left Foot,120.0,42.5,0.9,Goal,1,0.7835
+303666,2019-09-21,21:00:00.000,2446,La Liga,2019/2020,Granada,Barcelona,24143,Álvaro Vadillo Cifuentes,Marc-André ter Stegen,2,65,0,0,1,0,Right Foot,120.0,37.1,0.2,Goal,1,0.7835
+303504,2019-11-02,16:00:00.000,1483,La Liga,2019/2020,Barcelona,Levante UD,5503,Lionel Andrés Messi Cuccittini,Aitor Fernández Abarisketa,1,37,0,0,0,0,Left Foot,120.0,42.4,2.0,Goal,1,0.7835
+303487,2019-11-09,21:00:00.000,1094,La Liga,2019/2020,Barcelona,Celta Vigo,5503,Lionel Andrés Messi Cuccittini,Rubén Blanco Veiga,1,22,0,0,0,0,Left Foot,120.0,36.5,0.0,Goal,1,0.7835
+303664,2019-12-14,16:00:00.000,503,La Liga,2019/2020,Real Sociedad,Barcelona,6685,Mikel Oyarzabal Ugarte,Marc-André ter Stegen,1,11,0,0,0,0,Left Foot,120.0,38.8,0.7,Goal,1,0.7835
+303517,2019-12-21,16:00:00.000,3142,La Liga,2019/2020,Barcelona,Deportivo Alavés,5246,Luis Alberto Suárez Díaz,Fernando Pacheco Flores,2,74,0,0,2,0,Right Foot,120.0,37.9,1.2,Goal,1,0.7835
+303400,2020-01-25,16:00:00.000,595,La Liga,2019/2020,Valencia,Barcelona,6297,Maximiliano Gómez González,Marc-André ter Stegen,1,11,0,0,0,0,Right Foot,118.9,42.8,1.3,Saved,0,0.7835
+303707,2020-02-09,21:00:00.000,178,La Liga,2019/2020,Real Betis,Barcelona,6673,Sergio Canales Madrazo,Marc-André ter Stegen,1,5,0,0,0,0,Left Foot,120.0,37.1,0.2,Goal,1,0.7835
+303479,2020-03-07,18:30:00.000,3195,La Liga,2019/2020,Barcelona,Real Sociedad,5503,Lionel Andrés Messi Cuccittini,Alejandro Remiro Gargallo,2,80,0,0,0,0,Left Foot,120.0,43.3,1.1,Goal,1,0.7835
+303532,2020-06-16,22:00:00.000,3120,La Liga,2019/2020,Barcelona,Leganés,5503,Lionel Andrés Messi Cuccittini,Iván Cuéllar Sacristán,2,68,0,0,1,0,Left Foot,120.0,43.6,0.8,Goal,1,0.7835
+303696,2020-06-30,22:00:00.000,623,La Liga,2019/2020,Atlético Madrid,Barcelona,6381,Saúl Ñíguez Esclapez,Marc-André ter Stegen,1,18,0,0,-1,0,Left Foot,120.0,43.3,0.2,Goal,1,0.7835
+303696,2020-06-30,22:00:00.000,2023,La Liga,2019/2020,Barcelona,Atlético Madrid,5503,Lionel Andrés Messi Cuccittini,Jan Oblak,2,49,0,0,0,0,Left Foot,120.0,37.6,1.1,Goal,1,0.7835
+303696,2020-06-30,22:00:00.000,2524,La Liga,2019/2020,Atlético Madrid,Barcelona,6381,Saúl Ñíguez Esclapez,Marc-André ter Stegen,2,61,0,0,-1,0,Left Foot,120.0,43.3,0.2,Goal,1,0.7835
+3773593,2020-09-27,21:00:00.000,1628,La Liga,2020/2021,Barcelona,Villarreal,5503,Lionel Andrés Messi Cuccittini,Sergio Asenjo Andrés,1,34,0,0,2,0,Left Foot,120.0,37.0,0.2,Goal,1,0.7835
+3773587,2020-10-17,21:00:00.000,1926,La Liga,2020/2021,Getafe,Barcelona,11550,Jaime Mata Arnaiz,Norberto Murara Neto,2,55,0,0,0,0,Right Foot,120.0,36.6,0.2,Goal,1,0.7835
+3773585,2020-10-24,16:00:00.000,2852,La Liga,2020/2021,Real Madrid,Barcelona,5201,Sergio Ramos García,Norberto Murara Neto,2,62,0,0,0,0,Right Foot,120.0,37.4,0.2,Goal,1,0.7835
+3773477,2020-11-07,16:15:00.000,1276,La Liga,2020/2021,Barcelona,Real Betis,5487,Antoine Griezmann,Claudio Andrés Bravo Muñoz,1,32,0,0,1,0,Left Foot,119.3,37.9,0.9,Saved,0,0.7835
+3773477,2020-11-07,16:15:00.000,2447,La Liga,2020/2021,Barcelona,Real Betis,5503,Lionel Andrés Messi Cuccittini,Claudio Andrés Bravo Muñoz,2,60,0,0,1,0,Left Foot,120.0,43.3,2.3,Goal,1,0.7835
+3773377,2020-12-19,16:15:00.000,1872,La Liga,2020/2021,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Jaume Doménech Sánchez,1,48,0,0,-1,0,Left Foot,119.1,37.6,1.0,Saved,0,0.7835
+3773415,2021-02-21,14:00:00.000,1173,La Liga,2020/2021,Barcelona,Cádiz,5503,Lionel Andrés Messi Cuccittini,Jeremías Ledesma,1,31,0,0,0,0,Left Foot,120.0,37.0,0.7,Goal,1,0.7835
+3773415,2021-02-21,14:00:00.000,3784,La Liga,2020/2021,Cádiz,Barcelona,23967,Alejandro Fernández Iglesias,Marc-André ter Stegen,2,88,0,0,-1,0,Right Foot,120.0,37.0,0.2,Goal,1,0.7835
+3773369,2021-03-15,21:00:00.000,2548,La Liga,2020/2021,Huesca,Barcelona,23812,Rafael Mir Vicente,Marc-André ter Stegen,1,48,0,0,-2,0,Right Foot,120.0,42.3,0.5,Goal,1,0.7835
+3773661,2021-04-22,22:00:00.000,3250,La Liga,2020/2021,Getafe,Barcelona,6760,Enes Ünal,Marc-André ter Stegen,2,68,0,0,-2,0,Right Foot,120.0,36.7,0.2,Goal,1,0.7835
+3773661,2021-04-22,22:00:00.000,4126,La Liga,2020/2021,Barcelona,Getafe,5487,Antoine Griezmann,David Soria Solís,2,92,0,0,2,0,Left Foot,120.0,43.3,0.8,Goal,1,0.7835
+3773695,2021-05-02,21:00:00.000,2396,La Liga,2020/2021,Barcelona,Valencia,5503,Lionel Andrés Messi Cuccittini,Jasper Cillessen,2,56,0,0,-1,0,Left Foot,119.5,37.4,0.0,Saved,0,0.7835
+3788742,2021-06-12,18:00:00.000,2790,UEFA Euro,2020,Denmark,Finland,3570,Pierre-Emile Højbjerg,Lukáš Hrádecký,2,73,0,0,-1,0,Right Foot,118.7,42.6,0.2,Saved,0,0.7835
+3788752,2021-06-15,18:00:00.000,3388,UEFA Euro,2020,Portugal,Hungary,5207,Cristiano Ronaldo dos Santos Aveiro,Péter Gulácsi,2,86,0,0,1,0,Right Foot,120.0,42.7,0.9,Goal,1,0.7835
+3788755,2021-06-16,16:00:00.000,2220,UEFA Euro,2020,Wales,Turkey,6399,Gareth Frank Bale,Uğurcan Çakır,2,60,0,0,1,0,Left Foot,120.0,35.6,5.4,Off T,0,0.7835
+3788758,2021-06-17,13:00:00.000,2182,UEFA Euro,2020,North Macedonia,Ukraine,4713,Ezgjan Alioski,Heorhii Bushchan,2,56,0,0,-2,0,Left Foot,119.1,42.3,0.7,Saved,0,0.7835
+3788758,2021-06-17,13:00:00.000,3006,UEFA Euro,2020,Ukraine,North Macedonia,16557,Ruslan Malinovskiy,Stole Dimitrievski,2,83,0,0,1,0,Left Foot,119.2,37.6,0.7,Saved,0,0.7835
+3788756,2021-06-17,21:00:00.000,465,UEFA Euro,2020,Netherlands,Austria,2988,Memphis Depay,Daniel Bachmann,1,10,0,0,0,0,Right Foot,120.0,37.1,0.2,Goal,1,0.7835
+3788761,2021-06-18,13:00:00.000,3275,UEFA Euro,2020,Sweden,Slovakia,5625,Emil Peter Forsberg,Martin Dúbravka,2,76,0,0,0,0,Right Foot,120.0,42.6,1.2,Goal,1,0.7835
+3788760,2021-06-18,16:00:00.000,1259,UEFA Euro,2020,Czech Republic,Croatia,7044,Patrik Schick,Dominik Livaković,1,36,0,0,0,0,Left Foot,120.0,36.4,0.3,Goal,1,0.7835
+3788762,2021-06-19,21:00:00.000,2373,UEFA Euro,2020,Spain,Poland,6766,Gerard Moreno Balaguero,Wojciech Szczęsny,2,57,0,0,0,0,Left Foot,120.0,36.0,0.4,Post,0,0.7835
+3788769,2021-06-21,21:00:00.000,2510,UEFA Euro,2020,Russia,Denmark,5195,Artem Dzyuba,Kasper Schmeichel,2,69,0,0,-2,0,Right Foot,120.0,40.3,1.6,Goal,1,0.7835
+3788775,2021-06-23,18:00:00.000,376,UEFA Euro,2020,Spain,Slovakia,3477,Álvaro Borja Morata Martín,Martin Dúbravka,1,11,0,0,0,0,Right Foot,120.0,38.0,1.1,Saved,0,0.7835
+3788773,2021-06-23,19:00:00.000,1416,UEFA Euro,2020,Portugal,France,5207,Cristiano Ronaldo dos Santos Aveiro,Hugo Lloris,1,30,0,0,0,0,Right Foot,120.0,38.4,0.9,Goal,1,0.7835
+3788773,2021-06-23,19:00:00.000,2023,UEFA Euro,2020,France,Portugal,19677,Karim Benzema,Rui Pedro dos Santos Patrício,1,46,0,0,-1,0,Right Foot,120.0,37.5,1.6,Goal,1,0.7835
+3788773,2021-06-23,19:00:00.000,2646,UEFA Euro,2020,Portugal,France,5207,Cristiano Ronaldo dos Santos Aveiro,Hugo Lloris,2,59,0,0,-1,0,Right Foot,120.0,36.8,0.2,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,2177,UEFA Euro,2020,Switzerland,France,5544,Ricardo Iván Rodríguez Araya,Hugo Lloris,2,54,0,0,1,0,Left Foot,119.2,37.2,0.2,Saved,0,0.7835
+3794691,2021-06-28,19:00:00.000,4548,UEFA Euro,2020,Switzerland,France,5834,Mario Gavranović,Hugo Lloris,5,120,1,1,0,0,Right Foot,120.0,37.4,1.9,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4550,UEFA Euro,2020,France,Switzerland,20004,Paul Pogba,Yann Sommer,5,121,1,1,0,-1,Right Foot,120.0,36.7,2.2,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4552,UEFA Euro,2020,Switzerland,France,5537,Fabian Lukas Schär,Hugo Lloris,5,122,1,2,0,0,Right Foot,120.0,43.1,1.7,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4554,UEFA Euro,2020,France,Switzerland,3604,Olivier Giroud,Yann Sommer,5,123,1,2,0,-1,Left Foot,120.0,42.8,0.9,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4556,UEFA Euro,2020,Switzerland,France,5549,Manuel Obafemi Akanji,Hugo Lloris,5,124,1,3,0,0,Right Foot,120.0,36.4,0.2,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4558,UEFA Euro,2020,France,Switzerland,2972,Marcus Thuram,Yann Sommer,5,125,1,3,0,-1,Right Foot,120.0,36.6,0.9,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4560,UEFA Euro,2020,Switzerland,France,30401,Ruben Vargas,Hugo Lloris,5,125,1,4,0,0,Right Foot,120.0,37.1,0.5,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4562,UEFA Euro,2020,France,Switzerland,2999,Presnel Kimpembe,Yann Sommer,5,126,1,4,0,-1,Left Foot,120.0,43.2,2.1,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4564,UEFA Euro,2020,Switzerland,France,8219,Admir Mehmedi,Hugo Lloris,5,127,1,5,0,0,Right Foot,120.0,43.5,0.5,Goal,1,0.7835
+3794691,2021-06-28,19:00:00.000,4566,UEFA Euro,2020,France,Switzerland,3009,Kylian Mbappé Lottin,Yann Sommer,5,128,1,5,0,-1,Right Foot,119.3,37.6,1.6,Saved,0,0.7835
+3795108,2021-07-02,16:00:00.000,4970,UEFA Euro,2020,Spain,Switzerland,5203,Sergio Busquets i Burgos,Yann Sommer,5,120,1,1,0,0,Right Foot,120.0,36.1,0.2,Post,0,0.7835
+3795108,2021-07-02,16:00:00.000,4972,UEFA Euro,2020,Switzerland,Spain,5834,Mario Gavranović,Unai Simón Mendibil,5,121,1,1,0,0,Right Foot,120.0,36.6,1.7,Goal,1,0.7835
+3795108,2021-07-02,16:00:00.000,4974,UEFA Euro,2020,Spain,Switzerland,16532,Daniel Olmo Carvajal,Yann Sommer,5,121,1,2,0,-1,Right Foot,120.0,36.6,2.4,Goal,1,0.7835
+3795108,2021-07-02,16:00:00.000,4976,UEFA Euro,2020,Switzerland,Spain,5537,Fabian Lukas Schär,Unai Simón Mendibil,5,122,1,2,0,0,Right Foot,118.4,37.3,0.6,Saved,0,0.7835
+3795108,2021-07-02,16:00:00.000,4978,UEFA Euro,2020,Spain,Switzerland,6765,Rodrigo Hernández Cascante,Yann Sommer,5,123,1,3,0,0,Right Foot,119.4,42.4,0.8,Saved,0,0.7835
+3795108,2021-07-02,16:00:00.000,4980,UEFA Euro,2020,Switzerland,Spain,5549,Manuel Obafemi Akanji,Unai Simón Mendibil,5,124,1,3,0,0,Right Foot,119.0,37.4,0.4,Saved,0,0.7835
+3795108,2021-07-02,16:00:00.000,4982,UEFA Euro,2020,Spain,Switzerland,6766,Gerard Moreno Balaguero,Yann Sommer,5,125,1,4,0,0,Left Foot,120.0,43.5,2.3,Goal,1,0.7835
+3795108,2021-07-02,16:00:00.000,4984,UEFA Euro,2020,Switzerland,Spain,30401,Ruben Vargas,Unai Simón Mendibil,5,125,1,4,0,-1,Right Foot,120.0,38.7,3.9,Off T,0,0.7835
+3795108,2021-07-02,16:00:00.000,4986,UEFA Euro,2020,Spain,Switzerland,6685,Mikel Oyarzabal Ugarte,Yann Sommer,5,127,1,5,0,1,Left Foot,120.0,43.3,0.4,Goal,1,0.7835
+3795107,2021-07-02,19:00:00.000,1891,UEFA Euro,2020,Belgium,Italy,3289,Romelu Lukaku Menama,Gianluigi Donnarumma,1,46,0,0,-2,0,Left Foot,120.0,41.8,0.5,Goal,1,0.7835
+3795220,2021-07-06,19:00:00.000,4805,UEFA Euro,2020,Italy,Spain,7038,Manuel Locatelli,Unai Simón Mendibil,5,120,1,1,0,0,Right Foot,119.1,37.4,0.0,Saved,0,0.7835
+3795220,2021-07-06,19:00:00.000,4807,UEFA Euro,2020,Spain,Italy,16532,Daniel Olmo Carvajal,Gianluigi Donnarumma,5,120,1,1,0,0,Right Foot,120.0,36.7,4.5,Off T,0,0.7835
+3795220,2021-07-06,19:00:00.000,4809,UEFA Euro,2020,Italy,Spain,7471,Andrea Belotti,Unai Simón Mendibil,5,121,1,2,0,0,Right Foot,120.0,36.9,0.6,Goal,1,0.7835
+3795220,2021-07-06,19:00:00.000,4811,UEFA Euro,2020,Spain,Italy,6766,Gerard Moreno Balaguero,Gianluigi Donnarumma,5,122,1,2,0,-1,Left Foot,120.0,42.8,1.7,Goal,1,0.7835
+3795220,2021-07-06,19:00:00.000,4813,UEFA Euro,2020,Italy,Spain,7173,Leonardo Bonucci,Unai Simón Mendibil,5,123,1,3,0,0,Right Foot,120.0,42.9,0.8,Goal,1,0.7835
+3795220,2021-07-06,19:00:00.000,4815,UEFA Euro,2020,Spain,Italy,5208,Thiago Alcântara do Nascimento,Gianluigi Donnarumma,5,123,1,3,0,-1,Right Foot,120.0,36.8,0.2,Goal,1,0.7835
+3795220,2021-07-06,19:00:00.000,4817,UEFA Euro,2020,Italy,Spain,7777,Federico Bernardeschi,Unai Simón Mendibil,5,124,1,4,0,0,Left Foot,120.0,43.2,2.2,Goal,1,0.7835
+3795220,2021-07-06,19:00:00.000,4819,UEFA Euro,2020,Spain,Italy,3477,Álvaro Borja Morata Martín,Gianluigi Donnarumma,5,125,1,4,0,-1,Right Foot,119.0,42.3,0.2,Saved,0,0.7835
+3795220,2021-07-06,19:00:00.000,4821,UEFA Euro,2020,Italy,Spain,7024,Jorge Luiz Frello Filho,Unai Simón Mendibil,5,126,1,5,0,1,Right Foot,120.0,43.2,0.2,Goal,1,0.7835
+3795221,2021-07-07,21:00:00.000,3891,UEFA Euro,2020,England,Denmark,10955,Harry Kane,Kasper Schmeichel,3,103,0,0,0,0,Right Foot,119.2,42.7,0.3,Saved,0,0.7835
+3795506,2021-07-11,21:00:00.000,4775,UEFA Euro,2020,Italy,England,7131,Domenico Berardi,Jordan Pickford,5,120,1,1,0,0,Left Foot,120.0,37.2,0.4,Goal,1,0.7835
+3795506,2021-07-11,21:00:00.000,4777,UEFA Euro,2020,England,Italy,10955,Harry Kane,Gianluigi Donnarumma,5,120,1,1,0,-1,Right Foot,120.0,36.6,0.9,Goal,1,0.7835
+3795506,2021-07-11,21:00:00.000,4779,UEFA Euro,2020,Italy,England,7471,Andrea Belotti,Jordan Pickford,5,121,1,2,0,0,Right Foot,118.8,42.1,0.5,Saved,0,0.7835
+3795506,2021-07-11,21:00:00.000,4781,UEFA Euro,2020,England,Italy,3336,Harry Maguire,Gianluigi Donnarumma,5,122,1,2,0,0,Right Foot,120.0,43.2,2.4,Goal,1,0.7835
+3795506,2021-07-11,21:00:00.000,4783,UEFA Euro,2020,Italy,England,7173,Leonardo Bonucci,Jordan Pickford,5,123,1,3,0,-1,Right Foot,120.0,37.6,1.6,Goal,1,0.7835
+3795506,2021-07-11,21:00:00.000,4785,UEFA Euro,2020,England,Italy,3318,Marcus Rashford,Gianluigi Donnarumma,5,124,1,3,0,0,Right Foot,120.0,35.8,0.2,Post,0,0.7835
+3795506,2021-07-11,21:00:00.000,4787,UEFA Euro,2020,Italy,England,7777,Federico Bernardeschi,Jordan Pickford,5,125,1,4,0,0,Left Foot,120.0,40.1,0.3,Goal,1,0.7835
+3795506,2021-07-11,21:00:00.000,4789,UEFA Euro,2020,England,Italy,12423,Jadon Sancho,Gianluigi Donnarumma,5,125,1,4,0,-1,Right Foot,118.6,42.5,0.8,Saved,0,0.7835
+3795506,2021-07-11,21:00:00.000,4791,UEFA Euro,2020,Italy,England,7024,Jorge Luiz Frello Filho,Jordan Pickford,5,126,1,5,0,1,Right Foot,119.3,37.9,0.2,Saved to Post,0,0.7835
+3795506,2021-07-11,21:00:00.000,4793,UEFA Euro,2020,England,Italy,22084,Bukayo Saka,Gianluigi Donnarumma,5,127,1,5,0,-1,Left Foot,119.3,42.0,0.9,Saved,0,0.7835
+3802752,2021-09-19,20:45:00.000,2640,Ligue 1,2021/2022,Paris Saint-Germain,Lyon,4320,Neymar da Silva Santos Junior,Anthony Lopes,2,65,0,0,-1,0,Right Foot,120.0,41.9,0.2,Goal,1,0.7835
+3813314,2021-11-19,14:00:00.000,659,Indian Super league,2021/2022,Mohun Bagan Super Giant,Kerala Blasters,163344,Roy Krishna,Albino Gomes,1,26,0,0,0,0,Right Foot,120.0,41.8,0.1,Goal,1,0.7835
+3813270,2021-11-22,16:00:00.000,991,Indian Super league,2021/2022,Mumbai City,Goa,8038,Igor Angulo Albóniga,Dheeraj Singh Moirangthem,1,32,0,0,0,0,Left Foot,120.0,43.4,2.0,Goal,1,0.7835
+3813309,2021-11-23,16:00:00.000,1927,Indian Super league,2021/2022,Chennaiyin,Hyderabad,51364,Vladimir Koman Jr.,Laxmikant Kattimani,2,65,0,0,0,0,Right Foot,120.0,43.2,0.3,Goal,1,0.7835
+3813289,2021-11-24,16:00:00.000,1965,Indian Super league,2021/2022,Bengaluru,Odisha,124748,Sunil Chhetri,Kamaljit Singh,2,61,0,0,-1,0,Right Foot,119.5,36.9,0.8,Saved,0,0.7835
+3813277,2021-11-27,18:00:00.000,385,Indian Super league,2021/2022,Hyderabad,Mumbai City,26675,João Victor de Albuquerque Bruno,Mohammad Nawaz,1,12,0,0,-1,0,Right Foot,120.0,36.8,0.1,Goal,1,0.7835
+3813317,2021-11-30,16:00:00.000,2927,Indian Super league,2021/2022,East Bengal,Odisha,161091,Daniel Chima Chukwu,Kamaljit Singh,2,90,0,0,-2,0,Right Foot,120.0,36.4,0.1,Goal,1,0.7835
+3813274,2021-12-04,18:00:00.000,245,Indian Super league,2021/2022,Mumbai City,Bengaluru,8038,Igor Angulo Albóniga,Gurpreet Singh Sandhu,1,8,0,0,0,0,Left Foot,120.0,43.0,1.4,Goal,1,0.7835
+3813274,2021-12-04,18:00:00.000,1190,Indian Super league,2021/2022,Bengaluru,Mumbai City,124748,Sunil Chhetri,Mohammad Nawaz,1,43,0,0,0,0,Right Foot,119.3,36.8,0.5,Saved,0,0.7835
+3813267,2021-12-07,16:00:00.000,1241,Indian Super league,2021/2022,Goa,East Bengal,159764,Jorge Ortiz Mendoza,Suvam Sen,1,31,0,0,0,0,Right Foot,120.0,43.1,0.5,Goal,1,0.7835
+3802683,2021-12-12,21:45:00.000,447,Ligue 1,2021/2022,Paris Saint-Germain,AS Monaco,3009,Kylian Mbappé Lottin,Alexander Nübel,1,11,0,0,0,0,Right Foot,120.0,37.0,0.4,Goal,1,0.7835
+3813287,2021-12-16,16:00:00.000,452,Indian Super league,2021/2022,Bengaluru,ATK Mohun Bagan,162209,Cleiton Augusto Oliveira Silva,Amrinder Singh,1,17,0,0,-1,0,Right Foot,120.0,43.2,0.5,Goal,1,0.7835
+3813287,2021-12-16,16:00:00.000,1357,Indian Super league,2021/2022,ATK Mohun Bagan,Bengaluru,163344,Roy Krishna,Gurpreet Singh Sandhu,2,57,0,0,0,0,Right Foot,120.0,42.6,0.9,Goal,1,0.7835
+3813279,2021-12-18,16:00:00.000,2864,Indian Super league,2021/2022,Chennaiyin,Odisha,164476,Łukasz Gikiewicz,Kamaljit Singh,2,84,0,0,2,0,Right Foot,119.2,42.1,1.2,Saved,0,0.7835
+3813282,2021-12-19,16:00:00.000,1342,Indian Super league,2021/2022,Kerala Blasters,Mumbai City,28251,Jorge Rolando Pereyra Díaz,Mohammad Nawaz,2,50,0,0,2,0,Right Foot,120.0,43.7,0.3,Goal,1,0.7835
+3813295,2021-12-28,16:00:00.000,2571,Indian Super league,2021/2022,Hyderabad,Odisha,26675,João Victor de Albuquerque Bruno,Kamaljit Singh,2,85,0,0,4,0,Right Foot,120.0,36.7,1.6,Goal,1,0.7835
+3813283,2021-12-30,16:00:00.000,1230,Indian Super league,2021/2022,Bengaluru,Chennaiyin,162209,Cleiton Augusto Oliveira Silva,Vishal Kaith,1,38,0,0,-1,0,Right Foot,120.0,43.4,0.2,Goal,1,0.7835
+3817878,2022-01-24,16:00:00.000,2670,Indian Super league,2021/2022,East Bengal,Hyderabad,32945,Franjo Prce,Laxmikant Kattimani,2,84,0,0,-4,0,Left Foot,119.1,37.4,0.6,Saved,0,0.7835
+3817867,2022-01-25,16:00:00.000,888,Indian Super league,2021/2022,Mumbai City,NorthEast United,159771,Ahmed Jahouh,Subhasish Roy Chowdhury,1,29,0,0,0,0,Right Foot,120.0,37.0,1.6,Goal,1,0.7835
+3817868,2022-01-26,16:00:00.000,417,Indian Super league,2021/2022,Bengaluru,Chennaiyin,162205,Iman Basafa,Debjit Majumder,1,11,0,0,0,0,Right Foot,120.0,37.1,1.6,Goal,1,0.7835
+3817888,2022-01-29,14:00:00.000,2285,Indian Super league,2021/2022,Mohun Bagan Super Giant,East Bengal,163345,David Joel Williams,Arindam Bhattacharja,2,65,0,0,0,0,Right Foot,120.0,38.0,4.5,Off T,0,0.7835
+3817894,2022-02-01,16:00:00.000,1973,Indian Super league,2021/2022,Odisha,Goa,8584,Jonathas Cristian de Jesus,Naveen Kumar,2,60,0,0,0,0,Right Foot,120.0,37.1,2.4,Goal,1,0.7835
+3817881,2022-02-10,16:00:00.000,1159,Indian Super league,2021/2022,Jamshedpur,Kerala Blasters,13322,Greg Stewart,Prabhushkan Singh Gill,1,44,0,0,0,0,Left Foot,120.0,43.1,0.1,Goal,1,0.7835
+3817881,2022-02-10,16:00:00.000,1237,Indian Super league,2021/2022,Jamshedpur,Kerala Blasters,13322,Greg Stewart,Prabhushkan Singh Gill,2,47,0,0,1,0,Left Foot,120.0,40.5,1.9,Goal,1,0.7835
+3817901,2022-02-17,16:00:00.000,2469,Indian Super league,2021/2022,Mumbai City,Jamshedpur,8038,Igor Angulo Albóniga,Rehnesh Thumbirumbu Paramba,2,70,0,0,-1,0,Left Foot,118.9,40.6,0.3,Saved,0,0.7835
+3817901,2022-02-17,16:00:00.000,2867,Indian Super league,2021/2022,Mumbai City,Jamshedpur,192018,Diego Maurício Machado de Brito,Rehnesh Thumbirumbu Paramba,2,85,0,0,-1,0,Right Foot,120.0,40.1,1.3,Goal,1,0.7835
+3817901,2022-02-17,16:00:00.000,2958,Indian Super league,2021/2022,Jamshedpur,Mumbai City,13322,Greg Stewart,Mohammad Nawaz,2,93,0,0,0,0,Left Foot,120.0,43.4,0.3,Goal,1,0.7835
+3802839,2022-02-19,22:00:00.000,1989,Ligue 1,2021/2022,Nantes,Paris Saint-Germain,3235,Ludovic Blas,Keylor Navas Gamboa,1,50,0,0,2,0,Left Foot,120.0,38.8,1.6,Goal,1,0.7835
+3802839,2022-02-19,22:00:00.000,2513,Ligue 1,2021/2022,Paris Saint-Germain,Nantes,4320,Neymar da Silva Santos Junior,Alban Lafont,2,58,0,0,-2,0,Right Foot,119.5,41.9,0.1,Saved,0,0.7835
+3817872,2022-02-21,16:00:00.000,1575,Indian Super league,2021/2022,Bengaluru,Odisha,162209,Cleiton Augusto Oliveira Silva,Kamaljit Singh,2,48,0,0,0,0,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+3817892,2022-02-24,16:00:00.000,223,Indian Super league,2021/2022,ATK Mohun Bagan,Odisha,24303,Joni Ensio Kauko,Kamaljit Singh,1,7,0,0,-1,0,Right Foot,120.0,43.2,1.1,Goal,1,0.7835
+3817892,2022-02-24,16:00:00.000,847,Indian Super league,2021/2022,Odisha,ATK Mohun Bagan,8150,Francisco Javier Hernández González,Amrinder Singh,1,23,0,0,0,0,Left Foot,119.1,42.6,0.2,Saved,0,0.7835
+3817898,2022-02-26,18:00:00.000,523,Indian Super league,2021/2022,Goa,Mumbai City,13607,Airam López Cabrera,Mohammad Nawaz,1,17,0,0,0,0,Left Foot,119.3,38.4,0.6,Saved,0,0.7835
+3817893,2022-02-28,16:00:00.000,1970,Indian Super league,2021/2022,East Bengal,NorthEast United,161111,Antonio Perošević,Mirshad Koottappunna,2,54,0,0,-1,0,Left Foot,120.0,36.6,1.8,Goal,1,0.7835
+3817866,2022-03-02,16:00:00.000,1249,Indian Super league,2021/2022,Kerala Blasters,Mumbai City,24035,Álvaro Vázquez García,Mohammad Nawaz,1,46,0,0,1,0,Right Foot,120.0,38.0,0.2,Goal,1,0.7835
+3817866,2022-03-02,16:00:00.000,2028,Indian Super league,2021/2022,Mumbai City,Kerala Blasters,192018,Diego Maurício Machado de Brito,Prabhushkan Singh Gill,2,70,0,0,-3,0,Right Foot,120.0,36.8,1.4,Goal,1,0.7835
+3817870,2022-03-06,16:00:00.000,877,Indian Super league,2021/2022,Kerala Blasters,Goa,28251,Jorge Rolando Pereyra Díaz,Hrithik Tiwari,1,24,0,0,1,0,Right Foot,120.0,36.7,0.1,Goal,1,0.7835
+3817870,2022-03-06,16:00:00.000,2111,Indian Super league,2021/2022,Goa,Kerala Blasters,13607,Airam López Cabrera,Prabhushkan Singh Gill,2,62,0,0,-1,0,Left Foot,120.0,43.7,1.1,Goal,1,0.7835
+3827767,2022-03-20,16:00:00.000,4079,Indian Super league,2021/2022,Kerala Blasters,Hyderabad,20837,Marko Lešković,Laxmikant Kattimani,5,120,1,1,0,0,Right Foot,119.4,38.1,1.2,Saved,0,0.7835
+3827767,2022-03-20,16:00:00.000,4081,Indian Super league,2021/2022,Hyderabad,Kerala Blasters,26675,João Victor de Albuquerque Bruno,Prabhushkan Singh Gill,5,121,1,1,0,0,Right Foot,120.0,37.4,1.7,Goal,1,0.7835
+3827767,2022-03-20,16:00:00.000,4083,Indian Super league,2021/2022,Kerala Blasters,Hyderabad,127056,Nishu Kumar Tashni,Laxmikant Kattimani,5,124,1,2,0,-1,Right Foot,119.6,37.8,0.4,Saved,0,0.7835
+3827767,2022-03-20,16:00:00.000,4085,Indian Super league,2021/2022,Hyderabad,Kerala Blasters,41858,Javier Siverio Toro,Prabhushkan Singh Gill,5,124,1,2,0,1,Right Foot,120.0,38.1,3.7,Off T,0,0.7835
+3827767,2022-03-20,16:00:00.000,4087,Indian Super league,2021/2022,Kerala Blasters,Hyderabad,163358,Ayush Adhikari,Laxmikant Kattimani,5,125,1,3,0,-1,Right Foot,120.0,43.4,1.8,Goal,1,0.7835
+3827767,2022-03-20,16:00:00.000,4089,Indian Super league,2021/2022,Hyderabad,Kerala Blasters,32394,Khassa Camara,Prabhushkan Singh Gill,5,126,1,3,0,0,Right Foot,120.0,42.9,0.9,Goal,1,0.7835
+3827767,2022-03-20,16:00:00.000,4091,Indian Super league,2021/2022,Kerala Blasters,Hyderabad,163355,Jeakson Singh Thaunaojam,Laxmikant Kattimani,5,128,1,4,0,-1,Right Foot,119.4,43.2,1.1,Saved,0,0.7835
+3827767,2022-03-20,16:00:00.000,4093,Indian Super league,2021/2022,Hyderabad,Kerala Blasters,164489,Halicharan Narzary,Prabhushkan Singh Gill,5,128,1,4,0,1,Left Foot,120.0,38.8,0.9,Goal,1,0.7835
+3803000,2022-04-09,21:00:00.000,3212,Ligue 1,2021/2022,Paris Saint-Germain,Clermont Foot,4320,Neymar da Silva Santos Junior,Arthur Desmas,2,70,0,0,1,0,Right Foot,120.0,36.6,0.6,Goal,1,0.7835
+3802983,2022-04-17,18:45:00.000,2079,Ligue 1,2021/2022,Paris Saint-Germain,Olympique de Marseille,3009,Kylian Mbappé Lottin,Pau López Sabata,1,49,0,0,0,0,Right Foot,120.0,36.7,0.8,Goal,1,0.7835
+3802930,2022-05-08,20:45:00.000,1092,Ligue 1,2021/2022,Paris Saint-Germain,Troyes,4320,Neymar da Silva Santos Junior,Jessy Moulin,1,24,0,0,1,0,Right Foot,120.0,37.4,0.3,Goal,1,0.7835
+3802930,2022-05-08,20:45:00.000,2109,Ligue 1,2021/2022,Troyes,Paris Saint-Germain,7219,Florian Tardieu,Keylor Navas Gamboa,2,48,0,0,-1,0,Right Foot,120.0,40.0,1.6,Goal,1,0.7835
+3802665,2022-05-14,21:00:00.000,2682,Ligue 1,2021/2022,Paris Saint-Germain,Montpellier,3009,Kylian Mbappé Lottin,Dimitry Bertaud,2,59,0,0,3,0,Right Foot,120.0,43.7,0.2,Goal,1,0.7835
+3837659,2022-08-13,21:00:00.000,991,Ligue 1,2022/2023,Paris Saint-Germain,Montpellier,3009,Kylian Mbappé Lottin,Jonas Omlin,1,23,0,0,0,0,Right Foot,119.3,43.2,1.3,Saved,0,0.7835
+3837659,2022-08-13,21:00:00.000,1642,Ligue 1,2022/2023,Paris Saint-Germain,Montpellier,4320,Neymar da Silva Santos Junior,Jonas Omlin,1,42,0,0,1,0,Right Foot,120.0,37.3,0.2,Goal,1,0.7835
+3837680,2022-08-28,20:45:00.000,2891,Ligue 1,2022/2023,Paris Saint-Germain,AS Monaco,4320,Neymar da Silva Santos Junior,Alexander Nübel,2,69,0,0,-1,0,Right Foot,120.0,36.9,0.5,Goal,1,0.7835
+3837706,2022-09-10,17:00:00.000,3111,Ligue 1,2022/2023,Stade Brestois,Paris Saint-Germain,3811,Islam Slimani,Gianluigi Donnarumma,2,69,0,0,-1,0,Right Foot,118.5,42.2,1.1,Saved,0,0.7835
+3837771,2022-10-29,17:00:00.000,3277,Ligue 1,2022/2023,Paris Saint-Germain,Troyes,3009,Kylian Mbappé Lottin,Gauthier Gallon,2,76,0,0,1,0,Right Foot,120.0,36.7,2.3,Goal,1,0.7835
+3857286,2022-11-20,16:00:00.000,431,FIFA World Cup,2022,Ecuador,Qatar,28559,Enner Remberto Valencia Lastra,Saad Abdullah Al Sheeb,1,15,0,0,0,0,Right Foot,120.0,43.4,0.2,Goal,1,0.7835
+3857271,2022-11-21,13:00:00.000,3645,FIFA World Cup,2022,Iran,England,5226,Mehdi Taremi,Jordan Pickford,2,102,0,0,-5,0,Right Foot,120.0,42.3,0.3,Goal,1,0.7835
+3857282,2022-11-21,19:00:00.000,3119,FIFA World Cup,2022,Wales,United States,6399,Gareth Frank Bale,Matthew Charles Turner,2,81,0,0,-1,0,Left Foot,120.0,43.4,1.5,Goal,1,0.7835
+3857300,2022-11-22,10:00:00.000,212,FIFA World Cup,2022,Argentina,Saudi Arabia,5503,Lionel Andrés Messi Cuccittini,Mohammed Khalil Al Owais,1,9,0,0,0,0,Left Foot,120.0,38.7,0.2,Goal,1,0.7835
+3857265,2022-11-22,16:00:00.000,1977,FIFA World Cup,2022,Poland,Mexico,5668,Robert Lewandowski,Francisco Guillermo Ochoa Magaña,2,57,0,0,0,0,Right Foot,118.7,42.9,0.4,Saved,0,0.7835
+3857284,2022-11-23,13:00:00.000,1260,FIFA World Cup,2022,Germany,Japan,10287,İlkay Gündoğan,Shūichi Gonda,1,32,0,0,0,0,Right Foot,120.0,39.1,0.9,Goal,1,0.7835
+3857291,2022-11-23,16:00:00.000,1315,FIFA World Cup,2022,Spain,Costa Rica,6748,Ferrán Torres García,Keylor Navas Gamboa,1,30,0,0,2,0,Right Foot,120.0,37.3,0.5,Goal,1,0.7835
+3857268,2022-11-23,19:00:00.000,271,FIFA World Cup,2022,Canada,Belgium,12365,Alphonso Davies,Thibaut Courtois,1,10,0,0,0,0,Left Foot,119.5,38.0,0.2,Saved,0,0.7835
+3857298,2022-11-24,16:00:00.000,2579,FIFA World Cup,2022,Portugal,Ghana,5207,Cristiano Ronaldo dos Santos Aveiro,Lawrence Ati-Zigi,2,64,0,0,0,0,Right Foot,120.0,37.8,1.6,Goal,1,0.7835
+3857297,2022-11-26,13:00:00.000,1313,FIFA World Cup,2022,Saudi Arabia,Poland,5187,Salem Mohammed Al Dawsari,Wojciech Szczęsny,1,45,0,0,-1,0,Right Foot,119.3,38.3,0.0,Saved,0,0.7835
+3857270,2022-11-28,19:00:00.000,3214,FIFA World Cup,2022,Portugal,Uruguay,5204,Bruno Miguel Borges Fernandes,Sergio Rochet Álvarez,2,92,0,0,1,0,Right Foot,120.0,38.2,0.6,Goal,1,0.7835
+3857267,2022-11-29,15:00:00.000,1278,FIFA World Cup,2022,Senegal,Ecuador,2941,Ismaïla Sarr,Hernán Ismael Galíndez,1,43,0,0,0,0,Right Foot,120.0,43.4,0.2,Goal,1,0.7835
+3857264,2022-11-30,19:00:00.000,1416,FIFA World Cup,2022,Argentina,Poland,5503,Lionel Andrés Messi Cuccittini,Wojciech Szczęsny,1,38,0,0,0,0,Left Foot,119.7,42.8,1.4,Saved,0,0.7835
+3857293,2022-12-02,15:00:00.000,632,FIFA World Cup,2022,Ghana,Uruguay,3347,André Ayew Pelé,Sergio Rochet Álvarez,1,20,0,0,0,0,Left Foot,119.5,42.3,0.2,Saved,0,0.7835
+3869152,2022-12-04,17:00:00.000,3615,FIFA World Cup,2022,Poland,France,5668,Robert Lewandowski,Hugo Lloris,2,98,0,0,-3,0,Right Foot,120.0,37.4,0.2,Goal,1,0.7835
+3869219,2022-12-05,17:00:00.000,4542,FIFA World Cup,2022,Japan,Croatia,8776,Takumi Minamino,Dominik Livaković,5,120,1,1,0,0,Right Foot,119.1,41.9,0.2,Saved,0,0.7835
+3869219,2022-12-05,17:00:00.000,4544,FIFA World Cup,2022,Croatia,Japan,3441,Nikola Vlašić,Shūichi Gonda,5,120,1,1,0,0,Right Foot,120.0,36.8,1.3,Goal,1,0.7835
+3869219,2022-12-05,17:00:00.000,4546,FIFA World Cup,2022,Japan,Croatia,37211,Kaoru Mitoma,Dominik Livaković,5,121,1,2,0,-1,Right Foot,118.9,37.5,0.2,Saved,0,0.7835
+3869219,2022-12-05,17:00:00.000,4548,FIFA World Cup,2022,Croatia,Japan,5469,Marcelo Brozović,Shūichi Gonda,5,121,1,2,0,1,Right Foot,120.0,39.9,1.7,Goal,1,0.7835
+3869219,2022-12-05,17:00:00.000,4550,FIFA World Cup,2022,Japan,Croatia,8949,Takuma Asano,Dominik Livaković,5,122,1,3,0,-2,Right Foot,120.0,41.9,0.9,Goal,1,0.7835
+3869219,2022-12-05,17:00:00.000,4552,FIFA World Cup,2022,Croatia,Japan,22041,Marko Livaja,Shūichi Gonda,5,123,1,3,0,1,Right Foot,120.0,36.1,0.6,Post,0,0.7835
+3869219,2022-12-05,17:00:00.000,4554,FIFA World Cup,2022,Japan,Croatia,3300,Maya Yoshida,Dominik Livaković,5,123,1,4,0,-1,Right Foot,118.9,37.5,0.2,Saved,0,0.7835
+3869219,2022-12-05,17:00:00.000,4556,FIFA World Cup,2022,Croatia,Japan,11603,Mario Pašalić,Shūichi Gonda,5,124,1,4,0,1,Right Foot,120.0,36.5,0.3,Goal,1,0.7835
+3869253,2022-12-05,21:00:00.000,406,FIFA World Cup,2022,Brazil,South Korea,4320,Neymar da Silva Santos Junior,Seung-Gyu Kim,1,12,0,0,1,0,Right Foot,120.0,42.3,0.2,Goal,1,0.7835
+3869220,2022-12-06,17:00:00.000,4735,FIFA World Cup,2022,Morocco,Spain,3634,Abdelhamid Sabiri,Unai Simón Mendibil,5,120,1,1,0,0,Right Foot,120.0,43.0,0.3,Goal,1,0.7835
+3869220,2022-12-06,17:00:00.000,4737,FIFA World Cup,2022,Spain,Morocco,6720,Pablo Sarabia García,Yassine Bounou,5,121,1,1,0,-1,Left Foot,120.0,44.0,0.2,Post,0,0.7835
+3869220,2022-12-06,17:00:00.000,4739,FIFA World Cup,2022,Morocco,Spain,5237,Hakim Ziyech,Unai Simón Mendibil,5,121,1,2,0,1,Left Foot,120.0,40.0,1.3,Goal,1,0.7835
+3869220,2022-12-06,17:00:00.000,4741,FIFA World Cup,2022,Spain,Morocco,6583,Carlos Soler Barragán,Yassine Bounou,5,122,1,2,0,-2,Right Foot,119.4,42.7,0.7,Saved,0,0.7835
+3869220,2022-12-06,17:00:00.000,4743,FIFA World Cup,2022,Morocco,Spain,67700,Badr Banoun,Unai Simón Mendibil,5,123,1,3,0,2,Right Foot,119.3,37.2,0.1,Saved,0,0.7835
+3869220,2022-12-06,17:00:00.000,4745,FIFA World Cup,2022,Spain,Morocco,5203,Sergio Busquets i Burgos,Yassine Bounou,5,124,1,3,0,-2,Right Foot,119.6,37.3,0.5,Saved,0,0.7835
+3869220,2022-12-06,17:00:00.000,4747,FIFA World Cup,2022,Morocco,Spain,5245,Achraf Hakimi Mouh,Unai Simón Mendibil,5,125,1,4,0,2,Right Foot,120.0,40.1,0.2,Goal,1,0.7835
+3869420,2022-12-09,17:00:00.000,5128,FIFA World Cup,2022,Croatia,Brazil,3441,Nikola Vlašić,Alisson Ramsés Becker,5,120,1,1,0,0,Right Foot,120.0,39.4,1.9,Goal,1,0.7835
+3869420,2022-12-09,17:00:00.000,5130,FIFA World Cup,2022,Brazil,Croatia,25104,Rodrygo Silva de Goes,Dominik Livaković,5,120,1,1,0,-1,Right Foot,118.8,41.9,1.0,Saved,0,0.7835
+3869420,2022-12-09,17:00:00.000,5132,FIFA World Cup,2022,Croatia,Brazil,28914,Lovro Majer,Alisson Ramsés Becker,5,121,1,2,0,1,Left Foot,120.0,40.1,0.8,Goal,1,0.7835
+3869420,2022-12-09,17:00:00.000,5134,FIFA World Cup,2022,Brazil,Croatia,5539,Carlos Henrique Casimiro,Dominik Livaković,5,122,1,2,0,-2,Right Foot,120.0,36.5,0.7,Goal,1,0.7835
+3869420,2022-12-09,17:00:00.000,5136,FIFA World Cup,2022,Croatia,Brazil,5463,Luka Modrić,Alisson Ramsés Becker,5,123,1,3,0,1,Right Foot,120.0,36.9,0.2,Goal,1,0.7835
+3869420,2022-12-09,17:00:00.000,5138,FIFA World Cup,2022,Brazil,Croatia,25305,Pedro Guilherme Abreu dos Santos,Dominik Livaković,5,123,1,3,0,-2,Right Foot,120.0,38.5,0.2,Goal,1,0.7835
+3869420,2022-12-09,17:00:00.000,5140,FIFA World Cup,2022,Croatia,Brazil,16527,Mislav Oršić,Alisson Ramsés Becker,5,124,1,4,0,1,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+3869420,2022-12-09,17:00:00.000,5142,FIFA World Cup,2022,Brazil,Croatia,4372,Marcos Aoás Corrêa,Dominik Livaković,5,125,1,4,0,-2,Right Foot,120.0,35.9,0.2,Post,0,0.7835
+3869321,2022-12-09,19:00:00.000,3016,FIFA World Cup,2022,Argentina,Netherlands,5503,Lionel Andrés Messi Cuccittini,Andries Noppert,2,72,0,0,1,0,Left Foot,120.0,43.3,1.4,Goal,1,0.7835
+3869321,2022-12-09,19:00:00.000,4684,FIFA World Cup,2022,Netherlands,Argentina,3669,Virgil van Dijk,Damián Emiliano Martínez,5,120,1,1,0,0,Right Foot,119.5,37.2,1.2,Saved,0,0.7835
+3869321,2022-12-09,19:00:00.000,4686,FIFA World Cup,2022,Argentina,Netherlands,5503,Lionel Andrés Messi Cuccittini,Andries Noppert,5,121,1,1,0,0,Left Foot,120.0,38.7,0.2,Goal,1,0.7835
+3869321,2022-12-09,19:00:00.000,4688,FIFA World Cup,2022,Netherlands,Argentina,7745,Steven Berghuis,Damián Emiliano Martínez,5,121,1,2,0,-1,Left Foot,119.4,42.9,0.9,Saved,0,0.7835
+3869321,2022-12-09,19:00:00.000,4690,FIFA World Cup,2022,Argentina,Netherlands,16308,Leandro Daniel Paredes,Andries Noppert,5,122,1,2,0,1,Right Foot,120.0,36.6,1.5,Goal,1,0.7835
+3869321,2022-12-09,19:00:00.000,4692,FIFA World Cup,2022,Netherlands,Argentina,7891,Teun Koopmeiners,Damián Emiliano Martínez,5,123,1,3,0,-2,Left Foot,120.0,43.7,1.1,Goal,1,0.7835
+3869321,2022-12-09,19:00:00.000,4694,FIFA World Cup,2022,Argentina,Netherlands,28263,Gonzalo Ariel Montiel,Andries Noppert,5,124,1,3,0,1,Right Foot,120.0,42.8,1.4,Goal,1,0.7835
+3869321,2022-12-09,19:00:00.000,4696,FIFA World Cup,2022,Netherlands,Argentina,7829,Wout Weghorst,Damián Emiliano Martínez,5,124,1,4,0,-2,Right Foot,120.0,36.7,0.2,Goal,1,0.7835
+3869321,2022-12-09,19:00:00.000,4698,FIFA World Cup,2022,Argentina,Netherlands,38718,Enzo Fernandez,Andries Noppert,5,126,1,4,0,1,Right Foot,120.0,35.4,0.5,Off T,0,0.7835
+3869321,2022-12-09,19:00:00.000,4700,FIFA World Cup,2022,Netherlands,Argentina,20033,Luuk de Jong,Damián Emiliano Martínez,5,126,1,5,0,-1,Right Foot,120.0,37.7,0.2,Goal,1,0.7835
+3869321,2022-12-09,19:00:00.000,4703,FIFA World Cup,2022,Argentina,Netherlands,11456,Lautaro Javier Martínez,Andries Noppert,5,127,1,5,0,0,Right Foot,120.0,36.4,1.6,Goal,1,0.7835
+3869354,2022-12-10,21:00:00.000,2143,FIFA World Cup,2022,England,France,10955,Harry Kane,Hugo Lloris,2,53,0,0,-1,0,Right Foot,120.0,36.4,1.7,Goal,1,0.7835
+3869354,2022-12-10,21:00:00.000,2913,FIFA World Cup,2022,England,France,10955,Harry Kane,Hugo Lloris,2,83,0,0,-1,0,Right Foot,120.0,38.7,4.2,Off T,0,0.7835
+3869519,2022-12-13,21:00:00.000,1443,FIFA World Cup,2022,Argentina,Croatia,5503,Lionel Andrés Messi Cuccittini,Dominik Livaković,1,33,0,0,0,0,Left Foot,120.0,42.3,2.3,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,771,FIFA World Cup,2022,Argentina,France,5503,Lionel Andrés Messi Cuccittini,Hugo Lloris,1,22,0,0,0,0,Left Foot,120.0,41.8,0.2,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,2928,FIFA World Cup,2022,France,Argentina,3009,Kylian Mbappé Lottin,Damián Emiliano Martínez,2,79,0,0,-2,0,Right Foot,120.0,37.3,0.3,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,4203,FIFA World Cup,2022,France,Argentina,3009,Kylian Mbappé Lottin,Damián Emiliano Martínez,4,117,0,0,-1,0,Right Foot,120.0,36.7,1.1,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,4389,FIFA World Cup,2022,France,Argentina,3009,Kylian Mbappé Lottin,Damián Emiliano Martínez,5,120,1,1,0,0,Right Foot,120.0,37.6,1.3,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,4391,FIFA World Cup,2022,Argentina,France,5503,Lionel Andrés Messi Cuccittini,Hugo Lloris,5,121,1,1,0,-1,Left Foot,120.0,38.3,0.2,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,4393,FIFA World Cup,2022,France,Argentina,8217,Kingsley Coman,Damián Emiliano Martínez,5,121,1,2,0,0,Right Foot,118.8,38.2,0.9,Saved,0,0.7835
+3869685,2022-12-18,17:00:00.000,4395,FIFA World Cup,2022,Argentina,France,5743,Paulo Bruno Exequiel Dybala,Hugo Lloris,5,122,1,2,0,0,Left Foot,120.0,40.4,0.2,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,4397,FIFA World Cup,2022,France,Argentina,10481,Aurélien Djani Tchouaméni,Damián Emiliano Martínez,5,123,1,3,0,-1,Right Foot,120.0,35.6,0.2,Off T,0,0.7835
+3869685,2022-12-18,17:00:00.000,4399,FIFA World Cup,2022,Argentina,France,16308,Leandro Daniel Paredes,Hugo Lloris,5,124,1,3,0,1,Right Foot,120.0,37.6,0.2,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,4402,FIFA World Cup,2022,France,Argentina,22097,Randal Kolo Muani,Damián Emiliano Martínez,5,125,1,4,0,-2,Right Foot,120.0,39.3,1.6,Goal,1,0.7835
+3869685,2022-12-18,17:00:00.000,4404,FIFA World Cup,2022,Argentina,France,28263,Gonzalo Ariel Montiel,Hugo Lloris,5,125,1,4,0,1,Right Foot,120.0,37.9,0.2,Goal,1,0.7835
+3837844,2023-02-01,22:00:00.000,350,Ligue 1,2022/2023,Paris Saint-Germain,Montpellier,3009,Kylian Mbappé Lottin,Benjamin Lecomte,1,9,0,0,0,0,Right Foot,119.0,42.1,1.2,Saved to Post,0,0.7835
+3837876,2023-02-19,14:00:00.000,2340,Ligue 1,2022/2023,Lille,Paris Saint-Germain,23640,Jonathan David,Gianluigi Donnarumma,2,57,0,0,-1,0,Right Foot,120.0,43.5,0.2,Goal,1,0.7835
+3837928,2023-04-02,20:45:00.000,1704,Ligue 1,2022/2023,Lyon,Paris Saint-Germain,3451,Alexandre Lacazette,Gianluigi Donnarumma,1,38,0,0,0,0,Right Foot,120.0,36.0,0.2,Post,0,0.7835
+3837947,2023-04-15,21:00:00.000,2689,Ligue 1,2022/2023,Lens,Paris Saint-Germain,7979,Przemysław Frankowski,Gianluigi Donnarumma,2,59,0,0,-3,0,Right Foot,120.0,36.8,0.9,Goal,1,0.7835
+3838017,2023-06-03,22:00:00.000,896,Ligue 1,2022/2023,Paris Saint-Germain,Clermont Foot,3009,Kylian Mbappé Lottin,Mory Diaw,1,20,0,0,1,0,Right Foot,120.0,42.7,1.3,Goal,1,0.7835
+3838017,2023-06-03,22:00:00.000,1529,Ligue 1,2022/2023,Clermont Foot,Paris Saint-Germain,7367,Grejohn Kyei,Gianluigi Donnarumma,1,36,0,0,-1,0,Right Foot,120.0,34.6,0.2,Off T,0,0.7835
+3895074,2023-09-15,21:30:00.000,4236,1. Bundesliga,2023/2024,Bayer Leverkusen,Bayern Munich,28268,Exequiel Alejandro Palacios,Sven Ulreich,2,93,0,0,-1,0,Right Foot,120.0,36.9,1.4,Goal,1,0.7835
+3895086,2023-09-24,16:30:00.000,3312,1. Bundesliga,2023/2024,Bayer Leverkusen,FC Heidenheim,32289,Victor Okoh Boniface,Kevin Müller,2,73,0,0,1,0,Right Foot,120.0,40.7,0.8,Goal,1,0.7835
+3895182,2023-12-20,21:30:00.000,988,1. Bundesliga,2023/2024,Bayer Leverkusen,Bochum,7044,Patrik Schick,Manuel Riemann,1,29,0,0,0,0,Left Foot,120.0,37.2,0.2,Goal,1,0.7835
+3920385,2024-01-14,17:00:00.000,3358,African Cup of Nations,2023,Egypt,Mozambique,3531,Mohamed Salah,Ernan Alberto Siluane,2,96,0,0,-1,0,Left Foot,120.0,35.9,1.3,Goal,1,0.7835
+3920390,2024-01-15,20:00:00.000,2189,African Cup of Nations,2023,Angola,Algeria,128881,Cristóvão Paciência Mabululo,Anthony Louis Mandréa,2,67,0,0,-1,0,Right Foot,120.0,38.2,0.4,Goal,1,0.7835
+3920392,2024-01-16,14:00:00.000,2785,African Cup of Nations,2023,Burkina Faso,Mauritania,2956,Bertrand Isidore Traoré,Babacar Niasse,2,95,0,0,0,0,Left Foot,120.0,36.6,1.4,Goal,1,0.7835
+3920391,2024-01-16,20:00:00.000,643,African Cup of Nations,2023,South Africa,Mali,29367,Percy Tau,Djigui Diarra,1,18,0,0,0,0,Left Foot,120.0,36.8,3.6,Off T,0,0.7835
+3920398,2024-01-18,19:00:00.000,1546,African Cup of Nations,2023,Nigeria,Côte d'Ivoire,5455,William Troost-Ekong,Yahia Fofana,2,54,0,0,0,0,Right Foot,120.0,40.1,1.6,Goal,1,0.7835
+3920402,2024-01-20,14:00:00.000,1940,African Cup of Nations,2023,Burkina Faso,Algeria,2956,Bertrand Isidore Traoré,Anthony Louis Mandréa,2,70,0,0,0,0,Left Foot,120.0,41.0,0.7,Goal,1,0.7835
+3920405,2024-01-21,14:00:00.000,904,African Cup of Nations,2023,Congo DR,Morocco,6862,Cédric Bakambu,Yassine Bounou,1,41,0,0,-1,0,Right Foot,120.0,36.1,0.2,Post,0,0.7835
+3920407,2024-01-21,20:00:00.000,339,African Cup of Nations,2023,South Africa,Namibia,29367,Percy Tau,Lloyd Junior Kazapua,1,13,0,0,0,0,Left Foot,120.0,43.0,0.2,Goal,1,0.7835
+3920410,2024-01-22,20:00:00.000,421,African Cup of Nations,2023,Ghana,Mozambique,3450,Jordan Ayew,Ivane Carminio Francisco Urrubal,1,14,0,0,0,0,Right Foot,120.0,43.8,0.2,Goal,1,0.7835
+3920410,2024-01-22,20:00:00.000,2058,African Cup of Nations,2023,Ghana,Mozambique,3450,Jordan Ayew,Ivane Carminio Francisco Urrubal,2,69,0,0,1,0,Right Foot,120.0,37.1,1.5,Goal,1,0.7835
+3920410,2024-01-22,20:00:00.000,2494,African Cup of Nations,2023,Mozambique,Ghana,127300,Geny Cipriano Catamo,Richard Ofori Antwi,2,90,0,0,-2,0,Left Foot,120.0,42.6,0.2,Goal,1,0.7835
+3922239,2024-01-28,17:00:00.000,2036,African Cup of Nations,2023,Equatorial Guinea,Guinea,13581,Emilio Nsue López,Ibrahim Kone,2,68,0,0,0,0,Right Foot,120.0,44.1,0.2,Post,0,0.7835
+3922240,2024-01-28,20:00:00.000,1239,African Cup of Nations,2023,Egypt,Congo DR,66886,Mostafa Mohamed Ahmed Abdallah,Lionel Mpasi-Nzau,1,45,0,0,-1,0,Right Foot,120.0,43.3,2.0,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3753,African Cup of Nations,2023,Egypt,Congo DR,69563,Mohamed Abdelmonem,Lionel Mpasi-Nzau,5,120,1,1,0,0,Right Foot,120.0,36.5,1.4,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3755,African Cup of Nations,2023,Congo DR,Egypt,4412,Samuel Moutoussamy,Mohamed Abougabal,5,121,1,1,0,-1,Left Foot,120.0,43.7,1.0,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3757,African Cup of Nations,2023,Egypt,Congo DR,66886,Mostafa Mohamed Ahmed Abdallah,Lionel Mpasi-Nzau,5,121,1,2,0,0,Right Foot,120.0,45.1,1.2,Off T,0,0.7835
+3922240,2024-01-28,20:00:00.000,3759,African Cup of Nations,2023,Congo DR,Egypt,3587,Arthur Masuaku,Mohamed Abougabal,5,122,1,2,0,0,Left Foot,120.0,41.2,4.7,Off T,0,0.7835
+3922240,2024-01-28,20:00:00.000,3761,African Cup of Nations,2023,Egypt,Congo DR,40761,Omar Marmoush,Lionel Mpasi-Nzau,5,123,1,3,0,0,Right Foot,120.0,36.5,2.1,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3763,African Cup of Nations,2023,Congo DR,Egypt,18244,Grady Diangana,Mohamed Abougabal,5,124,1,3,0,-1,Left Foot,120.0,40.8,0.1,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3765,African Cup of Nations,2023,Egypt,Congo DR,70783,Omar Kamal Abdel Wahed,Lionel Mpasi-Nzau,5,125,1,4,0,0,Right Foot,120.0,42.3,0.3,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3767,African Cup of Nations,2023,Congo DR,Egypt,13329,Silas Katompa Mvumpa,Mohamed Abougabal,5,126,1,4,0,-1,Right Foot,120.0,43.7,0.2,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3769,African Cup of Nations,2023,Egypt,Congo DR,66892,Mohamed Hany Gamal Eldemerdash,Lionel Mpasi-Nzau,5,127,1,5,0,0,Right Foot,120.0,43.5,1.7,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3771,African Cup of Nations,2023,Congo DR,Egypt,4753,Aaron Tshibola,Mohamed Abougabal,5,127,1,5,0,-1,Right Foot,120.0,42.0,0.3,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3773,African Cup of Nations,2023,Egypt,Congo DR,4063,Ahmed Elsayed Ali Elsayed Hegazy,Lionel Mpasi-Nzau,5,128,1,6,0,0,Right Foot,120.0,38.3,0.4,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3775,African Cup of Nations,2023,Congo DR,Egypt,30193,Gedeon Kalulu Kyatengwa,Mohamed Abougabal,5,129,1,6,0,-1,Right Foot,120.0,42.9,1.4,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3777,African Cup of Nations,2023,Egypt,Congo DR,68755,Mostafa Fathi,Lionel Mpasi-Nzau,5,130,1,7,0,0,Left Foot,120.0,42.7,1.9,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3779,African Cup of Nations,2023,Congo DR,Egypt,3044,Chancel Mbemba Mangulu,Mohamed Abougabal,5,131,1,7,0,-1,Right Foot,120.0,41.4,0.2,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3781,African Cup of Nations,2023,Egypt,Congo DR,67728,Mahmoud Hamada,Lionel Mpasi-Nzau,5,132,1,8,0,0,Right Foot,120.0,37.0,1.5,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3783,African Cup of Nations,2023,Congo DR,Egypt,105946,Henoc Inonga Baka,Mohamed Abougabal,5,132,1,8,0,-1,Right Foot,120.0,37.0,0.9,Goal,1,0.7835
+3922240,2024-01-28,20:00:00.000,3785,African Cup of Nations,2023,Egypt,Congo DR,66879,Mohamed Abougabal,Lionel Mpasi-Nzau,5,133,1,9,0,0,Right Foot,120.0,37.0,2.9,Post,0,0.7835
+3922240,2024-01-28,20:00:00.000,3787,African Cup of Nations,2023,Congo DR,Egypt,35413,Lionel Mpasi-Nzau,Mohamed Abougabal,5,134,1,9,0,0,Right Foot,120.0,42.8,1.9,Goal,1,0.7835
+3922241,2024-01-29,17:00:00.000,2643,African Cup of Nations,2023,Cape Verde Islands,Mauritania,40485,Ryan Isaac Mendes da Graça,Babacar Niasse,2,87,0,0,0,0,Right Foot,120.0,40.3,1.0,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,2847,African Cup of Nations,2023,Côte d'Ivoire,Senegal,7023,Franck Yannick Kessié,Edouard Mendy,2,85,0,0,-1,0,Right Foot,120.0,41.6,1.1,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4216,African Cup of Nations,2023,Senegal,Côte d'Ivoire,5675,Kalidou Koulibaly,Yahia Fofana,5,120,1,1,0,0,Right Foot,120.0,42.8,1.4,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4218,African Cup of Nations,2023,Côte d'Ivoire,Senegal,3013,Nicolas Pépé,Edouard Mendy,5,121,1,1,0,-1,Left Foot,120.0,37.4,0.2,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4220,African Cup of Nations,2023,Senegal,Côte d'Ivoire,50498,Pape Matar Sarr,Yahia Fofana,5,122,1,2,0,0,Right Foot,120.0,37.9,1.7,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4222,African Cup of Nations,2023,Côte d'Ivoire,Senegal,12496,Christian Kouamé,Edouard Mendy,5,123,1,2,0,-1,Right Foot,120.0,43.2,0.3,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4224,African Cup of Nations,2023,Senegal,Côte d'Ivoire,3198,Moussa Niakhate,Yahia Fofana,5,124,1,3,0,0,Left Foot,120.0,36.0,1.5,Post,0,0.7835
+3922242,2024-01-29,20:00:00.000,4226,African Cup of Nations,2023,Côte d'Ivoire,Senegal,8673,Sébastien Haller,Edouard Mendy,5,125,1,3,0,0,Right Foot,120.0,37.2,1.6,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4228,African Cup of Nations,2023,Senegal,Côte d'Ivoire,88123,Cheikh Ahmadou Bamba Mbacke Dieng,Yahia Fofana,5,126,1,4,0,-1,Right Foot,120.0,36.6,0.2,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4230,African Cup of Nations,2023,Côte d'Ivoire,Senegal,3481,Serge Aurier,Edouard Mendy,5,127,1,4,0,0,Right Foot,120.0,38.0,1.9,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4232,African Cup of Nations,2023,Senegal,Côte d'Ivoire,3629,Sadio Mané,Yahia Fofana,5,128,1,5,0,-1,Right Foot,120.0,41.0,1.5,Goal,1,0.7835
+3922242,2024-01-29,20:00:00.000,4234,African Cup of Nations,2023,Côte d'Ivoire,Senegal,7023,Franck Yannick Kessié,Edouard Mendy,5,129,1,5,0,0,Right Foot,120.0,42.7,2.3,Goal,1,0.7835
+3922244,2024-01-30,17:00:00.000,1989,African Cup of Nations,2023,Burkina Faso,Mali,2956,Bertrand Isidore Traoré,Djigui Diarra,2,56,0,0,-2,0,Left Foot,120.0,36.7,1.4,Goal,1,0.7835
+3922243,2024-01-30,20:00:00.000,2799,African Cup of Nations,2023,Morocco,South Africa,5245,Achraf Hakimi Mouh,Ronwen Williams,2,84,0,0,-1,0,Right Foot,120.0,38.2,3.0,Post,0,0.7835
+3922356,2024-02-02,20:00:00.000,569,African Cup of Nations,2023,Guinea,Congo DR,8454,Mohamed Bayo,Lionel Mpasi-Nzau,1,20,0,0,0,0,Right Foot,120.0,42.7,2.0,Goal,1,0.7835
+3922356,2024-02-02,20:00:00.000,1969,African Cup of Nations,2023,Congo DR,Guinea,7294,Yoane Wissa,Ibrahim Kone,2,64,0,0,0,0,Right Foot,120.0,36.9,0.9,Goal,1,0.7835
+3922659,2024-02-03,17:00:00.000,378,African Cup of Nations,2023,Mali,Côte d'Ivoire,4464,Adama Traoré,Yahia Fofana,1,16,0,0,0,0,Left Foot,119.3,43.0,0.2,Saved,0,0.7835
+3922658,2024-02-03,20:00:00.000,3977,African Cup of Nations,2023,Cape Verde Islands,South Africa,7900,Tiago Manuel Dias Correia,Ronwen Williams,5,120,1,1,0,0,Right Foot,119.5,36.9,0.7,Saved,0,0.7835
+3922658,2024-02-03,20:00:00.000,3979,African Cup of Nations,2023,South Africa,Cape Verde Islands,66716,Teboho Mokoena,Josimar José Évora Dias,5,121,1,1,0,0,Right Foot,120.0,37.7,2.0,Goal,1,0.7835
+3922658,2024-02-03,20:00:00.000,3981,African Cup of Nations,2023,Cape Verde Islands,South Africa,28413,Willy Afonso Semedo Johnson,Ronwen Williams,5,122,1,2,0,-1,Right Foot,119.5,37.0,1.2,Saved,0,0.7835
+3922658,2024-02-03,20:00:00.000,3983,African Cup of Nations,2023,South Africa,Cape Verde Islands,64607,Zakhele Lerato Lepasa,Josimar José Évora Dias,5,123,1,2,0,1,Right Foot,120.0,40.5,2.8,Post,0,0.7835
+3922658,2024-02-03,20:00:00.000,3985,African Cup of Nations,2023,Cape Verde Islands,South Africa,21173,Laros Duarte,Ronwen Williams,5,123,1,3,0,-1,Right Foot,119.5,37.1,0.9,Saved,0,0.7835
+3922658,2024-02-03,20:00:00.000,3987,African Cup of Nations,2023,South Africa,Cape Verde Islands,65733,Aubrey Maphosa Modiba,Josimar José Évora Dias,5,125,1,3,0,1,Left Foot,119.0,42.6,0.0,Saved,0,0.7835
+3922658,2024-02-03,20:00:00.000,3989,African Cup of Nations,2023,Cape Verde Islands,South Africa,32868,Bryan Alberto Silva Teixeira Jr.,Ronwen Williams,5,126,1,4,0,-1,Right Foot,120.0,43.2,1.3,Goal,1,0.7835
+3922658,2024-02-03,20:00:00.000,3991,African Cup of Nations,2023,South Africa,Cape Verde Islands,65732,Mothobi Mvala,Josimar José Évora Dias,5,127,1,4,0,0,Right Foot,120.0,38.5,1.3,Goal,1,0.7835
+3922658,2024-02-03,20:00:00.000,3993,African Cup of Nations,2023,Cape Verde Islands,South Africa,50968,Erickson Patrick Correia Andrade,Ronwen Williams,5,128,1,5,0,-1,Left Foot,119.6,42.8,1.2,Saved,0,0.7835
+3922837,2024-02-07,17:00:00.000,2350,African Cup of Nations,2023,Nigeria,South Africa,5455,William Troost-Ekong,Ronwen Williams,2,66,0,0,0,0,Right Foot,120.0,40.7,0.2,Goal,1,0.7835
+3922837,2024-02-07,17:00:00.000,2794,African Cup of Nations,2023,South Africa,Nigeria,66716,Teboho Mokoena,Stanley Bobo Nwabali,2,89,0,0,-1,0,Right Foot,120.0,36.8,0.8,Goal,1,0.7835
+3922837,2024-02-07,17:00:00.000,3868,African Cup of Nations,2023,Nigeria,South Africa,34335,Terem Igobor Moffi,Ronwen Williams,5,120,1,1,0,0,Left Foot,120.0,39.8,0.7,Goal,1,0.7835
+3922837,2024-02-07,17:00:00.000,3870,African Cup of Nations,2023,South Africa,Nigeria,66716,Teboho Mokoena,Stanley Bobo Nwabali,5,121,1,1,0,-1,Right Foot,119.7,38.1,1.1,Saved,0,0.7835
+3922837,2024-02-07,17:00:00.000,3872,African Cup of Nations,2023,Nigeria,South Africa,5830,Kenneth Josiah Omeruo,Ronwen Williams,5,121,1,2,0,1,Right Foot,120.0,36.6,0.2,Goal,1,0.7835
+3922837,2024-02-07,17:00:00.000,3874,African Cup of Nations,2023,South Africa,Nigeria,133003,Mihlali Samson Mayambela,Stanley Bobo Nwabali,5,122,1,2,0,-2,Right Foot,120.0,43.5,1.2,Goal,1,0.7835
+3922837,2024-02-07,17:00:00.000,3876,African Cup of Nations,2023,Nigeria,South Africa,11492,Temitayo Olufisayo Olaoluwa Aina,Ronwen Williams,5,123,1,3,0,1,Right Foot,120.0,37.6,4.2,Off T,0,0.7835
+3922837,2024-02-07,17:00:00.000,3878,African Cup of Nations,2023,South Africa,Nigeria,65853,Evidence Makgopa,Stanley Bobo Nwabali,5,124,1,3,0,-1,Right Foot,119.5,38.6,0.8,Saved,0,0.7835
+3922837,2024-02-07,17:00:00.000,3880,African Cup of Nations,2023,Nigeria,South Africa,5455,William Troost-Ekong,Ronwen Williams,5,125,1,4,0,1,Right Foot,120.0,37.0,1.4,Goal,1,0.7835
+3922837,2024-02-07,17:00:00.000,3882,African Cup of Nations,2023,South Africa,Nigeria,65732,Mothobi Mvala,Stanley Bobo Nwabali,5,126,1,4,0,-2,Right Foot,120.0,38.4,0.7,Goal,1,0.7835
+3922837,2024-02-07,17:00:00.000,3884,African Cup of Nations,2023,Nigeria,South Africa,3708,Kelechi Promise Iheanacho,Ronwen Williams,5,127,1,5,0,1,Left Foot,120.0,43.7,1.1,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3345,African Cup of Nations,2023,South Africa,Congo DR,66716,Teboho Mokoena,Dimitry Bertaud,5,120,1,1,0,0,Right Foot,120.0,36.0,0.2,Post,0,0.7835
+3923880,2024-02-10,20:00:00.000,3347,African Cup of Nations,2023,Congo DR,South Africa,4412,Samuel Moutoussamy,Ronwen Williams,5,121,1,1,0,0,Left Foot,120.0,36.4,2.2,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3349,African Cup of Nations,2023,South Africa,Congo DR,67974,Nkosinathi Sibisi,Dimitry Bertaud,5,122,1,2,0,-1,Right Foot,120.0,41.7,1.3,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3351,African Cup of Nations,2023,Congo DR,South Africa,18783,Omenuke Mfulu,Ronwen Williams,5,123,1,2,0,0,Right Foot,120.0,40.3,1.2,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3353,African Cup of Nations,2023,South Africa,Congo DR,64629,Thabang Amod Monare,Dimitry Bertaud,5,123,1,3,0,-1,Right Foot,120.0,36.9,0.5,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3355,African Cup of Nations,2023,Congo DR,South Africa,6862,Cédric Bakambu,Ronwen Williams,5,124,1,3,0,0,Right Foot,120.0,39.4,1.6,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3357,African Cup of Nations,2023,South Africa,Congo DR,65733,Aubrey Maphosa Modiba,Dimitry Bertaud,5,125,1,4,0,-1,Left Foot,120.0,43.2,0.2,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3359,African Cup of Nations,2023,Congo DR,South Africa,4939,Joris Kayembe Ditu,Ronwen Williams,5,126,1,4,0,0,Left Foot,120.0,38.7,0.4,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3361,African Cup of Nations,2023,South Africa,Congo DR,64607,Zakhele Lerato Lepasa,Dimitry Bertaud,5,127,1,5,0,-1,Right Foot,120.0,37.6,1.1,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3363,African Cup of Nations,2023,Congo DR,South Africa,3044,Chancel Mbemba Mangulu,Ronwen Williams,5,128,1,5,0,0,Right Foot,119.2,37.7,1.1,Saved,0,0.7835
+3923880,2024-02-10,20:00:00.000,3365,African Cup of Nations,2023,South Africa,Congo DR,66725,Oswin Reagan Appollis,Dimitry Bertaud,5,129,1,6,0,0,Right Foot,120.0,36.8,0.2,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3367,African Cup of Nations,2023,Congo DR,South Africa,7294,Yoane Wissa,Ronwen Williams,5,130,1,6,0,-1,Right Foot,120.0,42.8,1.6,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3369,African Cup of Nations,2023,South Africa,Congo DR,102722,Siyanda Xulu,Dimitry Bertaud,5,131,1,7,0,0,Right Foot,120.0,37.1,0.5,Goal,1,0.7835
+3923880,2024-02-10,20:00:00.000,3371,African Cup of Nations,2023,Congo DR,South Africa,35684,Meschak Elia,Ronwen Williams,5,132,1,7,0,-1,Right Foot,119.3,38.1,1.2,Saved,0,0.7835
+3895292,2024-04-06,15:30:00.000,1888,1. Bundesliga,2023/2024,Bayer Leverkusen,Union Berlin,40724,Florian Wirtz,Frederik Rønnow,1,52,0,0,0,0,Right Foot,120.0,37.5,1.6,Goal,1,0.7835
+3895302,2024-04-14,17:30:00.000,1193,1. Bundesliga,2023/2024,Bayer Leverkusen,Werder Bremen,32289,Victor Okoh Boniface,Michael Zetterer,1,24,0,0,0,0,Right Foot,120.0,42.9,1.0,Goal,1,0.7835
+3895333,2024-05-05,18:30:00.000,2266,1. Bundesliga,2023/2024,Bayer Leverkusen,Eintracht Frankfurt,28268,Exequiel Alejandro Palacios,Kevin Trapp,2,57,0,0,1,0,Right Foot,120.0,43.5,0.2,Goal,1,0.7835
+3895333,2024-05-05,18:30:00.000,3225,1. Bundesliga,2023/2024,Bayer Leverkusen,Eintracht Frankfurt,32289,Victor Okoh Boniface,Kevin Trapp,2,88,0,0,3,0,Right Foot,120.0,40.2,2.3,Goal,1,0.7835
+3895340,2024-05-12,20:30:00.000,1595,1. Bundesliga,2023/2024,Bayer Leverkusen,Bochum,32289,Victor Okoh Boniface,Manuel Riemann,1,46,0,0,1,0,Right Foot,120.0,39.6,0.4,Goal,1,0.7835
+3930158,2024-06-14,19:00:00.000,1653,UEFA Euro,2024,Germany,Scotland,8966,Kai Havertz,Angus Gunn,1,45,0,0,2,0,Left Foot,120.0,38.3,0.9,Goal,1,0.7835
+3930160,2024-06-15,16:00:00.000,3231,UEFA Euro,2024,Croatia,Spain,7693,Bruno Petković,Unai Simón Mendibil,2,79,0,0,-3,0,Right Foot,119.0,37.1,1.0,Saved,0,0.7835
+3938641,2024-06-21,16:00:00.000,2823,UEFA Euro,2024,Austria,Poland,3325,Marko Arnautović,Wojciech Szczęsny,2,77,0,0,1,0,Right Foot,120.0,42.6,0.2,Goal,1,0.7835
+3938642,2024-06-22,13:00:00.000,1570,UEFA Euro,2024,Georgia,Czech Republic,33234,Georges Mikautadze,Jindřich Staněk,1,48,0,0,0,0,Right Foot,120.0,43.1,1.5,Goal,1,0.7835
+3930178,2024-06-24,19:00:00.000,2500,UEFA Euro,2024,Croatia,Italy,5463,Luka Modrić,Gianluigi Donnarumma,2,53,0,0,0,0,Right Foot,118.8,42.3,0.2,Saved,0,0.7835
+3938643,2024-06-25,16:00:00.000,2376,UEFA Euro,2024,France,Poland,3009,Kylian Mbappé Lottin,Łukasz Skorupski,2,55,0,0,0,0,Right Foot,120.0,43.0,0.8,Goal,1,0.7835
+3938643,2024-06-25,16:00:00.000,3126,UEFA Euro,2024,Poland,France,5668,Robert Lewandowski,Mike Maignan,2,78,0,0,-1,0,Right Foot,120.0,36.1,0.2,Goal,1,0.7835
+3930183,2024-06-26,16:00:00.000,1200,UEFA Euro,2024,Romania,Slovakia,16344,Răzvan Gabriel Marin,Martin Dúbravka,1,36,0,0,-1,0,Right Foot,120.0,37.0,2.4,Goal,1,0.7835
+3938644,2024-06-26,19:00:00.000,2369,UEFA Euro,2024,Georgia,Portugal,33234,Georges Mikautadze,Diogo Meireles Costa,2,56,0,0,1,0,Right Foot,120.0,43.7,0.2,Goal,1,0.7835
+3939980,2024-06-26,22:00:00.000,1154,Copa America,2024,Ecuador,Jamaica,384888,Ray Kendry Páez Andrade,Jahmali Waite,1,48,0,0,1,0,Left Foot,120.0,43.2,0.2,Goal,1,0.7835
+3939979,2024-06-27,01:00:00.000,2131,Copa America,2024,Venezuela,Mexico,4041,José Salomón Rondón Giménez,Julio José González Vela-Alvizu,2,56,0,0,0,0,Right Foot,120.0,37.1,0.0,Goal,1,0.7835
+3939979,2024-06-27,01:00:00.000,2978,Copa America,2024,Mexico,Venezuela,26280,Orbelín Pineda Alvarado,Rafael Enrique Romo Pérez,2,86,0,0,-1,0,Right Foot,119.2,37.1,0.2,Saved,0,0.7835
+3939984,2024-06-28,22:00:00.000,806,Copa America,2024,Colombia,Costa Rica,27158,Luis Fernando Díaz Marulanda,Patrick Gilmar Sequeira Mejías,1,30,0,0,0,0,Right Foot,120.0,43.4,2.2,Goal,1,0.7835
+3939983,2024-06-29,01:00:00.000,1346,Copa America,2024,Brazil,Paraguay,22600,Lucas Tolentino Coelho de Lima,Rodrigo Mario Morínigo Acosta,1,30,0,0,0,0,Left Foot,120.0,45.0,2.0,Off T,0,0.7835
+3939983,2024-06-29,01:00:00.000,2613,Copa America,2024,Brazil,Paraguay,22600,Lucas Tolentino Coelho de Lima,Rodrigo Mario Morínigo Acosta,2,64,0,0,2,0,Left Foot,120.0,43.4,0.6,Goal,1,0.7835
+3940983,2024-06-29,19:00:00.000,2069,UEFA Euro,2024,Germany,Denmark,8966,Kai Havertz,Kasper Schmeichel,2,52,0,0,0,0,Left Foot,120.0,43.7,0.2,Goal,1,0.7835
+3939986,2024-06-30,00:00:00.000,2323,Copa America,2024,Argentina,Peru,16308,Leandro Daniel Paredes,Pedro David Gallese Quiróz,2,71,0,0,1,0,Right Foot,120.0,44.0,1.5,Post,0,0.7835
+3941020,2024-07-01,19:00:00.000,3694,UEFA Euro,2024,Portugal,Slovenia,5207,Cristiano Ronaldo dos Santos Aveiro,Jan Oblak,3,104,0,0,0,0,Right Foot,119.7,43.1,0.9,Saved to Post,0,0.7835
+3941020,2024-07-01,19:00:00.000,4212,UEFA Euro,2024,Slovenia,Portugal,7139,Josip Iličić,Diogo Meireles Costa,5,120,1,1,0,0,Left Foot,119.5,42.8,1.4,Saved,0,0.7835
+3941020,2024-07-01,19:00:00.000,4214,UEFA Euro,2024,Portugal,Slovenia,5207,Cristiano Ronaldo dos Santos Aveiro,Jan Oblak,5,120,1,1,0,0,Right Foot,120.0,36.6,0.6,Goal,1,0.7835
+3941020,2024-07-01,19:00:00.000,4216,UEFA Euro,2024,Slovenia,Portugal,30940,Jure Balkovec,Diogo Meireles Costa,5,121,1,2,0,-1,Left Foot,119.5,37.3,1.1,Saved,0,0.7835
+3941020,2024-07-01,19:00:00.000,4218,UEFA Euro,2024,Portugal,Slovenia,5204,Bruno Miguel Borges Fernandes,Jan Oblak,5,122,1,2,0,1,Right Foot,120.0,37.1,0.2,Goal,1,0.7835
+3941020,2024-07-01,19:00:00.000,4220,UEFA Euro,2024,Slovenia,Portugal,16510,Benjamin Verbič,Diogo Meireles Costa,5,123,1,3,0,-2,Right Foot,119.7,37.1,1.1,Saved,0,0.7835
+3941020,2024-07-01,19:00:00.000,4222,UEFA Euro,2024,Portugal,Slovenia,3193,Bernardo Mota Veiga de Carvalho e Silva,Jan Oblak,5,124,1,3,0,2,Left Foot,120.0,43.8,1.0,Goal,1,0.7835
+3942228,2024-07-05,01:00:00.000,2036,Copa America,2024,Ecuador,Argentina,28559,Enner Remberto Valencia Lastra,Damián Emiliano Martínez,2,61,0,0,-1,0,Right Foot,120.0,36.1,0.2,Post,0,0.7835
+3942228,2024-07-05,01:00:00.000,2842,Copa America,2024,Argentina,Ecuador,5503,Lionel Andrés Messi Cuccittini,Alexander Domínguez Carabalí,5,120,1,1,0,0,Left Foot,120.0,39.2,2.9,Post,0,0.7835
+3942228,2024-07-05,01:00:00.000,2844,Copa America,2024,Ecuador,Argentina,28511,Ángel Israel Mena Delgado,Damián Emiliano Martínez,5,121,1,1,0,0,Left Foot,119.0,42.7,1.1,Saved,0,0.7835
+3942228,2024-07-05,01:00:00.000,2846,Copa America,2024,Argentina,Ecuador,29560,Julián Álvarez,Alexander Domínguez Carabalí,5,122,1,2,0,0,Right Foot,120.0,43.3,2.1,Goal,1,0.7835
+3942228,2024-07-05,01:00:00.000,2848,Copa America,2024,Ecuador,Argentina,123625,Alan Steve Minda García,Damián Emiliano Martínez,5,123,1,2,0,-1,Right Foot,119.3,37.9,1.2,Saved,0,0.7835
+3942228,2024-07-05,01:00:00.000,2850,Copa America,2024,Argentina,Ecuador,27886,Alexis Mac Allister,Alexander Domínguez Carabalí,5,124,1,3,0,1,Right Foot,120.0,43.6,0.5,Goal,1,0.7835
+3942228,2024-07-05,01:00:00.000,2852,Copa America,2024,Ecuador,Argentina,21131,John Yeboah Zamora,Damián Emiliano Martínez,5,124,1,3,0,-2,Left Foot,120.0,43.4,2.0,Goal,1,0.7835
+3942228,2024-07-05,01:00:00.000,2854,Copa America,2024,Argentina,Ecuador,28263,Gonzalo Ariel Montiel,Alexander Domínguez Carabalí,5,125,1,4,0,1,Right Foot,120.0,42.8,0.4,Goal,1,0.7835
+3942228,2024-07-05,01:00:00.000,2856,Copa America,2024,Ecuador,Argentina,123554,Jordy Josué Caicedo Medina,Damián Emiliano Martínez,5,126,1,4,0,-2,Right Foot,120.0,38.8,1.1,Goal,1,0.7835
+3942228,2024-07-05,01:00:00.000,2858,Copa America,2024,Argentina,Ecuador,3090,Nicolás Hernán Otamendi,Alexander Domínguez Carabalí,5,127,1,5,0,1,Right Foot,120.0,37.0,0.0,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5176,UEFA Euro,2024,France,Portugal,5477,Ousmane Dembélé,Diogo Meireles Costa,5,120,1,1,0,0,Right Foot,120.0,42.7,0.2,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5178,UEFA Euro,2024,Portugal,France,5207,Cristiano Ronaldo dos Santos Aveiro,Mike Maignan,5,120,1,1,0,-1,Right Foot,120.0,37.1,0.7,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5180,UEFA Euro,2024,France,Portugal,11990,Youssouf Fofana,Diogo Meireles Costa,5,121,1,2,0,0,Right Foot,120.0,39.5,0.2,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5182,UEFA Euro,2024,Portugal,France,3193,Bernardo Mota Veiga de Carvalho e Silva,Mike Maignan,5,122,1,2,0,-1,Left Foot,120.0,43.0,2.1,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5184,UEFA Euro,2024,France,Portugal,4445,Jules Koundé,Diogo Meireles Costa,5,123,1,3,0,0,Right Foot,120.0,36.6,2.0,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5186,UEFA Euro,2024,Portugal,France,12041,João Félix Sequeira,Mike Maignan,5,124,1,3,0,-1,Right Foot,120.0,36.0,0.2,Post,0,0.7835
+3942349,2024-07-05,19:00:00.000,5188,UEFA Euro,2024,France,Portugal,39420,Bradley Barcola,Diogo Meireles Costa,5,125,1,4,0,1,Right Foot,120.0,37.9,1.3,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5190,UEFA Euro,2024,Portugal,France,41092,Nuno Mendes,Mike Maignan,5,126,1,4,0,-2,Left Foot,120.0,43.4,2.4,Goal,1,0.7835
+3942349,2024-07-05,19:00:00.000,5192,UEFA Euro,2024,France,Portugal,6704,Theo Bernard François Hernández,Diogo Meireles Costa,5,127,1,5,0,1,Left Foot,120.0,36.6,2.0,Goal,1,0.7835
+3942229,2024-07-06,01:00:00.000,3105,Copa America,2024,Venezuela,Canada,4041,José Salomón Rondón Giménez,Maxime Crépeau,5,120,1,1,0,0,Right Foot,120.0,42.7,0.2,Goal,1,0.7835
+3942229,2024-07-06,01:00:00.000,3107,Copa America,2024,Canada,Venezuela,23640,Jonathan David,Rafael Enrique Romo Pérez,5,120,1,1,0,-1,Right Foot,120.0,43.4,1.2,Goal,1,0.7835
+3942229,2024-07-06,01:00:00.000,3109,Copa America,2024,Venezuela,Canada,16249,Yangel Clemente Herrera Ravelo,Maxime Crépeau,5,121,1,2,0,0,Right Foot,120.0,36.1,0.2,Post,0,0.7835
+3942229,2024-07-06,01:00:00.000,3111,Copa America,2024,Canada,Venezuela,23363,Liam Millar,Rafael Enrique Romo Pérez,5,122,1,2,0,0,Right Foot,120.0,42.5,4.1,Off T,0,0.7835
+3942229,2024-07-06,01:00:00.000,3113,Copa America,2024,Venezuela,Canada,7475,Tomás Eduardo Rincón Hernández,Maxime Crépeau,5,122,1,3,0,0,Right Foot,120.0,38.9,1.0,Goal,1,0.7835
+3942229,2024-07-06,01:00:00.000,3115,Copa America,2024,Canada,Venezuela,383250,Moise Bombito,Rafael Enrique Romo Pérez,5,124,1,3,0,-1,Right Foot,120.0,42.6,0.7,Goal,1,0.7835
+3942229,2024-07-06,01:00:00.000,3117,Copa America,2024,Venezuela,Canada,13025,Jefferson David Savarino Quintero,Maxime Crépeau,5,125,1,4,0,0,Right Foot,119.4,37.5,1.2,Saved to Post,0,0.7835
+3942229,2024-07-06,01:00:00.000,3119,Copa America,2024,Canada,Venezuela,11187,Stephen Antunes Eustáquio,Rafael Enrique Romo Pérez,5,125,1,4,0,0,Right Foot,120.0,42.1,0.9,Saved,0,0.7835
+3942229,2024-07-06,01:00:00.000,3121,Copa America,2024,Venezuela,Canada,11162,Jhonder Leonel Cádiz Fernández,Maxime Crépeau,5,126,1,5,0,0,Right Foot,120.0,42.5,0.0,Goal,1,0.7835
+3942229,2024-07-06,01:00:00.000,3123,Copa America,2024,Canada,Venezuela,12365,Alphonso Davies,Rafael Enrique Romo Pérez,5,127,1,5,0,-1,Left Foot,120.0,42.0,2.0,Goal,1,0.7835
+3942229,2024-07-06,01:00:00.000,3125,Copa America,2024,Venezuela,Canada,47822,Wilker José Ángel Romero,Maxime Crépeau,5,128,1,6,0,0,Right Foot,119.1,42.6,0.6,Saved,0,0.7835
+3942229,2024-07-06,01:00:00.000,3127,Copa America,2024,Canada,Venezuela,133229,Ismael Koné,Rafael Enrique Romo Pérez,5,129,1,6,0,0,Right Foot,120.0,38.1,0.3,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4871,UEFA Euro,2024,England,Switzerland,39461,Cole Palmer,Yann Sommer,5,120,1,1,0,0,Left Foot,120.0,37.3,1.1,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4873,UEFA Euro,2024,Switzerland,England,5549,Manuel Obafemi Akanji,Jordan Pickford,5,121,1,1,0,-1,Right Foot,119.4,42.0,0.2,Saved,0,0.7835
+3942227,2024-07-06,16:00:00.000,4875,UEFA Euro,2024,England,Switzerland,30714,Jude Bellingham,Yann Sommer,5,121,1,2,0,1,Right Foot,120.0,43.4,0.3,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4877,UEFA Euro,2024,Switzerland,England,5537,Fabian Lukas Schär,Jordan Pickford,5,122,1,2,0,-2,Right Foot,120.0,42.6,0.3,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4879,UEFA Euro,2024,England,Switzerland,22084,Bukayo Saka,Yann Sommer,5,123,1,3,0,1,Left Foot,120.0,43.8,0.2,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4881,UEFA Euro,2024,Switzerland,England,3533,Xherdan Shaqiri,Jordan Pickford,5,124,1,3,0,-2,Left Foot,120.0,43.8,0.9,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4883,UEFA Euro,2024,England,Switzerland,3834,Ivan Toney,Yann Sommer,5,125,1,4,0,1,Right Foot,120.0,37.3,0.2,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4885,UEFA Euro,2024,Switzerland,England,48335,Mohamed Zeki Amdouni,Jordan Pickford,5,126,1,4,0,-2,Right Foot,120.0,39.7,0.2,Goal,1,0.7835
+3942227,2024-07-06,16:00:00.000,4887,UEFA Euro,2024,England,Switzerland,3664,Trent Alexander-Arnold,Yann Sommer,5,127,1,5,0,1,Right Foot,120.0,36.9,1.6,Goal,1,0.7835
+3942416,2024-07-06,22:00:00.000,381,Copa America,2024,Colombia,Panama,5695,James David Rodríguez Rubio,Orlando Mosquera,1,14,0,0,1,0,Left Foot,120.0,42.8,2.0,Goal,1,0.7835
+3942416,2024-07-06,22:00:00.000,2902,Copa America,2024,Colombia,Panama,6333,Miguel Ángel Borja Hernández,Orlando Mosquera,2,93,0,0,4,0,Right Foot,120.0,43.0,0.5,Goal,1,0.7835
+3942415,2024-07-07,01:00:00.000,2772,Copa America,2024,Uruguay,Brazil,6773,Federico Santiago Valverde Dipetta,Alisson Ramsés Becker,5,120,1,1,0,0,Right Foot,120.0,36.8,0.3,Goal,1,0.7835
+3942415,2024-07-07,01:00:00.000,2774,Copa America,2024,Brazil,Uruguay,13620,Éder Gabriel Militão,Sergio Rochet Álvarez,5,121,1,1,0,-1,Right Foot,118.9,42.4,1.3,Saved,0,0.7835
+3942415,2024-07-07,01:00:00.000,2776,Copa America,2024,Uruguay,Brazil,5260,Rodrigo Bentancur Colmán,Alisson Ramsés Becker,5,122,1,2,0,1,Right Foot,120.0,43.3,0.7,Goal,1,0.7835
+3942415,2024-07-07,01:00:00.000,2778,Copa America,2024,Brazil,Uruguay,6846,Andreas Hoelgebaum Pereira,Sergio Rochet Álvarez,5,123,1,2,0,-2,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+3942415,2024-07-07,01:00:00.000,2780,Copa America,2024,Uruguay,Brazil,5258,Giorgian Daniel De Arrascaeta Benedetti,Alisson Ramsés Becker,5,124,1,3,0,1,Right Foot,120.0,38.2,2.0,Goal,1,0.7835
+3942415,2024-07-07,01:00:00.000,2782,Copa America,2024,Brazil,Uruguay,6574,Douglas Luiz Soares de Paulo,Sergio Rochet Álvarez,5,125,1,3,0,-2,Right Foot,120.0,36.1,0.8,Post,0,0.7835
+3942415,2024-07-07,01:00:00.000,2784,Copa America,2024,Uruguay,Brazil,5259,José María Giménez de Vargas,Alisson Ramsés Becker,5,125,1,4,0,2,Right Foot,120.0,42.5,1.1,Saved,0,0.7835
+3942415,2024-07-07,01:00:00.000,2786,Copa America,2024,Brazil,Uruguay,29976,Gabriel Teodoro Martinelli Silva,Sergio Rochet Álvarez,5,126,1,4,0,-2,Right Foot,120.0,42.2,1.3,Goal,1,0.7835
+3942415,2024-07-07,01:00:00.000,2788,Copa America,2024,Uruguay,Brazil,36659,Manuel Ugarte Ribeiro,Alisson Ramsés Becker,5,127,1,5,0,1,Right Foot,120.0,42.0,1.6,Goal,1,0.7835
+3942819,2024-07-10,19:00:00.000,506,UEFA Euro,2024,England,Netherlands,10955,Harry Kane,Bart Verbruggen,1,17,0,0,-1,0,Right Foot,120.0,36.5,0.2,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2842,Copa America,2024,Canada,Uruguay,23640,Jonathan David,Sergio Rochet Álvarez,5,120,1,1,0,0,Right Foot,120.0,37.0,0.2,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2844,Copa America,2024,Uruguay,Canada,6773,Federico Santiago Valverde Dipetta,Dayne Tristan St. Clair,5,120,1,1,0,-1,Right Foot,120.0,36.6,0.2,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2847,Copa America,2024,Canada,Uruguay,383250,Moise Bombito,Sergio Rochet Álvarez,5,122,1,2,0,0,Right Foot,120.0,42.1,0.2,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2849,Copa America,2024,Uruguay,Canada,5260,Rodrigo Bentancur Colmán,Dayne Tristan St. Clair,5,123,1,2,0,-1,Right Foot,120.0,36.5,2.1,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2851,Copa America,2024,Canada,Uruguay,133229,Ismael Koné,Sergio Rochet Álvarez,5,124,1,3,0,0,Right Foot,119.0,37.3,0.2,Saved,0,0.7835
+3943076,2024-07-14,00:00:00.000,2853,Copa America,2024,Uruguay,Canada,5258,Giorgian Daniel De Arrascaeta Benedetti,Dayne Tristan St. Clair,5,124,1,3,0,0,Right Foot,120.0,40.7,1.9,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2855,Copa America,2024,Canada,Uruguay,18639,Mathieu Choiniere,Sergio Rochet Álvarez,5,125,1,4,0,-1,Right Foot,120.0,36.9,1.4,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2857,Copa America,2024,Uruguay,Canada,5246,Luis Alberto Suárez Díaz,Dayne Tristan St. Clair,5,126,1,4,0,0,Right Foot,120.0,43.6,1.6,Goal,1,0.7835
+3943076,2024-07-14,00:00:00.000,2859,Copa America,2024,Canada,Uruguay,12365,Alphonso Davies,Sergio Rochet Álvarez,5,127,1,5,0,-1,Left Foot,120.0,40.3,2.8,Post,0,0.7835
